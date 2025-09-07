@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="id" name="statusbarutil_fake_status_bar_view" />
+    <item type="id" name="statusbarutil_translucent_view" />
+    <item type="id" name="space" />
+    <item type="id" name="rc_debounceClick_last_timestamp" />
+    <item type="id" name="glide_tag" />
+    <item name="base_popup_content_root" type="id"/>
+    <item type="id" name="cl_clockin_wrapper" />
+    <item type="id" name="iv_clock_in" />
+</resources>

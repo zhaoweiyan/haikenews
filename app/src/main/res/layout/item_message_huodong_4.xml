@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+<LinearLayout android:orientation="vertical"
+    android:background="#ffffff"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+   >
+    <RelativeLayout
+        android:paddingLeft="13dp"
+        android:paddingRight="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <include layout="@layout/layout_person_info"></include>
+        <TextView
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:paddingLeft="16dp"
+            android:paddingRight="16dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:background="@drawable/shape_answer_btn"
+            android:text="回答"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+        </TextView>
+
+    </RelativeLayout>
+    <TextView
+        android:id="@+id/tv_pinglun"
+        android:text="本次活动雨撒娇方式咖哩鸡饭咖哩鸡饭饭撒进来了两位撒风。"
+        android:textSize="16sp"
+        android:textColor="#515666"
+        android:layout_marginTop="14dp"
+        android:layout_marginLeft="68dp"
+        android:layout_marginRight="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+    <LinearLayout
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#F6F7FB"
+        android:orientation="horizontal"
+        android:layout_marginLeft="68dp"
+        android:layout_marginRight="20dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="21dp"
+        android:padding="4dp"
+        android:visibility="visible">
+
+        <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+            android:id="@+id/iv_news_imag"
+            android:layout_width="68dp"
+            android:layout_height="68dp"
+            app:roundHeight="@dimen/dimen_2"
+            app:roundWidth="@dimen/dimen_2"
+            android:scaleType="centerCrop" />
+
+        <TextView
+            android:id="@+id/tv_news_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginLeft="12dp"
+            android:layout_marginRight="12dp"
+            android:text="发生的范德萨范德快把斑斑驳驳萨范德萨光。"
+            android:textColor="#202437"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+    <View
+        android:id="@+id/spacing"
+        android:background="#f6f7fb"
+        android:layout_width="match_parent"
+        android:layout_height="8dp"/>
+    </LinearLayout>
+
+</RelativeLayout>

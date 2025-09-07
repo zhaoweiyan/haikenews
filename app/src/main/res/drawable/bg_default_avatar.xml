@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+       android:shape= "oval">/>
+
+    <!-- 填充 -->
+    <solid
+        android:color="#F5F5F5"/><!-- 填充的颜色 -->
+
+    <!--<size-->
+        <!--android:width="15dp"-->
+        <!--android:height="15dp" />-->
+</shape>

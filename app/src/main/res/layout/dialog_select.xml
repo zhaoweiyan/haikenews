@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="212dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_4_white"
+        android:orientation="vertical">
+
+
+        <TextView
+            android:id="@+id/tv_dialog_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="@dimen/dp20"
+            android:layout_marginRight="19dp"
+            android:gravity="center"
+            android:textColor="@color/c_292D32"
+            android:textSize="14sp"
+            android:text="用户确认信息样式为浮窗选择确认"
+            />
+
+        <TextView
+            android:id="@+id/tv_google"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp20"
+            android:layout_marginTop="@dimen/dp16"
+            android:layout_marginRight="@dimen/dp20"
+            android:gravity="center"
+            android:text="请到谷歌应用市场更新"
+            android:textColor="@color/a111010"
+            android:textSize="16sp"
+            android:visibility="gone" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="1px"
+            android:layout_marginTop="@dimen/dp16"
+            android:background="@color/color_F6F7FB" />
+
+        <TextView
+            android:id="@+id/tv_dialog_middle"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="@dimen/dp16"
+            android:gravity="center"
+            android:paddingBottom="@dimen/dp16"
+            android:textColor="@color/c_292D32"
+            android:textSize="14sp"
+            android:visibility="visible"
+            tools:text="确定"
+            tools:visibility="visible" />
+
+        <LinearLayout
+            android:id="@+id/ll_dialog_select"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="@dimen/dp16"
+            android:orientation="horizontal"
+            android:paddingLeft="2dp"
+            android:paddingRight="2dp"
+            android:paddingBottom="@dimen/dp16"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tv_dialog_left"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:textColor="@color/c_292D32"
+                android:textSize="14sp"
+                tools:text="取消" />
+
+            <TextView
+                android:layout_width="1px"
+                android:layout_height="match_parent"
+                android:background="@color/color_F6F7FB" />
+
+            <TextView
+                android:id="@+id/tv_dialog_right"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:textColor="@color/c_292D32"
+                android:textSize="14sp"
+                tools:text="确认" />
+
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

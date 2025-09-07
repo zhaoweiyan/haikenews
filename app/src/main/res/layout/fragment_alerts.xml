@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+    </data>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#F7F7F7"
+            android:orientation="vertical">
+
+            <View
+                android:id="@+id/view_bar"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:background="@color/white" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:background="@color/white">
+
+                <ImageView
+                    android:id="@+id/img_month"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:paddingLeft="@dimen/dimen_17"
+                    android:paddingTop="@dimen/dimen_5"
+                    android:paddingRight="@dimen/dimen_17"
+                    android:paddingBottom="@dimen/dimen_5"
+
+                    android:src="@drawable/icon_m7" />
+
+                <TextView
+                    android:id="@+id/tv_alerts"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:text="快讯"
+                    android:textColor="@color/a19191B"
+                    android:textSize="@dimen/dimen_18" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="@dimen/dp5"
+                    android:layout_toLeftOf="@+id/alerts_switch"
+                    android:text="要闻"
+                    android:textColor="#CC19191B"
+                    android:textSize="@dimen/dimen_14" />
+
+                <com.lcworld.haiwainet.framework.widget.switchbutton.SwitchAlertsView
+                    android:id="@+id/alerts_switch"
+                    android:layout_width="@dimen/dp28"
+                    android:layout_height="@dimen/dp18"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="@dimen/dimen_16"
+                    app:hasShadow="true"
+                    app:offColor="#80D8D8D8"
+                    app:primaryColor="@color/a6bcbff"
+                    app:primaryColorDark="@color/a6bcbff"
+                    app:shadowColor="#80D8D8D8" />
+            </RelativeLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="66dp"
+                android:background="@drawable/bg_calendar_gradient"
+                android:orientation="vertical">
+
+                <com.lcworld.haiwainet.ui.alerts.calendarview.view.WeekBar
+                    android:layout_width="match_parent"
+                    android:layout_height="12dp"
+                    android:layout_marginTop="12dp" />
+
+                <com.lcworld.haiwainet.ui.alerts.calendarview.calendar.WeekCalendar
+                    android:id="@+id/weekCalendar"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp32"
+                    android:layout_marginTop="@dimen/dimen_4" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tv_refresh_tip1"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:background="#1944A8FE"
+                android:gravity="center"
+                android:text="已为您加载了5条新信息"
+                android:textColor="#4A7EB0"
+                android:textSize="14sp" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <com.lcworld.haiwainet.framework.widget.smartrefreash.CustomSmartRefreshLayout
+                    android:id="@+id/smart_refresh_layout"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <com.lcworld.haiwainet.framework.widget.smartrefreash.CustomRefreshHeader
+                        android:id="@+id/refresh_header"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/rv_alerts"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:overScrollMode="never" />
+
+                </com.lcworld.haiwainet.framework.widget.smartrefreash.CustomSmartRefreshLayout>
+
+            </RelativeLayout>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_refresh_tip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:background="@drawable/shape_44a8fe_4"
+            android:paddingLeft="@dimen/dp12"
+            android:paddingTop="@dimen/dp7"
+            android:alpha="0"
+            android:paddingRight="@dimen/dp12"
+            android:paddingBottom="@dimen/dp7"
+            android:text="已为您加载了5条新信息"
+            android:textColor="@color/white"
+            android:textSize="14sp" />
+    </RelativeLayout>
+
+</layout>

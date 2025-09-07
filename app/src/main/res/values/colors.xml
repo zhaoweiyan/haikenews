@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#FFFFFF</color>
+    <color name="colorPrimaryDark">#1296DB</color>
+    <color name="colorAccent">#51AFFF</color>
+    <color name="text_black">#333333</color>
+
+    <!--白色-->
+    <color name="white">#ffffff</color>
+    <color name="colorWhite70">#B3ffffff</color>
+    <!--蓝色-->
+    <color name="blue">#FF1296DB</color>
+    <color name="qrcv_cornerColor">#44a8fe</color>
+    <color name="color_FF3E35">#FF3E35</color>
+    <color name="color_FF3E35_20">#CCFF3E35</color>
+    <color name="blue_v2">#1E87FF</color>
+    <color name="blue_v2_trusalte">#AA2492FC</color>
+    <color name="alpha_v2">#1EFFFFFF</color>
+    <color name="bg_banner_gray">#F6F7FB</color>
+    <color name="text_color1">#515666</color>
+    <color name="blue_v3">#2492FC</color>
+    <color name="a696a6d">#696A6D</color>
+    <color name="text_color_v1">#797E8B</color>
+
+    <!--灰色-->
+    <color name="gray">#999999</color>
+    <color name="black">#000000</color>
+    <color name="black_alpha_50">#80000000</color>
+    <color name="gray_bg_item">#F6F7FB</color>
+    <color name="red">#dd4124</color>
+    <!-- 不透明度 -->
+    <color name="tans_0">#00000000</color>
+    <color name="tans_10">#1A000000</color>
+    <color name="tans_20">#33000000</color>
+    <color name="tans_30">#4D000000</color>
+    <color name="tans_40">#66000000</color>
+    <color name="tans_50">#80000000</color>
+    <color name="tans_60">#99000000</color>
+    <color name="tans_70">#B3000000</color>
+    <color name="tans_80">#CC000000</color>
+    <color name="tans_90">#E6000000</color>
+    <color name="tans_100">#CC000000</color>
+
+    <!--分割线的-->
+    <color name="divider">#33D8D8D8</color>
+    <color name="divider_wide">#F6F7FB</color>
+    <!--系统状态栏-->
+    <color name="sysbar_base">#FFFFFF</color>
+
+    <!--透明颜色-->
+    <color name="transparent">#00000000</color>
+    <!--标题栏颜色-->
+    <color name="title_base">#00000000</color>
+    <!--底部选项页签的切换颜色-->
+    <color name="rb_bottom_press">#FF1296DB</color>
+    <color name="rb_bottom_normal">#FF666666</color>
+    <color name="login_hint_color">#bbbbbb</color>
+
+    <!--tablayout-->
+    <color name="tab_selected_color">#333333</color>
+    <color name="tab_normal_color">#888888</color>
+
+    <color name="personal_text_normal">#999999</color>
+    <color name="personal_text_selected">#EE2B15</color>
+
+
+    <!--日间模式vity的基本颜色-->
+    <color name="page_base">#FFFFFF</color>
+    <color name="font_norm_black">#202437</color>     <!--标准黑色字体颜色-->
+    <color name="font_assist_black">#666666</color>     <!--辅助黑色字体颜色-->
+    <color name="font_assist_gray">#c0c0c0</color>     <!--辅助灰色字体颜色-->
+    <color name="bg_content">#ffffff</color>     <!--tab标背景色-->
+    <color name="bg_tab">#ffffff</color>     <!--tab标背景色-->
+    <color name="bg_tab_red">#DD1D00</color>     <!--tab标背景色 两会红色主题-->
+    <color name="bg_theme_yello">#F8E71C</color>
+    <color name="bg_theme_gray">#FFF0F0F0</color>
+    <color name="detail_origin_color">#111111</color>
+
+    <!--弹窗透明色-->
+    <color name="tou_m">#55000000</color>
+    <color name="behavior_mask">#66000000</color>
+    <color name="day_night">#4D000000</color>
+
+
+    <!--日间模式vity的基本颜色-->
+    <color name="day_page_base">#F6F6F6</color>
+    <color name="day_font_norm_black">#333333</color>     <!--标准黑色字体颜色-->
+    <color name="day_font_assist_black">#666666</color>     <!--辅助黑色字体颜色-->
+    <color name="day_color_A0A3AF">#999999</color>     <!--标准灰色字体颜色-->
+    <color name="day_font_assist_gray">#c0c0c0</color>     <!--辅助灰色字体颜色-->
+
+    <color name="day_bg_content">#ffffff</color>     <!--tab标背景色-->
+
+    <color name="day_bg_tab">#ffffff</color>     <!--tab标背景色-->
+    <color name="day_tab_selected_color">#333333</color>     <!--tab标题栏当前页的颜色-->
+    <color name="day_tab_normal_color">#888888</color>     <!--tab标题栏未选中的颜色-->
+
+
+    <!--夜间模式vity的基本颜色-->
+    <color name="night_page_base">#222222</color>
+    <color name="night_font_norm_black">#999999</color>     <!--标准黑色字体颜色-->
+    <color name="night_font_assist_black">#666666</color>     <!--辅助黑色字体颜色-->
+    <color name="night_color_A0A3AF">#999999</color>     <!--标准灰色字体颜色-->
+    <color name="night_font_assist_gray">#c0c0c0</color>     <!--辅助灰色字体颜色-->
+
+    <color name="night_bg_content">#666666</color>     <!--tab标背景色-->
+
+    <color name="night_bg_tab">#222222</color>     <!--tab标背景色-->
+    <color name="night_tab_selected_color">#333333</color>     <!--tab标题栏当前页的颜色-->
+    <color name="night_tab_normal_color">#888888</color>     <!--tab标题栏未选中的颜色-->
+    <!--从城市选择库中移植过来的-->
+    <color name="activity_bg2">#9B9B9B</color>
+    <color name="province_line_border">#C7C7C7</color>
+    <color name="liji_c_blue">#26A5FF</color>
+    <color name="liji_material_blue_500">#03a9f4</color>
+    <color name="liji_material_blue_700">#0288d1</color>
+    <color name="liji_material_red_500">#e51c23</color>
+    <color name="liji_material_red_700">#d01716</color>
+    <color name="liji_material_red">#EE2B15</color>
+
+    <color name="getcode_success">#00CC00</color>
+    <color name="actionsheet_blue">#0079ff</color>
+    <color name="actionsheet_red">#FD4A2E</color>
+    <color name="actionsheet_gray">#666666</color>
+    <color name="report_dialog_bg">#fafafa</color>
+    <color name="color_4a8eb2">#4A8EB2</color>
+
+    <color name="color_black">#333333</color>
+    <color name="color_gray">#777777</color>
+    <color name="gray_font">#2A2A2A</color>
+    <color name="color_green">#006400</color>
+    <color name="green">#90EE90</color>
+    <color name="gray_more">#A9A9A9</color>
+    <color name="color_202437">#202437</color>
+    <color name="color_515666">#515666</color>
+    <color name="color_717171">#717171</color>
+    <color name="color_1E87FF">#1E87FF</color>
+    <color name="color_EBECF1">#EBECF1</color>
+    <color name="color_797E8B">#797E8B</color>
+    <color name="color_F6F7FB">#F6F7FB</color>
+    <color name="color_E1E2E6">#E1E2E6</color>
+    <color name="color_F0454C">#F0454C</color>
+    <color name="color_2492FC">#2492FC</color>
+    <color name="color_2B76BE">#2B76BE</color>
+    <color name="color_2592FC">#2592FC</color>
+    <color name="color_2492fc">#2492fc</color>
+    <color name="color_C6C8D1">#C6C8D1</color>
+    <color name="color_C5C8D1">#C5C8D1</color>
+    <color name="black_translucent_light">#66000000</color>
+    <color name="devider">#EBECF1</color>
+    <color name="running">#8EDF5D</color>
+    <color name="isfinishing">#A0A3AF</color>
+    <color name="color_000A1E">#11000A1E</color>
+    <color name="black_alpa">#AA000000</color>
+    <color name="background">#f3f3f3</color>
+    <color name="a434448">#434448</color>
+    <color name="a434448_50">#80434448</color>
+    <color name="a44A8FE">#44A8FE</color>
+    <color name="a19191B">#19191B</color>
+    <color name="a8819191B">#8819191B</color>
+
+    <color name="a797E8B">#797E8B</color>
+    <color name="a666666">#666666</color>
+    <color name="e5e5ea">#e5e5ea</color>
+    <color name="a111010">#111010</color>
+    <color name="c_444B50">#444B50</color>
+    <color name="a469E39">#469E39</color>
+    <color name="a3E3E3E">#3E3E3E</color>
+    <color name="a2592FC">#2592FC</color>
+    <color name="d8d8d8">#D8D8D8</color>
+    <color name="a6bcbff">#6BCBFF</color>
+    <color name="aAAE1E2E6">#AAE1E2E6</color>
+    <color name="a4DE1E2E6">#4DE1E2E6</color>
+    <color name="a80E1E2E6">#80E1E2E6</color>
+    <color name="FFDDDB_70">#4DFFDDDB</color>
+    <!--   透明度-阿里那里 的是不透明度-->
+    <color name="a19191B_80">#3319191B</color>
+    <color name="a19191B_70">#4D19191B</color>
+    <color name="a19191B_50">#8019191B</color>
+    <color name="a19191B_30">#B319191B</color>
+    <color name="a19191B_60">#6619191B</color>
+    <color name="a19191B_40">#9919191B</color>
+
+    <color name="d8d8d8_alpha10">#1AD8D8D8</color>
+    <color name="d8d8d8_alpha20">#33D8D8D8</color>
+    <color name="d8d8d8_alpha75">#40D8D8D8</color>
+    <color name="d8d8d8_alpha30">#4DD8D8D8</color>
+    <color name="d8d8d8_alpha50">#80D8D8D8</color>
+    <color name="d8d8d8_alpha70">#B3D8D8D8</color>
+    <color name="d8d8d8_alpha80">#33D8D8D8</color>
+    <color name="d8d8d8_alpha90">#E6D8D8D8</color>
+
+    <color name="ffffff_alpha90">#1Affffff</color>
+    <color name="ffffff_alpha80">#33ffffff</color>
+    <color name="ffffff_alpha70">#4Dffffff</color>
+    <color name="ffffff_alpha85">#26ffffff</color>
+    <color name="ffffff_alpha75">#40ffffff</color>
+    <color name="ffffff_alpha50">#80ffffff</color>
+    <color name="ffffff_alpha30">#B3ffffff</color>
+    <color name="ffffff_alpha20">#CCffffff</color>
+
+    <color name="white_alpha_10">#e6ffffff</color>
+    <color name="white_alpha_20">#ccffffff</color>
+    <color name="white_alpha_30">#b3ffffff</color>
+    <color name="white_alpha_40">#99ffffff</color>
+    <color name="white_alpha_50">#80ffffff</color>
+    <color name="white_alpha_60">#66ffffff</color>
+
+
+    <color name="a3d4ca0_50">#803D4CA0</color>
+    <color name="a3d4ca0_60">#663D4CA0</color>
+
+    <color name="a0096e0_alpha90">#1A0096E0</color>
+
+    <color name="a4a7eb0_alpha75">#404A7EB0</color>
+
+    <color name="color_A1A3AF">#A1A3AF</color>
+    <color name="color_CCA1A3AF">#CCA1A3AF</color>
+    <color name="color_4A7EB0">#4A7EB0</color>
+    <color name="a774288">#774177</color>
+    <color name="a747779">#76797A</color>
+    <color name="color_F9FAFD">#F9FAFD</color>
+    <color name="color_A0A3AF">#A0A3AF</color>
+    <color name="color_A0A3AF_50">#80A0A3AF</color>
+    <color name="color_B0B0B0">#B0B0B0</color>
+    <color name="color_98989C">#98989C</color>
+    <color name="color_98989C_80">#3398989C</color>
+    <color name="color_98989C_20">#CC98989C</color>
+    <color name="color_8D8E91">#8D8E91</color>
+    <color name="a38383A">#38383A</color>
+    /**********************悬浮按钮设置的***************************/
+    <color name="sd_overlay_color">#80E6E6E6</color>
+    <color name="greyColor">#707070</color>
+    <color name="a1D1D1F">#1D1D1F</color>
+    <color name="a991D1D1F">#991D1D1F</color>
+    <color name="a343435">#343435</color>
+    <color name="a343435_70">#4D343435</color>
+    <color name="a343435_40">#99343435</color>
+    <color name="a343435_30">#B3343435</color>
+    <color name="fc5154">#fc5154</color>
+    <color name="a99999A">#99999A</color>
+    <color name="a99999A_80">#8099999A</color>
+
+
+    <color name="color_8019191B">#8019191B</color>
+    <color name="text_grey">#434448</color>
+
+    <color name="f7f7f7">#f7f7f7</color>
+
+    <color name="music_back_color">#1B2033</color>
+
+    <color name="comment_reply_grey">#F6F6F6 </color>
+    <color name="A0A1A3">#A0A1A3</color>
+    <color name="F4D8A7">#F4D8A7</color>
+    <color name="color_F4D8A7_80">#33F4D8A7</color>
+    <color name="color_FFE8BF">#FFE8BF</color>
+    <color name="c_292D32">#292D32</color>
+    <color name="color_F6F6F7">#F6F6F7</color>
+    <color name="a8B8C8C">#8B8C8C</color>
+    <color name="b3111010">#b3111010</color>
+    <color name="f78361">#f78361</color>
+    <color name="ff2b4a">#ff2b4a</color>
+    <color name="a66111010">#66111010</color>
+    <color name="ff1414">#ff1414</color>
+    <color name="c_6A767E">#6A767E</color>
+    <color name="a3c98ff">#3c98ff</color>
+    <color name="a4AB4FE">#4AB4FE</color>
+    <color name="a3D94FE">#3D94FE</color>
+    <color name="d8d8d8d">#8D8D8D</color>
+    <color name="e8e8e8">#e8e8e8</color>
+    <color name="a0096e0">#0096E0</color>
+    <color name="a5835e">#A5835E</color>
+    <color name="a885b2f">#885B2F</color>
+    <color name="a3d4ca0">#3D4CA0</color>
+    <color name="a98a0cd">#98A0CD</color>
+    <color name="a979797_80">#33979797</color>
+    <color name="a979797">#979797</color>
+</resources>

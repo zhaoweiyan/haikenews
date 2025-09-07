@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingLeft="@dimen/dp8"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal">
+
+    <FrameLayout
+        android:id="@+id/fl_vote"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp48"
+        android:layout_marginLeft="@dimen/dp8">
+
+        <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+            android:id="@+id/iv_vote"
+            android:layout_width="@dimen/dp36"
+            android:layout_height="@dimen/dp40"
+            android:layout_gravity="bottom"
+            android:scaleType="centerCrop"
+            app:roundWidth="@dimen/dp2"
+            app:roundHeight="@dimen/dp2"
+            android:src="@mipmap/icon_video_vote" />
+
+        <TextView
+            android:id="@+id/tv_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|center_horizontal"
+            android:background="@drawable/shape_19191b"
+            android:includeFontPadding="false"
+            android:padding="@dimen/dp3"
+            android:text="08:26"
+            android:textColor="@color/white"
+            android:textSize="@dimen/sp_8" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/fl_circle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp8"
+        android:layout_gravity="bottom">
+
+        <LinearLayout
+            android:id="@+id/lin_video_circle"
+            android:layout_width="@dimen/dp135"
+            android:layout_height="@dimen/dp40"
+            android:visibility="gone"
+            android:background="@drawable/shape_white_80_2">
+
+            <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+                android:id="@+id/iv_circle"
+                android:layout_width="@dimen/dp36"
+                android:layout_height="@dimen/dp36"
+                android:layout_gravity="center_vertical"
+                android:layout_marginLeft="@dimen/dp2"
+                android:scaleType="centerCrop"
+                app:roundWidth="@dimen/dp2"
+                app:roundHeight="@dimen/dp2"
+                android:src="@mipmap/icon_video_circle" />
+
+            <TextView
+                android:id="@+id/tv_circle"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="@dimen/dp6"
+                android:layout_marginRight="@dimen/dp6"
+                android:ellipsize="end"
+                android:gravity="center_vertical"
+                android:maxLines="2"
+                android:lineSpacingMultiplier="0.9"
+                android:text="@string/content_more"
+                android:textColor="@color/white"
+                android:textSize="@dimen/sp13" />
+        </LinearLayout>
+
+        <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+            android:id="@+id/iv_icon_circle"
+            android:layout_width="@dimen/dp36"
+            android:layout_height="@dimen/dp40"
+            android:scaleType="centerCrop"
+            app:roundWidth="@dimen/dp2"
+            app:roundHeight="@dimen/dp2"
+            android:src="@mipmap/icon_video_circle" />
+
+    </FrameLayout>
+
+</LinearLayout>

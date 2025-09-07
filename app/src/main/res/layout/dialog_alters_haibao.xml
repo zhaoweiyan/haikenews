@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/lins_bottom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/shape_12_half_white"
+        android:orientation="vertical">
+
+        <HorizontalScrollView
+            android:id="@+id/hs_top"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:id="@+id/ll_top"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingLeft="@dimen/dp16">
+
+                <LinearLayout
+                    android:id="@+id/ll_share"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/tv_save"
+                        style="@style/MoreBtn"
+                        android:drawableTop="@mipmap/icon_fx_download"
+                        android:text="保存到相册"
+                        android:visibility="visible" />
+
+                    <TextView
+                        android:id="@+id/tv_wb"
+                        style="@style/MoreBtn"
+                        android:drawableTop="@mipmap/icon_fx_weibo"
+                        android:text="微博" />
+
+                    <TextView
+                        android:id="@+id/tv_wx"
+                        style="@style/MoreBtn"
+                        android:drawableTop="@mipmap/icon_fx_weixin"
+                        android:text="微信好友" />
+
+                    <TextView
+                        android:id="@+id/tv_friend"
+                        style="@style/MoreBtn"
+                        android:drawableTop="@mipmap/icon_fx_friend"
+                        android:text="朋友圈" />
+
+
+                    <TextView
+                        android:id="@+id/tv_qq"
+                        style="@style/MoreBtn"
+                        android:drawableTop="@mipmap/icon_fx_qq"
+                        android:text="QQ好友" />
+
+                    <TextView
+                        android:id="@+id/tv_qq_zcon"
+                        style="@style/MoreBtn"
+                        android:drawableTop="@mipmap/icon_fx_qqspace"
+                        android:text="QQ空间" />
+
+                    <TextView
+                        android:id="@+id/tv_copy_link"
+                        style="@style/MoreBtn"
+                        android:layout_marginRight="@dimen/dp16"
+                        android:drawableTop="@mipmap/icon_fx_copy_url"
+                        android:text="复制链接" />
+
+                </LinearLayout>
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="@color/divider" />
+
+        <TextView
+            android:id="@+id/tv_more_cancel"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp48"
+            android:gravity="center"
+            android:text="取消"
+            android:textColor="@color/a111010"
+            android:textSize="@dimen/sp_18" />
+    </LinearLayout>
+
+
+    <!--    <com.lcworld.haiwainet.ui.home.view.MyWebView-->
+    <!--        android:id="@+id/round_image"-->
+    <!--        android:layout_width="match_parent"-->
+    <!--        android:layout_height="@dimen/dp430"-->
+    <!--        android:layout_centerInParent="true"-->
+    <!--        android:layout_marginLeft="@dimen/dp36"-->
+    <!--        android:layout_marginRight="@dimen/dp36" />-->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/lins_bottom">
+
+        <com.lcworld.haiwainet.framework.widget.ScrollViewYhq
+            android:id="@+id/scroll_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:layout_marginLeft="@dimen/dp36"
+            android:layout_marginRight="@dimen/dp36"
+            android:background="@drawable/shape_4_white"
+            android:fadingEdge="none"
+            android:overScrollMode="never"
+            android:scrollbars="none">
+
+            <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+                android:id="@+id/round_image"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop"
+                app:roundHeight="@dimen/dp4"
+                app:roundWidth="@dimen/dp4" />
+        </com.lcworld.haiwainet.framework.widget.ScrollViewYhq>
+    </RelativeLayout>
+</RelativeLayout>

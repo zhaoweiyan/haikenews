@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <include layout="@layout/layout_title_editor" />
+
+    <com.lcworld.haiwainet.framework.widget.smartrefreash.CustomSmartRefreshLayout
+        android:id="@+id/smartrefresh_layout"
+        android:layout_above="@+id/ll_bottom"
+        android:layout_below="@+id/rel_title"
+        android:background="@color/white"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <com.lcworld.haiwainet.framework.widget.smartrefreash.CustomRefreshHeader
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <ListView
+            android:id="@+id/lv_received_praise"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/white"
+            android:divider="@null"
+            android:dividerHeight="0dp"
+            android:overScrollMode="never" />
+
+        <com.lcworld.haiwainet.framework.widget.smartrefreash.CustomLoadMoreFooter
+            android:layout_width="match_parent"
+            app:srlDrawableProgress="@drawable/anim_pull_loading"
+            android:layout_height="wrap_content" />
+    </com.lcworld.haiwainet.framework.widget.smartrefreash.CustomSmartRefreshLayout>
+
+
+    <include layout="@layout/layout_bottom_eidt" />
+
+    <LinearLayout
+        android:id="@+id/no_message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <ImageView
+            android:layout_width="104dp"
+            android:layout_height="104dp"
+
+            android:layout_centerInParent="true"
+            android:src="@mipmap/nonews" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="暂无消息"
+            android:textColor="#A0A3AF"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/bottom_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="68dp"
+        android:layout_marginBottom="16dp"
+        android:background="@color/transparent" />
+</RelativeLayout>

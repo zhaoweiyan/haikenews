@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/titlebar_height"
+            android:background="@color/white">
+
+            <TextView
+                android:id="@+id/tv_channel_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:text="@string/channel_custom"
+                android:textColor="@color/font_norm_black"
+                android:textSize="18sp"
+                />
+
+            <ImageView
+                android:id="@+id/iv_close"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_alignParentRight="true"
+                android:layout_centerInParent="true"
+                android:layout_marginRight="20dp"
+                android:src="@mipmap/nav_button_close" />
+
+        </RelativeLayout>
+
+
+        <com.cheng.channel.ChannelView
+            android:id="@+id/channelView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:channelEditBackground="@drawable/bg_channel_selected"
+            app:channelFixedBackground="@drawable/bg_channel_fixed"
+            app:channelFocusedBackground="@drawable/bg_channel_focused"
+            app:channelHeight="44dp"
+            app:channelHorizontalSpacing="8dp"
+            app:channelNormalBackground="@drawable/bg_channel_normal"
+            app:channelPadding="16dp"
+            app:channelTextSize="16sp"
+            app:channelVerticalSpacing="2dp"
+            app:otherSubTitleName="点击添加频道"
+            app:otherSubTitleTextColor="@color/color_A0A3AF"
+            app:otherSubTitleTextSize="14sp"
+            app:platesTitleBold="true"
+            app:platesTitleColor="@color/a19191B"
+            app:platesTitleSize="16sp"
+            app:subTitleName="拖动排序"
+            app:subTitleTextColor="#A0A3AF"
+            app:subTitleTextSize="14sp"
+            app:tipEditBackground="@drawable/bg_channel_edit"
+            app:tipEditTextColor="#2592FC"
+            app:tipEditTextSize="14sp"
+            app:tipFinishBackground="@drawable/bg_channel_finish"
+            app:tipFinishTextColor="#FFFFFF" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/bottom_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="68dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="16dp"
+        android:background="@color/transparent" />
+</RelativeLayout>

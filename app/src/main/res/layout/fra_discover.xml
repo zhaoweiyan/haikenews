@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <View
+        android:id="@+id/view_bar"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="@color/white" />
+
+    <RelativeLayout
+        android:id="@+id/rv_top"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dimen_44"
+        android:layout_below="@+id/view_bar"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="@string/haikehao"
+            android:textColor="@color/text_black"
+            android:textSize="@dimen/dimen_18" />
+
+    </RelativeLayout>
+
+    <com.lcworld.haiwainet.framework.widget.smartrefreash.CustomSmartRefreshLayout
+        android:id="@+id/smart_refresh_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/rv_top">
+
+        <com.lcworld.haiwainet.framework.widget.smartrefreash.CustomRefreshHeader
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_discover"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:overScrollMode="never" />
+
+        <com.lcworld.haiwainet.framework.widget.smartrefreash.CustomLoadMoreFooter
+            android:layout_width="match_parent"
+            app:srlDrawableProgress="@drawable/anim_pull_loading"
+            android:layout_height="wrap_content" />
+    </com.lcworld.haiwainet.framework.widget.smartrefreash.CustomSmartRefreshLayout>
+</RelativeLayout>
+
+
+
+
+

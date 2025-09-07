@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ll_all"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp102"
+    android:background="@color/white"
+    android:orientation="vertical">
+
+    <View
+        android:id="@+id/line"
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"
+        android:background="@color/divider" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:paddingTop="@dimen/dp12"
+        android:paddingBottom="@dimen/dp12">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_gravity="center_vertical"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="top"
+                android:lineHeight="@dimen/dp26"
+                android:text="标题"
+                android:textColor="@color/a19191B"
+                android:textSize="@dimen/sp_18" />
+
+        </LinearLayout>
+
+        <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+            android:id="@+id/iv_img"
+            android:layout_width="@dimen/dp104"
+            android:layout_height="@dimen/dp78"
+            android:layout_gravity="center_vertical"
+            android:layout_marginLeft="@dimen/dp12"
+            android:scaleType="centerCrop"
+            app:roundHeight="@dimen/dp2"
+            app:roundWidth="@dimen/dp2" />
+
+    </LinearLayout>
+
+
+</LinearLayout>

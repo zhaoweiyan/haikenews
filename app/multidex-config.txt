@@ -1,0 +1,1 @@
+com.lcworld.haiwainet.framework.application/SoftApplication.class

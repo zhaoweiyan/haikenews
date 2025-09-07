@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:drawable="@mipmap/alerts_g_gray" android:state_selected="true" />
+    <item android:drawable="@mipmap/alerts_g" android:state_selected="false" />
+    <!-- not selected -->
+    <item android:drawable="@mipmap/alerts_g" />
+
+</selector>

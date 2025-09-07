@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_audio_pop"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp56"
+        android:paddingLeft="@dimen/dp16"
+        android:paddingRight="@dimen/dp16">
+
+        <TextView
+            android:id="@+id/tv_detail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:lineHeight="@dimen/dp22"
+            android:text="播放倍数"
+            android:textColor="@color/color_202437"
+            android:textSize="18sp" />
+
+        <ImageView
+            android:id="@+id/iv_close"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:src="@mipmap/guanbi_fabu" />
+    </RelativeLayout>
+
+
+    <TextView
+        android:id="@+id/pop_speed_2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp12"
+        android:gravity="center"
+        android:text="2.0x"
+        android:textColor="@color/color_202437"
+        android:lineHeight="@dimen/dp22"
+        android:textSize="@dimen/sp_16" />
+    <TextView
+        android:id="@+id/pop_speed_1_5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp22"
+        android:gravity="center"
+        android:text="1.5x"
+        android:textColor="@color/color_202437"
+        android:lineHeight="@dimen/dp22"
+        android:textSize="@dimen/sp_16" />
+
+    <TextView
+        android:id="@+id/pop_speed_1_25"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp22"
+        android:gravity="center"
+        android:text="1.25x"
+        android:textColor="@color/color_202437"
+        android:lineHeight="@dimen/dp22"
+        android:textSize="@dimen/sp_16" />
+
+    <TextView
+        android:id="@+id/pop_speed_1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp22"
+        android:gravity="center"
+        android:text="1.0x( 默认 )"
+        android:textColor="@color/color_F0454C"
+        android:lineHeight="@dimen/dp22"
+        android:textSize="@dimen/sp_16" />
+
+    <TextView
+        android:id="@+id/pop_speed_0_75"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp22"
+        android:gravity="center"
+        android:text="0.75x"
+        android:textColor="@color/color_202437"
+        android:lineHeight="@dimen/dp22"
+        android:textSize="@dimen/sp_16" />
+
+    <TextView
+        android:id="@+id/pop_speed_0_5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp22"
+        android:gravity="center"
+        android:text="0.5x"
+        android:textColor="@color/color_202437"
+        android:lineHeight="@dimen/dp22"
+        android:textSize="@dimen/sp_16" />
+</LinearLayout>

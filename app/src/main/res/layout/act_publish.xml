@@ -1,0 +1,416 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:baselineAligned="false">
+
+    <RelativeLayout
+        android:background="@color/bg_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fitsSystemWindows="true">
+
+        <LinearLayout
+            android:id="@+id/lin_root"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/titlebar_height"
+                android:background="@color/white">
+
+                <ImageView
+                    android:id="@+id/iv_back"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:gravity="center_vertical"
+                    android:paddingLeft="@dimen/dp16"
+                    android:paddingRight="@dimen/dp16"
+                    android:src="@mipmap/titlebar_back" />
+
+                <TextView
+                    android:id="@+id/tv_next"
+                    android:layout_width="@dimen/dp60"
+                    android:layout_height="@dimen/dp26"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="@dimen/dp16"
+                    android:background="@drawable/shape2_d8d8d8"
+                    android:clickable="false"
+                    android:gravity="center"
+                    android:text="@string/release"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/sp_14" />
+
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dimen_1px"
+                android:background="@color/divider" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:focusable="true"
+                        android:focusableInTouchMode="true"
+                        android:orientation="vertical">
+
+                        <com.lcworld.haiwainet.framework.widget.edit.MentionEditText
+                            android:id="@+id/et_content"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@null"
+                            android:ellipsize="end"
+                            android:gravity="top"
+                            android:hint="发布新鲜事…"
+                            android:focusable="false"
+                            android:focusableInTouchMode="false"
+                            android:maxLength="2000"
+                            android:minLines="3"
+                            android:paddingLeft="@dimen/dp16"
+                            android:paddingTop="@dimen/dp12"
+                            android:paddingRight="@dimen/dp16"
+                            android:paddingBottom="@dimen/dp90"
+                            android:textColor="@color/color_black"
+                            android:textColorHint="@color/d8d8d8"
+                            android:textSize="18sp" />
+
+                        <com.lcworld.haiwainet.framework.widget.ShowGridView
+                            android:id="@+id/gv_pic"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/dimen_15"
+                            android:layout_marginRight="15dp"
+                            android:numColumns="3"
+                            android:paddingBottom="@dimen/dp8" />
+
+                        <FrameLayout
+                            android:id="@+id/fl_center_circle"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/dp16"
+                            android:layout_marginBottom="@dimen/dp8"
+                            android:visibility="gone">
+
+                            <LinearLayout
+                                android:id="@+id/lin_left"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/dp8"
+                                android:layout_marginRight="@dimen/dp8"
+                                android:background="@drawable/shape2_40_d8d8d8"
+                                android:orientation="horizontal"
+                                android:visibility="visible">
+
+                                <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+                                    android:id="@+id/rv_circle"
+                                    android:layout_width="@dimen/dp20"
+                                    android:layout_height="@dimen/dp20"
+                                    android:layout_margin="@dimen/dp2"
+                                    android:scaleType="centerCrop"
+                                    android:src="@mipmap/ic_launcher"
+                                    app:roundHeight="@dimen/dp2"
+                                    app:roundWidth="@dimen/dp2" />
+
+                                <TextView
+                                    android:id="@+id/tv_circle_name"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="center_vertical"
+                                    android:layout_marginLeft="@dimen/dp6"
+                                    android:layout_marginRight="@dimen/dp8"
+                                    android:lineHeight="@dimen/dp14"
+                                    android:text="中国北京大学"
+                                    android:textColor="@color/a797E8B"
+                                    android:textSize="@dimen/sp_12" />
+                            </LinearLayout>
+
+                            <ImageView
+                                android:id="@+id/iv_delete_circle"
+                                android:layout_width="@dimen/dp16"
+                                android:layout_height="@dimen/dp16"
+                                android:layout_gravity="right"
+                                android:src="@mipmap/photo_delete" />
+                        </FrameLayout>
+
+                        <LinearLayout
+                            android:id="@+id/list_circle"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/dp16"
+                            android:layout_marginTop="@dimen/dp40"
+                            android:orientation="vertical"
+                            android:visibility="gone">
+
+                            <LinearLayout
+                                android:id="@+id/lins_tocircle"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginRight="@dimen/dp16"
+                                android:orientation="horizontal"
+                                android:paddingBottom="@dimen/dp14">
+
+                                <TextView
+                                    android:id="@+id/tv_circle"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="发布到圈子"
+                                    android:textColor="@color/a19191B"
+                                    android:textSize="@dimen/sp_16" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginLeft="@dimen/dp8"
+                                    android:text="认识更多知音好友"
+                                    android:textColor="@color/color_A0A3AF"
+                                    android:textSize="@dimen/sp_14" />
+
+                                <View
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1" />
+
+                                <ImageView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="right|center_vertical"
+                                    android:src="@mipmap/into_circle" />
+                            </LinearLayout>
+                            <!-- 与底部的高度不能设置为32，因为滑动到底部时会与位置那行冲突-->
+                            <RelativeLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="@dimen/dp24">
+
+                                <androidx.recyclerview.widget.RecyclerView
+                                    android:id="@+id/my_circle"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="@dimen/dp16" />
+
+                                <ImageView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_alignParentRight="true"
+                                    android:src="@mipmap/meng_liebiao" />
+                            </RelativeLayout>
+
+                        </LinearLayout>
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/dimen_1px"
+                            android:layout_marginLeft="@dimen/space_screen"
+                            android:layout_marginRight="@dimen/space_screen"
+                            android:background="@color/divider"
+                            android:visibility="gone" />
+
+                        <LinearLayout
+                            android:id="@+id/ll_news"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/dp16"
+                            android:layout_marginTop="@dimen/dp16"
+                            android:layout_marginRight="@dimen/dp16"
+                            android:layout_marginBottom="@dimen/dp48"
+                            android:background="@drawable/shape2_33_d8d8d8"
+                            android:orientation="vertical">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="@dimen/dp5"
+                                android:background="#f6f6f6"
+                                android:gravity="center_vertical"
+                                android:orientation="horizontal">
+
+
+                                <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+                                    android:id="@+id/iv_news"
+                                    android:layout_width="@dimen/dp46"
+                                    android:layout_height="@dimen/dp46"
+                                    android:layout_marginRight="@dimen/dimen_10"
+                                    android:scaleType="centerCrop"
+                                    android:src="@mipmap/ic_video_rectangle"
+                                    app:roundHeight="@dimen/dp2"
+                                    app:roundWidth="@dimen/dp2" />
+
+                                <TextView
+                                    android:id="@+id/tv_news"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="@dimen/dimen_10"
+                                    android:ellipsize="end"
+                                    android:gravity="center_vertical"
+                                    android:maxLines="2"
+                                    android:text="@string/content_more"
+                                    android:textColor="@color/color_515666"
+                                    android:textSize="@dimen/sp_14" />
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/dp100" />
+                        <View
+                            android:id="@+id/view_bottom"
+                            android:layout_width="match_parent"
+                            android:layout_height="290dp" />
+                    </LinearLayout>
+                </ScrollView>
+
+                <LinearLayout
+                    android:id="@+id/lins_bottom"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentBottom="true"
+                    android:background="@color/white"
+                    android:orientation="vertical">
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="0.5dp"
+                        android:background="@color/d8d8d8_alpha50" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp46"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingLeft="@dimen/dp16"
+                        android:visibility="visible">
+
+                        <TextView
+                            android:id="@+id/tv_adress"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:drawableLeft="@mipmap/sheetdialog_location"
+                            android:drawablePadding="@dimen/dp3"
+                            android:gravity="center_vertical"
+                            android:text="公开位置"
+                            android:textColor="@color/a19191B"
+                            android:textSize="@dimen/sp_16" />
+
+                        <com.lcworld.haiwainet.framework.widget.switchbutton.SwitchView
+                            android:id="@+id/address_switch"
+                            android:layout_width="@dimen/dp28"
+                            android:layout_height="@dimen/dp18"
+                            android:layout_centerVertical="true"
+                            android:layout_marginLeft="@dimen/dp10"
+                            android:layout_toRightOf="@+id/tv_adress"
+                            app:hasShadow="true"
+                            app:primaryColor="@color/a6bcbff"
+                            app:primaryColorDark="@color/a6bcbff" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/lin_soft"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp44"
+                        android:background="@color/f7f7f7">
+
+                        <LinearLayout
+                            android:id="@+id/lin_picture"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:gravity="center">
+
+                            <ImageView
+                                android:id="@+id/iv_picture"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:src="@mipmap/sheetdialog_picture" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/lin_attention"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:gravity="center">
+
+                            <ImageView
+                                android:id="@+id/iv_attention"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:src="@mipmap/sheetdialog_user" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/lin_huati"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:gravity="center">
+
+                            <ImageView
+                                android:id="@+id/iv_huati"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:src="@mipmap/sheetdialog_topic" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/lin_circle"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:gravity="center">
+
+                            <ImageView
+                                android:id="@+id/iv_circle"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:src="@mipmap/sheetdialog_circle" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+
+            </RelativeLayout>
+
+        </LinearLayout>
+        <FrameLayout
+            android:id="@+id/container"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:elevation="6dp" />
+    </RelativeLayout>
+
+
+
+    <FrameLayout
+        android:id="@+id/bottom_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="68dp"
+        android:layout_marginBottom="16dp"
+        android:background="@color/transparent" />
+
+    <View
+        android:id="@+id/touch_outside"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#66000000"
+        android:soundEffectsEnabled="false"
+        android:alpha="0"
+        android:visibility="gone"
+        />
+</RelativeLayout>

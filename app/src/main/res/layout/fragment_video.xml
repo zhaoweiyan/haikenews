@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_tab"
+    android:orientation="vertical">
+
+    <View
+        android:id="@+id/view_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"/>
+    <View
+        android:id="@+id/view_top"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dimen_44" />
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/ll_all_move"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/transparent"
+        android:descendantFocusability="blocksDescendants"
+        android:fillViewport="true"
+        android:focusableInTouchMode="true"
+        android:overScrollMode="never"
+        app:elevation="0dp">
+
+        <LinearLayout
+            android:id="@+id/tab_linear"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <com.flyco.tablayout.ImgSlidingTabLayout
+                android:id="@+id/layout_top"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginRight="@dimen/dp16"
+                android:layout_weight="1"
+                app:tl_indicator_height="4dp"
+                app:tl_indicator_width="22dp"
+                app:tl_tab_padding="12dp"
+                app:tl_textSelectColor="#19191B"
+                app:tl_textUnselectColor="#19191B"
+                app:tl_text_select_Bold="true"
+                app:tl_text_select_size="18sp"
+                app:tl_textsize="18sp" />
+
+            <ImageView
+                android:id="@+id/iv_search"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="@dimen/dp16"
+                android:src="@mipmap/video_search" />
+
+            <com.lcworld.haiwainet.framework.widget.AudioOutline
+                android:id="@+id/lin_audio"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/shape_2_44a8fe"
+                android:orientation="horizontal"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/tv_audio"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="@dimen/dp16"
+                    android:drawableRight="@mipmap/remind_news"
+                    android:gravity="center_vertical"
+                    android:text="@string/listener_audio" />
+
+                <com.airbnb.lottie.LottieAnimationView
+                    android:id="@+id/live_ing"
+                    android:layout_width="@dimen/dp18"
+                    android:layout_height="@dimen/dp18"
+                    android:layout_marginRight="@dimen/dp1"
+                    android:gravity="center"
+                    android:visibility="gone"
+                    app:lottie_autoPlay="true"
+                    app:lottie_fileName="home_red.json"
+                    app:lottie_imageAssetsFolder="images"
+                    app:lottie_loop="true" />
+            </com.lcworld.haiwainet.framework.widget.AudioOutline>
+
+        </LinearLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.viewpager.widget.ViewPager
+        android:id="@+id/viewpage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior" />
+</LinearLayout>

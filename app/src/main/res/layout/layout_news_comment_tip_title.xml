@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+    <LinearLayout
+        android:id="@+id/ll_comment_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingLeft="@dimen/dp16"
+        android:paddingTop="@dimen/dp20"
+        android:paddingRight="@dimen/dp16"
+        android:paddingBottom="@dimen/dimen_5">
+
+        <ImageView
+            android:layout_width="3dp"
+            android:layout_height="16dp"
+            android:src="@mipmap/zhengwen_bkb" />
+
+        <TextView
+            android:id="@+id/tv_comment"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="7dp"
+            android:text="@string/detail_comment"
+            android:textColor="#202437"
+            android:textSize="18dp"
+            />
+
+        <TextView
+            android:id="@+id/tv_comment_num"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@+id/tv_pl"
+            android:layout_marginLeft="@dimen/dimen_5"
+            android:layout_toRightOf="@+id/tv_pl"
+            android:text="0"
+            android:textColor="#202437"
+            android:textSize="18dp" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingRight="@dimen/dp2">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+            android:id="@+id/iv_add"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scaleType="fitXY"
+            android:src="@mipmap/ic_add_pic"
+            android:visibility="gone"
+            app:roundHeight="@dimen/dp2"
+            app:roundWidth="@dimen/dp2" />
+
+        <RelativeLayout
+            android:id="@+id/ll_img"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_toEndOf="@+id/iv_add"
+            android:layout_toRightOf="@+id/iv_add">
+
+            <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+                android:id="@+id/iv_icon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:scaleType="centerCrop"
+                android:src="@mipmap/ic_video_rectangle"
+                app:roundHeight="@dimen/dp2"
+                app:roundWidth="@dimen/dp2" />
+
+            <ImageView
+                android:id="@+id/iv_del"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/iv_icon"
+                android:layout_alignRight="@+id/iv_icon"
+                android:layout_marginTop="@dimen/dimen_2"
+                android:layout_marginRight="@dimen/dp2"
+                android:src="@mipmap/photo_delete" />
+            <!--            android:layout_alignParentTop="true"-->
+            <!--            android:layout_alignParentRight="true"-->
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+</RelativeLayout>

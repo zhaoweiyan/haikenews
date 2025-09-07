@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/lins_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_item_news"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <include layout="@layout/include_divider_spacing" />
+
+    <include layout="@layout/include_divider_line" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp4"
+        android:layout_marginBottom="@dimen/dp16">
+
+        <CheckBox
+            android:id="@+id/cb_edit"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/checkbox_favorite_selector"
+            android:button="@null"
+            android:visibility="gone"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <RelativeLayout
+            android:id="@+id/rl_video"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toEndOf="@id/cb_edit"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <LinearLayout
+                android:id="@+id/ll_video"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dimen_16"
+                android:layout_marginRight="@dimen/dimen_16"
+                android:orientation="vertical">
+
+                <include layout="@layout/include_top_function"
+                    />
+
+
+                <TextView
+                    android:id="@+id/tv_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginBottom="8dp"
+                    android:ellipsize="end"
+                    android:lineSpacingMultiplier="1.2"
+                    android:maxLines="3"
+                    android:text="未知"
+                    android:textColor="#19191B"
+                    android:textSize="@dimen/font_xl" />
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp200">
+
+                    <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+                        android:id="@+id/img_src"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@mipmap/ic_video_rectangle"
+                        android:scaleType="centerCrop"
+                        app:roundHeight="@dimen/dp2"
+                        app:roundWidth="@dimen/dp2" />
+
+                    <LinearLayout
+                        android:id="@+id/live_state__bg"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/dp20"
+                        android:layout_marginLeft="@dimen/dp10"
+                        android:layout_marginTop="@dimen/dp10"
+                        android:background="@drawable/appointment_bg"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingLeft="@dimen/dp5"
+                        android:paddingRight="@dimen/dp5">
+
+                        <com.airbnb.lottie.LottieAnimationView
+                            android:id="@+id/live_ing"
+                            android:layout_width="@dimen/dp18"
+                            android:layout_height="@dimen/dp18"
+                            android:layout_marginRight="@dimen/dp1"
+                            android:gravity="center"
+                            android:visibility="gone"
+                            app:lottie_autoPlay="true"
+                            app:lottie_fileName="live_home.json"
+                            app:lottie_imageAssetsFolder="images"
+                            app:lottie_loop="true" />
+
+                        <TextView
+                            android:id="@+id/tv_live_state"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="直播中"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/sp_11" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/tv_play_count"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginLeft="@dimen/dp8"
+                        android:layout_marginBottom="@dimen/dp8"
+                        android:background="@drawable/bg_play_count"
+                        android:gravity="center_vertical"
+                        android:paddingLeft="@dimen/dp5"
+                        android:paddingTop="@dimen/dp2"
+                        android:paddingRight="@dimen/dp5"
+                        android:paddingBottom="@dimen/dp2"
+                        android:text="0人观看"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/sp_12" />
+
+                    <com.lcworld.haiwainet.framework.widget.jzvd.LiveListVideoStdView
+                        android:id="@+id/jzvd_live_hor"
+                        android:layout_width="@dimen/dp155"
+                        android:layout_height="@dimen/dp87"
+                        android:layout_alignParentRight="true"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginRight="@dimen/dp10"
+                        android:layout_marginBottom="@dimen/dp10"
+                        android:background="@drawable/white_shape_2"
+                        android:padding="@dimen/dp2"
+                        android:visibility="gone"
+                        android:scaleType="centerCrop"
+                        app:radius="10dp" />
+
+                    <com.lcworld.haiwainet.framework.widget.jzvd.LiveListVideoStdView
+                        android:id="@+id/jzvd_live_vertical"
+                        android:layout_width="@dimen/dp87"
+                        android:layout_height="@dimen/dp155"
+                        android:layout_alignParentRight="true"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginRight="@dimen/dp10"
+                        android:layout_marginBottom="@dimen/dp10"
+                        android:background="@drawable/white_shape_2"
+                        android:padding="@dimen/dp2"
+                        android:scaleType="centerCrop"
+                        android:visibility="gone"
+                        app:radius="10dp" />
+                </RelativeLayout>
+
+            </LinearLayout>
+
+        </RelativeLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</LinearLayout>

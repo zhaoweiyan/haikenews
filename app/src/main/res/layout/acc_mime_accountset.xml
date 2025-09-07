@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/page_base"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:id="@+id/ll_all"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dimen_44">
+
+            <ImageView
+                android:id="@+id/img_back"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:paddingLeft="16dp"
+                android:paddingRight="10dp"
+                android:src="@mipmap/titlebar_back" />
+
+            <TextView
+                android:id="@+id/tv_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:layout_marginLeft="@dimen/dimen_40"
+                android:text="@string/accountset"
+                android:textColor="@color/a19191B"
+                android:textSize="@dimen/dimen_18" />
+
+        </RelativeLayout>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="4dp"
+                    android:background="@color/divider" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/white"
+                    android:orientation="vertical">
+
+                    <RelativeLayout
+                        android:id="@+id/rl_phoneno"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dimen_50"
+                        android:background="@color/bg_content"
+                        android:orientation="horizontal"
+                        android:paddingLeft="@dimen/space_screen"
+                        android:paddingRight="@dimen/space_screen">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:text="@string/perfect_info_phonenum"
+                            android:textColor="@color/color_black"
+                            android:textSize="@dimen/font_l" />
+
+                        <TextView
+                            android:id="@+id/tv_phoneno"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentRight="true"
+                            android:layout_centerVertical="true"
+                            android:drawableRight="@mipmap/ic_arrows_right"
+                            android:drawablePadding="@dimen/dp6"
+                            android:text="111"
+                            android:textColor="@color/color_69"
+                            android:textSize="@dimen/font_norm" />
+
+                    </RelativeLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="2px"
+                        android:layout_marginLeft="@dimen/space_screen"
+                        android:layout_marginRight="@dimen/space_screen"
+                        android:background="@color/divider" />
+
+                    <RelativeLayout
+                        android:id="@+id/rl_account"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dimen_50"
+                        android:background="@color/bg_content"
+                        android:orientation="horizontal"
+                        android:paddingLeft="@dimen/space_screen"
+                        android:paddingRight="@dimen/space_screen">
+
+                        <TextView
+                            android:id="@+id/tv_account"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:text="@string/account"
+                            android:textColor="@color/color_black"
+                            android:textSize="@dimen/font_l" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentRight="true"
+                            android:layout_centerVertical="true"
+                            android:layout_gravity="center_vertical"
+                            android:src="@mipmap/ic_arrows_right" />
+
+                    </RelativeLayout>
+
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:background="#33D8D8D8"
+                    android:gravity="center_vertical"
+                    android:paddingLeft="@dimen/dimen_16"
+                    android:text="社交平台账号绑定"
+                    android:textColor="@color/color_A0A3AF" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/white"
+                    android:orientation="vertical">
+
+                    <RelativeLayout
+                        android:id="@+id/rl_wechat"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dimen_50"
+                        android:background="@color/bg_content"
+                        android:orientation="horizontal"
+                        android:paddingLeft="@dimen/space_screen"
+                        android:paddingRight="@dimen/space_screen">
+
+                        <TextView
+                            android:id="@+id/tv_wechat"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:text="@string/bindwechat"
+                            android:textColor="@color/text_black"
+                            android:textSize="@dimen/font_l" />
+
+                        <CheckBox
+                            android:id="@+id/cb_wechat"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentRight="true"
+                            android:layout_centerVertical="true"
+                            android:button="@drawable/checkbox_selector" />
+
+                    </RelativeLayout>
+
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="2px"
+                        android:layout_marginLeft="@dimen/space_screen"
+                        android:layout_marginRight="@dimen/space_screen"
+                        android:background="@color/divider" />
+
+                    <RelativeLayout
+                        android:id="@+id/rl_qq"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/ll_content"
+                        android:background="@color/bg_content"
+                        android:orientation="horizontal"
+                        android:paddingLeft="@dimen/space_screen"
+                        android:paddingRight="@dimen/space_screen">
+
+                        <TextView
+                            android:id="@+id/tv_qq"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:text="@string/bindqq"
+                            android:textColor="@color/text_black"
+                            android:textSize="@dimen/font_l" />
+
+                        <CheckBox
+                            android:id="@+id/cb_qq"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentRight="true"
+                            android:layout_centerVertical="true"
+                            android:button="@drawable/checkbox_selector" />
+
+                    </RelativeLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="2px"
+                        android:layout_marginLeft="@dimen/space_screen"
+                        android:layout_marginRight="@dimen/space_screen"
+                        android:background="@color/divider" />
+
+                    <RelativeLayout
+                        android:id="@+id/rl_weibo"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dimen_50"
+                        android:background="@color/bg_content"
+                        android:orientation="horizontal"
+                        android:paddingLeft="@dimen/space_screen"
+                        android:paddingRight="@dimen/space_screen">
+
+                        <TextView
+                            android:id="@+id/tv_weibo"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:text="@string/bindweibo"
+                            android:textColor="@color/text_black"
+                            android:textSize="@dimen/font_l" />
+
+                        <CheckBox
+                            android:id="@+id/cb_weibo"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentRight="true"
+                            android:layout_centerVertical="true"
+                            android:button="@drawable/checkbox_selector" />
+
+                    </RelativeLayout>
+
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:background="#33D8D8D8"
+                    android:gravity="center_vertical"
+                    android:paddingLeft="@dimen/dimen_16"
+                    android:textColor="@color/color_A0A3AF" />
+
+                <RelativeLayout
+                    android:id="@+id/rl_withdraw"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dimen_50"
+                    android:background="@color/bg_content"
+                    android:orientation="horizontal"
+                    android:paddingLeft="@dimen/space_screen"
+                    android:paddingRight="@dimen/space_screen">
+
+                    <TextView
+                        android:id="@+id/tv_withdraw"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:text="账号注销"
+                        android:textColor="@color/color_black"
+                        android:textSize="@dimen/font_l" />
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_gravity="center_vertical"
+                        android:src="@mipmap/ic_arrows_right" />
+
+                </RelativeLayout>
+
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/bottom_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="68dp"
+        android:layout_marginBottom="16dp"
+        android:background="@color/transparent" />
+
+</RelativeLayout>

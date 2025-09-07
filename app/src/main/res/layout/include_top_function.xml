@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?><!--评论点赞举报删除-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ll_top_function"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="15dp"
+    android:orientation="vertical"
+    android:visibility="gone">
+
+    <LinearLayout
+        android:id="@+id/lin_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:visibility="gone"
+        android:orientation="horizontal">
+
+        <FrameLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <com.lcworld.haiwainet.framework.widget.CircleImageView
+                android:id="@+id/iv_media"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@mipmap/defalut_avatar" />
+
+            <ImageView
+                android:id="@+id/iv_vip"
+                android:layout_width="@dimen/dp12"
+                android:layout_height="@dimen/dp12"
+                android:layout_gravity="right|bottom"
+                android:src="@mipmap/v_icon" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_media_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:singleLine="true"
+                android:text="周"
+                android:textColor="#19191B"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_media_position"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="6天前"
+                android:textSize="11sp"
+                android:visibility="visible" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/lins_attention"
+            android:layout_width="60dp"
+            android:layout_height="26dp"
+            android:background="@drawable/attention_shape"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:visibility="visible">
+
+            <ImageView
+                android:id="@+id/iv_attention"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:src="@mipmap/guanzhu_media" />
+
+            <TextView
+                android:id="@+id/tv_add"
+                android:layout_width="wrap_content"
+                android:layout_height="28dp"
+                android:layout_gravity="center"
+                android:layout_marginLeft="@dimen/dp2"
+                android:gravity="center"
+                android:text="关注"
+                android:textColor="#2592FC"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/iv_gengduo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/gengduo"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/lin_circle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+            android:id="@+id/circle_cover"
+            android:layout_width="@dimen/dp28"
+            android:layout_height="@dimen/dp28"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/ic_video_rectangle"
+            app:roundHeight="@dimen/dp2"
+            app:roundWidth="@dimen/dp2" />
+
+        <TextView
+            android:id="@+id/tv_circle_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp8"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="@string/content_more"
+            android:textColor="@color/a19191B"
+            android:textSize="@dimen/sp_14"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/iv_like_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-5dp"
+            android:paddingRight="-6dp"
+            android:src="@mipmap/icon_circle_unlike" />
+    </LinearLayout>
+</LinearLayout>

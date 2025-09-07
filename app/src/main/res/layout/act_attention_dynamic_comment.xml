@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/act_attention_dynamic_comment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:background="@color/white">
+
+            <ImageView
+                android:id="@+id/img_back"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:paddingLeft="@dimen/dimen_16"
+                android:paddingRight="10dp"
+                android:src="@mipmap/icon_details_back" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:text="评论详情"
+                android:textStyle="bold"
+                android:textColor="@color/a19191B"
+                android:textSize="18dp" />
+        </RelativeLayout>
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <!--//MyListView  评论详情-->
+            <com.lcworld.haiwainet.framework.widget.smartrefreash.CustomSmartRefreshLayout
+                android:id="@+id/smartrefresh_layout"
+                android:layout_width="match_parent"
+                android:layout_marginBottom="50dp"
+                app:srlReboundDuration="50"
+                android:background="@color/white"
+                android:layout_height="match_parent">
+
+                <com.lcworld.haiwainet.framework.widget.smartrefreash.CustomRefreshHeader
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <ListView
+                    android:id="@+id/sl_listview"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@color/white"
+                    android:divider="@color/white"
+                    android:dividerHeight="0dp" />
+
+                <com.lcworld.haiwainet.framework.widget.smartrefreash.CustomLoadMoreFooter
+                    android:layout_width="match_parent"
+                    app:srlDrawableProgress="@drawable/anim_pull_loading"
+                    android:layout_height="wrap_content" />
+            </com.lcworld.haiwainet.framework.widget.smartrefreash.CustomSmartRefreshLayout>
+
+            <include layout="@layout/sns_bottom_comment" />
+
+        </RelativeLayout>
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/bottom_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="68dp"
+        android:layout_marginBottom="16dp"
+        android:background="@color/transparent" />
+</RelativeLayout>
+
+
+

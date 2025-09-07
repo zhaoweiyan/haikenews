@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rel_title"
+    android:layout_width="match_parent"
+    android:layout_height="44dp"
+    android:background="@color/white">
+
+    <ImageView
+        android:id="@+id/img_back"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:paddingLeft="@dimen/dimen_16"
+        android:src="@mipmap/icon_details_back" />
+
+    <LinearLayout
+        android:id="@+id/ll_top"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="10dp"
+        android:layout_toRightOf="@+id/img_back"
+        android:layout_toLeftOf="@+id/img_more"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:visibility="gone"
+        >
+
+        <RelativeLayout
+            android:id="@+id/rel_header"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <com.lcworld.haiwainet.framework.widget.CircleImageView
+                android:id="@+id/civ_header"
+                android:layout_width="@dimen/dp26"
+                android:layout_height="@dimen/dp26"
+                android:src="@mipmap/defalut_avatar" />
+
+            <ImageView
+                android:id="@+id/iv_vip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@+id/civ_header"
+                android:layout_marginLeft="-9dp"
+                android:layout_toRightOf="@+id/civ_header"
+                android:src="@mipmap/v_icon" />
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/tv_author"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:ellipsize="end"
+            android:layout_marginLeft="7dp"
+            android:textColor="@color/a19191B"
+            android:textSize="14dp"
+            tools:text="作者" />
+
+        <ImageView
+            android:id="@+id/img_attention"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:paddingLeft="12dp"
+            android:paddingRight="16dp"
+            android:src="@mipmap/guanzhu_video" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/img_more"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true"
+        android:paddingLeft="10dp"
+        android:paddingRight="16dp"
+        android:src="@mipmap/icon_details_more" />
+</RelativeLayout>

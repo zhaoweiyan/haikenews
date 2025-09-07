@@ -1,0 +1,25 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:layout_marginLeft="5dp"
+        android:id="@+id/ic_launcher"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:src="@mipmap/ic_launcher"
+        android:layout_marginRight="5dp"
+        android:layout_gravity="center_vertical"/>
+
+    <TextView
+
+        android:id="@+id/tv_noti"
+        android:layout_width="wrap_content"
+        android:layout_height="25dp"
+        android:layout_toRightOf="@id/ic_launcher"
+        android:textColor="@color/black"
+        android:layout_centerVertical="true"
+        android:text="正在下载新版本..." />
+
+</LinearLayout>

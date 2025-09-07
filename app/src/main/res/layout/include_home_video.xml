@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rl_jzvd"
+    android:layout_width="match_parent"
+    android:layout_height="200dp">
+
+    <com.lcworld.haiwainet.framework.widget.jzvd.ListVideoStdView
+        android:id="@+id/jzvd_list_video"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:radius="@dimen/dp3" />
+
+    <RelativeLayout
+        android:id="@+id/rl_play_count"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true">
+
+        <TextView
+            android:id="@+id/tv_play_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp8"
+            android:layout_marginBottom="@dimen/dp8"
+            android:background="@drawable/bg_play_count"
+            android:gravity="center_vertical"
+            android:paddingLeft="@dimen/dp6"
+            android:paddingTop="@dimen/dp3"
+            android:paddingRight="@dimen/dp6"
+            android:paddingBottom="@dimen/dp3"
+            android:text="0次播放"
+            android:textColor="@color/white"
+            android:textSize="@dimen/sp_12" />
+
+        <TextView
+            android:id="@+id/tv_video_length"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_marginRight="@dimen/dp8"
+            android:layout_marginBottom="@dimen/dp8"
+            android:background="@drawable/longpic_shape"
+            android:gravity="center_vertical"
+            android:paddingLeft="@dimen/dp6"
+            android:paddingTop="@dimen/dp1"
+            android:paddingRight="@dimen/dp6"
+            android:paddingBottom="@dimen/dp3"
+            android:text="28:30"
+            android:textColor="@color/white"
+            android:textSize="@dimen/sp_12" />
+    </RelativeLayout>
+</RelativeLayout>

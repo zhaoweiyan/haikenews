@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/coorLyout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#00000000">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/constraintlayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#999999">
+
+            <com.lcworld.haiwainet.framework.widget.video.SmallJzvdstd
+                android:id="@+id/jzvdstd"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:visibility="visible"
+                app:layout_constraintBottom_toTopOf="@+id/bottom_comment"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+            </com.lcworld.haiwainet.framework.widget.video.SmallJzvdstd>
+            <!--            all children of Constraintlayout must have ids to use ConstraintSet-->
+            <!--            android:id="@+id/view1"  动态设置约束需要给所有控件加id-->
+            <View
+                android:id="@+id/view1"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:background="@drawable/bg_home_video_shadow_top"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <RelativeLayout
+                android:id="@+id/view2"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp44"
+                android:layout_marginTop="@dimen/dp44"
+                android:gravity="center_vertical"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:id="@+id/iv_back"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:paddingLeft="@dimen/dp16"
+                    android:src="@mipmap/icon_back_white" />
+
+                <ImageView
+                    android:id="@+id/iv_more"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_alignParentRight="true"
+                    android:paddingRight="@dimen/dp16"
+                    android:src="@mipmap/gengduo_white" />
+            </RelativeLayout>
+
+            <View
+                android:id="@+id/view3"
+                android:layout_width="match_parent"
+                android:layout_height="400dp"
+                android:background="@drawable/bg_home_video_shadow_bottom"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <androidx.constraintlayout.widget.Guideline
+
+                android:id="@+id/guideline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintGuide_end="34dp" />
+
+            <TextView
+                android:id="@+id/tv_share_num"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="36dp"
+                android:gravity="center"
+                android:text="0"
+                android:textColor="#ffffff"
+                android:textSize="@dimen/sp_12"
+                android:visibility="visible"
+                app:layout_constraintBottom_toTopOf="@id/bottom_comment"
+                app:layout_constraintLeft_toLeftOf="@+id/guideline"
+                app:layout_constraintRight_toRightOf="@+id/guideline" />
+
+            <com.lcworld.haiwainet.framework.widget.video.ShareBanner
+                android:id="@+id/vp_share"
+                android:layout_width="@dimen/dp32"
+                android:layout_height="@dimen/dp32"
+                android:layout_marginBottom="@dimen/dp8"
+                android:gravity="center"
+                app:layout_constraintBottom_toTopOf="@+id/tv_share_num"
+                app:layout_constraintLeft_toLeftOf="@+id/guideline"
+                app:layout_constraintRight_toRightOf="@+id/guideline" />
+
+            <TextView
+                android:id="@+id/tv_comment_num"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dp28"
+                android:gravity="center"
+                android:text="0"
+                android:textColor="#ffffff"
+                android:textSize="@dimen/sp_12"
+                android:visibility="visible"
+                app:layout_constraintBottom_toTopOf="@+id/vp_share"
+                app:layout_constraintLeft_toLeftOf="@+id/guideline"
+                app:layout_constraintRight_toRightOf="@+id/guideline" />
+
+            <ImageView
+                android:id="@+id/iv_comment"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_marginBottom="@dimen/dp6"
+                android:gravity="center"
+                android:src="@mipmap/icon_pinglun"
+                app:layout_constraintBottom_toTopOf="@+id/tv_comment_num"
+                app:layout_constraintLeft_toLeftOf="@+id/guideline"
+                app:layout_constraintRight_toRightOf="@+id/guideline" />
+
+            <TextView
+                android:id="@+id/tv_like_num"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dp26"
+                android:gravity="center"
+                android:text="0"
+                android:textColor="#ffffff"
+                android:textSize="@dimen/sp_12"
+                android:visibility="visible"
+                app:layout_constraintBottom_toTopOf="@+id/iv_comment"
+                app:layout_constraintLeft_toLeftOf="@+id/guideline"
+                app:layout_constraintRight_toRightOf="@+id/guideline" />
+
+
+            <com.airbnb.lottie.LottieAnimationView
+                android:id="@+id/like_lottie"
+                android:layout_width="@dimen/dp44"
+                android:layout_height="@dimen/dp44"
+                android:layout_marginBottom="@dimen/dp2"
+                android:gravity="center"
+                android:visibility="visible"
+                app:layout_constraintBottom_toTopOf="@+id/tv_like_num"
+                app:layout_constraintLeft_toLeftOf="@+id/guideline"
+                app:layout_constraintRight_toRightOf="@+id/guideline"
+                app:lottie_fileName="small_like.json"
+                app:lottie_imageAssetsFolder="images" />
+
+            <ImageView
+                android:id="@+id/like_img"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dp2"
+                android:gravity="center"
+                android:src="@mipmap/small_unlike"
+                android:visibility="gone"
+                app:layout_constraintBottom_toTopOf="@+id/tv_like_num"
+                app:layout_constraintLeft_toLeftOf="@+id/guideline"
+                app:layout_constraintRight_toRightOf="@+id/guideline" />
+
+
+            <com.lcworld.haiwainet.framework.widget.CircleImageView
+                android:id="@+id/iv_attention_avatar"
+                android:layout_width="@dimen/dp48"
+                android:layout_height="@dimen/dp48"
+                android:layout_marginBottom="@dimen/dp35"
+                android:gravity="center"
+                app:border_color="@color/white"
+                app:border_width="1dp"
+                app:layout_constraintBottom_toTopOf="@+id/like_lottie"
+                app:layout_constraintLeft_toLeftOf="@+id/guideline"
+                app:layout_constraintRight_toRightOf="@+id/guideline"
+                app:srcCompat="@mipmap/defalut_avatar" />
+
+            <ImageView
+                android:id="@+id/iv_vip"
+                android:layout_width="@dimen/dp14"
+                android:layout_height="@dimen/dp14"
+                android:layout_marginBottom="@dimen/dp3"
+                android:src="@mipmap/v_icon"
+                app:layout_constraintBottom_toBottomOf="@+id/iv_attention"
+                app:layout_constraintRight_toRightOf="@+id/iv_attention_avatar"
+                 />
+
+            <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+                android:id="@+id/iv_attention"
+                android:layout_width="@dimen/dp22"
+                android:layout_height="@dimen/dp18"
+                android:layout_marginBottom="@dimen/dp30"
+                android:gravity="center"
+                android:src="@mipmap/guanzhu_video"
+                app:layout_constraintBottom_toTopOf="@+id/like_lottie"
+                app:layout_constraintLeft_toLeftOf="@+id/guideline"
+                app:layout_constraintRight_toRightOf="@+id/guideline"
+                app:roundHeight="@dimen/dp2"
+                app:roundWidth="@dimen/dp2"
+                app:srcCompat="@mipmap/guanzhu_video" />
+
+
+            <com.airbnb.lottie.LottieAnimationView
+                android:id="@+id/attention_lottie"
+                android:layout_width="@dimen/dp22"
+                android:layout_height="@dimen/dp18"
+                android:layout_marginBottom="@dimen/dp22"
+                android:gravity="center"
+                android:visibility="invisible"
+                app:layout_constraintBottom_toTopOf="@+id/like_lottie"
+                app:layout_constraintLeft_toLeftOf="@+id/guideline"
+                app:layout_constraintRight_toRightOf="@+id/guideline"
+                app:lottie_fileName="attention.json"
+                app:lottie_imageAssetsFolder="images" />
+
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/clyout_quanzi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_marginTop="@dimen/dp11"
+                android:layout_marginBottom="@dimen/dp36"
+                android:background="@drawable/shape_2_solid_a_f6f7fb"
+                android:visibility="visible"
+                app:layout_constraintBottom_toTopOf="@+id/bottom_comment"
+                app:layout_constraintLeft_toLeftOf="parent">
+
+                <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+                    android:id="@+id/circle_cover"
+                    android:layout_width="@dimen/dp20"
+                    android:layout_height="@dimen/dp20"
+                    android:layout_margin="@dimen/dp2"
+                    android:scaleType="centerCrop"
+                    android:src="@mipmap/ic_video_rectangle"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:roundHeight="@dimen/dp2"
+                    app:roundWidth="@dimen/dp2" />
+
+                <TextView
+                    android:id="@+id/circle_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/dp2"
+                    android:layout_marginRight="@dimen/dp8"
+                    android:textColor="@color/a797E8B"
+                    android:textSize="@dimen/sp_12"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toRightOf="@+id/circle_cover"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <TextView
+                android:id="@+id/tv_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_marginBottom="11dp"
+                android:ellipsize="end"
+                android:maxWidth="275dp"
+                android:maxLines="5"
+                android:textColor="#ffffff"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toTopOf="@+id/clyout_quanzi"
+                app:layout_constraintLeft_toLeftOf="parent" />
+
+            <TextView
+                android:id="@+id/tv_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_marginBottom="8dp"
+                android:ellipsize="end"
+                android:lines="1"
+                android:maxWidth="200dp"
+                android:textColor="#ffffff"
+                android:textSize="18sp"
+                app:layout_constraintBottom_toTopOf="@+id/tv_title"
+                app:layout_constraintLeft_toLeftOf="parent" />
+
+            <View
+                android:id="@+id/bottom_comment"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="#000000"
+                app:layout_constraintBottom_toBottomOf="parent" />
+
+            <ImageView
+                android:id="@+id/iv_write"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginLeft="16dp"
+                android:layout_marginTop="13dp"
+                android:src="@mipmap/icon_xie"
+                app:layout_constraintLeft_toLeftOf="@+id/bottom_comment"
+                app:layout_constraintTop_toTopOf="@+id/bottom_comment"
+
+                />
+
+            <TextView
+                android:id="@+id/tv_wright"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="8dp"
+                android:text="你的评论也可以同样精彩"
+                android:textColor="#7fffffff"
+                android:textSize="16sp"
+                app:layout_constraintLeft_toRightOf="@id/iv_write"
+                app:layout_constraintTop_toTopOf="@+id/iv_write" />
+
+            <androidx.constraintlayout.widget.Group
+                android:id="@+id/bottom_comment_group"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="visible"
+                app:constraint_referenced_ids="iv_write,bottom_comment" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/lottie_double"
+            android:layout_width="300dp"
+            android:layout_height="300dp"
+            app:lottie_fileName="double_like.json"
+            app:lottie_imageAssetsFolder="images" />
+    </FrameLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

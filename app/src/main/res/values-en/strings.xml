@@ -1,0 +1,525 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+<!--        <string name="app_name">People´s Daily Overseas Edition</string>-->
+    <string name="app_name">Haike News</string>
+
+    <!--刷新加载-->
+    <string name="release_to_refresh">Release immediately refresh</string>
+    <string name="refreshing">Refreshing...</string>
+    <string name="refresh_succeed">Refresh succee</string>
+    <string name="refresh_fail">Refresh fail</string>
+    <string name="pullup_to_load">Pull up more</string>
+    <string name="release_to_load">Release immediately load</string>
+    <string name="loading">Loading...</string>
+    <string name="load_succeed">Load success</string>
+    <string name="load_fail">Load fail</string>
+    <string name="see_more">See more</string>
+
+    <string name="Is_refreshing">Refreshing</string>
+    <string name="pull_to_refresh">Pull-to-refresh</string>
+    <string name="Release_began_to_refresh">Release to refresh</string>
+    <string name="Date_last_updated">Last update time：</string>
+    <string name="Being_loaded">Loading</string>
+    <string name="The_load_more">Pull up to load more</string>
+    <string name="Release_the_start_loading">Release to begin loading</string>
+    <string name="The_last_loading_time">Last load time：</string>
+    <string name="view_header_last_time">Last refresh time：</string>
+    <!--常用-->
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="submit">Submit</string>
+    <string name="make">Found</string>
+    <string name="finish">Finish</string>
+    <string name="next">Next</string>
+    <string name="search">Search</string>
+
+    <string name="share">Share</string>
+    <string name="write_comments">Write comments</string>
+    <string name="test">Test</string>
+    <string name="avatar">Avatar</string>
+    <string name="nickname">Nickname</string>
+    <string name="sex">Sex</string>
+    <string name="address">Address</string>
+    <string name="phone">Phone</string>
+    <string name="fans">Fans</string>
+    <string name="my_fans">My Fans</string>
+    <string name="my_favorite">my favorite</string>
+    <string name="my_message">My Message</string>
+    <string name="my_dynamic">My Dynamic</string>
+    <string name="my_tracks">My Tracks</string>
+    <string name="my_attention">My Attention</string>
+    <string name="signature">Signature</string>
+    <string name="sign_in">Sign in</string>
+    <string name="something_article">something article</string>
+    <string name="something_new">Something new</string>
+    <string name="something_disclose">disclose</string>
+    <string name="release">Release</string>
+    <string name="publish">Publish</string>
+    <string name="login">Login</string>
+    <string name="special">Special</string>
+    <string name="activity">Activities</string>
+    <string name="send">Send</string>
+    <string name="send_captcha">Send verification code</string>
+    <string name="resend">Resend verification code</string>
+    <string name="no_content2">Sign: No content</string>
+    <string name="no_content">No content</string>
+    <string name="input_comment_content">please input comment content</string>
+    <string name="sign_in_succ">sign success</string>
+    <string name="cancel_succ">cancel success</string>
+    <string name="collection_succ">Collect success</string>
+    <string name="enter_search">please input search keyword</string>
+
+
+    <!--主页-->
+    <string name="home">Home</string>
+    <string name="nearby">Nearby</string>
+    <string name="discover">discover</string>
+    <string name="mine">Mine</string>
+    <string name="attention">ShiPin</string>
+    <string name="possi">Facts</string>
+    <string name="zdjtcyy">Click again will exit the application</string>
+
+    <!--首页列表-->
+    <string name="wonderful_picture">Wonderful picture</string>
+
+    <!--搜索页面-->
+    <string name="lshjl">Search history</string>
+    <string name="shsrc">Recent hot search</string>
+    <string name="composite">News</string>
+    <string name="disclose">Fact</string>
+    <string name="video">Video</string>
+    <string name="user">Member</string>
+
+    <!--正文详情页-->
+    <string name="to_report">I wanna tip-off</string>
+    <string name="related_news">Related news</string>
+    <string name="comment">Comments</string>
+    <string name="like">Up</string>
+    <string name="disclose_num">Facts</string>
+
+    <!--发布新鲜事页面-->
+    <string name="anonymity">Anonymity</string>
+    <string name="is_public">Is public</string>
+    <string name="relevance">Relevance</string>
+    <string name="send_info">Send info</string>
+    <string name="enter_content">Input content</string>
+    <string name="select_address">Select address</string>
+    <string name="reply_num">Replies</string>
+    <string name="publish_succ">Publish success</string>
+    <string name="place_finder">Search points</string>
+
+    <!--个人中心模块-->
+    <!--我的-->
+    <string name="system_settings">System settings</string>
+    <string name="set">Setting</string>
+    <string name="feedback">Feedback</string>
+    <string name="message">My message</string>
+    <string name="str_attention">Attention</string>
+    <string name="str_fans">Fans</string>
+    <string name="str_fresh_news">Fresh news</string>
+    <string name="str_small_video">Short video</string>
+    <!--设置页面-->
+    <string name="Only_under_the_WIFI_display_images">Only under the WIFI display images</string>
+    <string name="news_push">push notification</string>
+    <string name="night_mode">Night mode</string>
+    <string name="clear_cache">Clear cache</string>
+    <string name="about_haike">About haike</string>
+    <string name="language_switch">Language switch</string>
+    <string name="exit">Exit</string>
+    <string name="confirm_clear">Confirm clear cache?</string>
+    <string name="my_collect">My collect</string>
+    <string name="my_history">My history</string>
+    <string name="switch_account">Switch account</string>
+    <!-- 关于海客 -->
+    <string name="about">About Haike</string>
+    <string name="about_app_name">Haike news</string>
+    <string name="about_app_des">Haike News provides authoritative news information and current news analysis for global Chinese readers</string>
+    <string name="about_bottom">Copyright© 1997-2016 haiwainet.cn All rights reserved</string>
+
+    <string name="Please_input">Please input content</string>
+    <string name="enter_the_phone_number">Please input phone no</string>
+    <string name="phone_number_format_is_wrong">The phone no is wrong</string>
+
+    <string name="wdbl">My Facts</string>
+    <string name="gbxx">Personal Information</string>
+    <string name="dynamic">Dynamic</string>
+
+    <string name="no_friends">Need friends</string>
+    <string name="interested_in">People you might be interested in</string>
+
+    <!-- 读报 -->
+    <string name="news_read_system">Groups</string>
+    <string name="news_read_catalog">Catalog</string>
+    <string name="news_read_salacious">Layout</string>
+    <string name="news_read_off">Offline</string>
+    <string name="news_read_system_left">People\'s Daily</string>
+    <string name="news_read_system_right">People\'s Daily Overseas Edition</string>
+    <string name="news_catalog_page">Page</string>
+
+    <!-- 注册 -->
+    <string name="register">Register</string>
+    <string name="enter_captcha">Please enter the captcha</string>
+    <string name="captcha">Captcha</string>
+    <string name="register_pwd_null">Password can not be empty</string>
+    <string name="enter_phone">Please enter your phone number</string>
+    <string name="set_pwd">Password set</string>
+    <string name="phonenoexisted">Phone has existed</string>
+    <string name="phonenoverfiyerror">Phoneno verfy error</string>
+
+
+    <!--登录-->
+    <string name="login_hint">Login to explore more</string>
+    <string name="login_error_hint">phone no is wrong</string>
+    <string name="login_phone_error">phone no is wrong</string>
+    <string name="login_captcha_error">Verification code error</string>
+    <string name="new_pwd">Retrieve a password</string>
+    <string name="login_pwd_different">Login password inconsistent</string>
+    <string name="logging">Logining</string>
+    <string name="login_succ">Login success</string>
+    <string name="pleasewait">Please wait...</string>
+
+    <!--频道定制页面-->
+    <string name="channel_custom">Channel custom</string>
+    <string name="my_channel">My channels</string>
+    <string name="sort_channel">Hold down and drag the channel order</string>
+    <string name="add_channel">Click add Channel</string>
+
+    <!--签到页-->
+    <string name="Where_are_you">Where are you</string>
+    <string name="search_for_nearby_check_in_points">Search nearby sign points</string>
+
+    <string name="hello_world">Hello world!</string>
+    <string name="action_settings">Settings</string>
+    <string name="pwd_limit">0123456789abcdefghigklmnopqrstuvwxyzQWERTYUIOPASDFGHJKLZXCVBNM</string>
+    <!-- 主页底部 -->
+    <string name="tab_homepage">Homepage</string>
+    <string name="tab_live">Live</string>
+    <string name="tab_video">Video</string>
+    <string name="tab_newpaper">Newspaper</string>
+    <string name="tab_personnal">Mine</string>
+    <string name="tab_recoment">Recoment</string>
+
+    <string name="qqauthorizsuccess">Tencent QQ authoriz success</string>
+    <string name="weiboauthorizsuccess">SinaWeibo authoriz success</string>
+    <string name="wechatauthorizsuccess">Wechat authoriz success</string>
+    <string name="unbindsuccess">Unbind success</string>
+
+    <!-- 语言切换 -->
+    <string name="language_e">English</string>
+    <string name="language_t">Traditional Chinese</string>
+    <string name="language_s">Simplified Chinese</string>
+    <!-- 我的 -->
+    <string name="personal_head_name_default">Login</string>
+    <string name="personal_collectnews">Collections </string>
+    <string name="personal_rss">Subscribe</string>
+    <string name="personal_comment">Comments</string>
+    <string name="personal_msg">Information</string>
+    <string name="personal_item_1">Data memory time</string>
+    <string name="personal_item_2"> Display pictures on wi-fi only</string>
+    <string name="personal_item_3">Push notifications</string>
+    <string name="personal_item_4">Night mode </string>
+    <string name="personal_item_5">Switch language</string>
+    <string name="personal_item_6">Text size</string>
+    <string name="personal_item_7">Suggestion feedback</string>
+    <string name="personal_item_8">Clear cache</string>
+    <string name="personal_item_9">About Haike</string>
+    <string name="personal_week">Week</string>
+    <string name="personal_month">Month</string>
+    <string name="personal_s">S</string>
+    <string name="personal_t">T</string>
+    <string name="personal_e">E</string>
+    <string name="personal_large">L</string>
+    <string name="personal_middle">M</string>
+    <string name="personal_small">S</string>
+    <string name="personal_clear_cache">Whether to clear the cache</string>
+    <string name="bottom_line">I also have a bottom line</string>
+    <string name="user_agreement">User agreement</string>
+    <string name="privacy_policy">Privacy policy</string>
+    <!-- 登录 -->
+    <string name="logout">Logout</string>
+    <string name="login_name">Please input Haike account/email</string>
+    <string name="login_pwd">Please input login password</string>
+    <string name="login_pwd_again">Input password again</string>
+    <string name="login_forget_pwd">Forget password?</string>
+    <string name="login_other_way">The other way to log in</string>
+    <string name="login_register_name">Fast register  account</string>
+    <string name="login_existing_account">Login existingaccount</string>
+    <string name="verification_phone">Please verify phone number</string>
+    <string name="login_nolessthansix">password not allow less than six letter</string>
+
+    <!-- 注册 -->
+    <string name="register_email">Please input email</string>
+    <string name="register_pwd">Set a login password(6-16 numbers or letters)</string>
+    <string name="register_pwd_again">Please input password again</string>
+    <string name="post">Submit</string>
+    <string name="fast_register">Use the third party software to register fastly</string>
+    <string name="fast_register_email">Register by email</string>
+    <string name="register_protocol">Already read and accepted the Haike News Service Agreement</string>
+    <string name="register_sucess">Login was successful</string>
+    <string name="register_username_illegal">User name is not valid</string>
+    <string name="register_has_illegalwork">Contains words that are not allowed to register</string>
+    <string name="register_username_exsit">User name already exists</string>
+    <string name="register_email_format">Email format is incorrect</string>
+    <string name="register_email_noregister">Email is not allowed to register</string>
+    <string name="register_email_registed">Email has been registered</string>
+    <string name="register_username_null">User name cannot be empty</string>
+
+    <!-- 找回密码 -->
+    <string name="find_pwd">Retrieve password</string>
+    <string name="find_pwd_email">Please input your registered email</string>
+    <string name="find_pwd_success">Retrieve password success</string>
+    <string name="find_pwd_fail">Retrieve password failed</string>
+    <!-- 栏目管理 -->
+    <string name="manager_my_column">My channels</string>
+    <string name="manager_more_column">More channels</string>
+    <string name="manager_sort_delete">Re-order/Delete</string>
+    <string name="manager_click_column">(Tap to add channels)</string>
+    <string name="manager_type_column">Classified channels </string>
+    <string name="manager_country_column">Country channels</string>
+    <string name="manager_sort_pull">(Drag to sort channels)</string>
+    <string name="subject">Suject</string>
+    <!-- 完善个人信息 -->
+    <string name="perfect_info">Improve personal information</string>
+    <string name="perfect_info_name">Name</string>
+    <string name="perfect_info_phonenum">Phone</string>
+    <string name="perfect_info_phonenum_hint">(Optional)</string>
+    <string name="perfect_info_email">Email</string>
+    <string name="perfect_info_email_hint">Used to retrieve password(required)</string>
+    <string name="perfect_info_sex">Gender</string>
+    <string name="perfect_info_man">Male</string>
+    <string name="perfect_info_women">Female</string>
+    <string name="perfect_info_addr">Address</string>
+    <string name="perfect_info_addr_hint">(Required)</string>
+    <string name="perfect_info_finish">Finish</string>
+    <!-- 新闻列表 -->
+    <string name="news_list_original">Original</string>
+    <string name="news_list_stick">Sticky</string>
+    <!-- 个人信息 -->
+    <string name="personinfo">Personal information</string>
+    <string name="personinfo_headpic">Image</string>
+    <string name="personinfo_name">Name</string>
+    <string name="personinfo_phonenum">Telephone number</string>
+    <string name="personinfo_email">Email</string>
+    <string name="personinfo_sex">Gender</string>
+    <string name="personinfo_addr">Address</string>
+
+
+    <!--关注-->
+    <string name="nearby_people">People Nearby</string>
+    <string name="change">Change group</string>
+    <string name="concern">Concern each other</string>
+    <string name="each_concern">Concern</string>
+    <string name="detail_comment">Comment</string>
+    <string name="praise">Praise</string>
+    <string name="replay">Write Back</string>
+    <string name="shield">Accurate Shielding</string>
+    <string name="no_interest">Uninterest</string>
+    <string name="content">Content Boring</string>
+    <string name="have_seen">Have Seen</string>
+    <string name="un_think">Not want to see:</string>
+    <string name="antistop">KeyWord</string>
+    <string name="guanli_wo">Manage my attention</string>
+    <string name="man">People</string>
+    <string name="delete">Delete</string>
+    <string name="no_in">Unfollow</string>
+    <string name="tr_ue">Confirm</string>
+    <string name="sta_address">Address</string>
+    <string name="sign_tr">Signature</string>
+    <string name="sign_save">Save</string>
+    <string name="to_zan">He just uped</string>
+    <string name="pet_name">change nickname</string>
+    <string name="place_login">Please login first</string>
+    <string name="please_login">login</string>
+    <string name="add_attention">Need friends</string>
+    <string name="confirm_no_in">Confirm Uninterest？</string>
+
+    <!-- 意见反馈 -->
+    <string name="feedback_content_hint">Fill in your feedback here</string>
+    <string name="feedback_phone_hint">Please leave your email(optional)</string>
+    <!-- 订阅专题 -->
+    <string name="subcribe">Special subscribe</string>
+    <string name="manager">Management</string>
+    <string name="subject_has_more">See more</string>
+    <!-- 收藏新闻 -->
+    <string name="collect">Collect news</string>
+    <string name="collect_least_one">Please select at least one</string>
+    <!-- 新闻详情 -->
+    <string name="news_detail_relations">Related news</string>
+    <string name="news_detail_video">Related videos</string>
+    <string name="news_detail_comment">Latest comments</string>
+    <!-- 上传图片 -->
+    <string name="takephoto">Photograph</string>
+    <string name="takepic">Album</string>
+    <string name="upload_success">Image upload  successfully</string>
+    <string name="upload_fail">Image upload failed</string>
+    <string name="tip_onemoretap2quit">Return and exit again</string>
+    <string name="photo_error">Add photo error</string>
+    <!-- 搜索 -->
+    <string name="search_input">Input keywords to search</string>
+    <string name="search_hot">Recent hot search</string>
+    <string name="search_history">Search history </string>
+    <string name="search_clear_history">Clear search history</string>
+    <!-- 第三方登录分享 -->
+    <string name="share_completed">Sharing Pictures successfully</string>
+    <string name="share_canceled">Cancel your snaring</string>
+    <string name="share_error">Sharing unsuccessfully, something wrong with you network? Try again</string>
+    <string name="login_cancle">Cancel login</string>
+    <string name="login_error">Authorization failed</string>
+    <string name="no_wechat_client">Wechat installed  failed, please check it</string>
+    <!-- 评论相关 -->
+    <string name="comment_edit_hint">My point of view...</string>
+    <string name="comment_deidt_input">Input comments...</string>
+    <string name="comment_edit_confirm">Publish</string>
+    <string name="comments">Comments</string>
+    <string name="comment_edit_hinting">Quality comments will be displayed on the front...</string>
+    <string name="comment_submit">Submit</string>
+    <string name="comment_reply_pos">Floor</string>
+    <string name="comment_success">Comment on success</string>
+    <string name="comment_click_good_success">Click good success</string>
+    <string name="comment_no_null">Comment cannot be empty</string>
+
+    <!-- 左上角二维码 -->
+    <string name="qr_code_save">Save to phone photo album</string>
+    <string name="qr_code_wchat">Recommended for WeChat friends</string>
+    <string name="qr_code_qq">Recommended for QQ friends</string>
+    <!-- 时间显示 -->
+    <string name="just">just</string>
+    <string name="minutes_ago">minutes ago</string>
+    <string name="half_hour_ago">Half an hour ago</string>
+    <string name="hours_ago">hours ago</string>
+    <string name="days_ago">days ago</string>
+    <string name="half_month_ago">half a month ago</string>
+    <string name="months_ago">months ago</string>
+    <string name="half_year_ago">half a year ago</string>
+    <string name="years_ago">years ago</string>
+    <!-- 版本升级 -->
+    <string name="update">Update</string>
+    <string name="edite">Edit</string>
+    <string name="version">Version</string>
+
+    <string name="network_error">Network Error</string>
+    <!-- 其他 -->
+    <string name="video_no_network">Currently no network, can not play</string>
+    <string name="no_network">Currently no network, please check network </string>
+    <string name="qcode_content">Sweep the two-dimensional code, download the APP news hiknet</string>
+    <string name="video_format_error">Temporary does not support the video format</string>
+    <string name="loadmore_last_page">Currently is the last page</string>
+    <string name="skip_ad_page">Skip ad page</string>
+    <string name="input_legal_email">Please enter a valid email address</string>
+    <string name="comment_ding">Please log in first, and then point like</string>
+    <string name="wechat_install_warning">Please install Wechat APP first！</string>
+
+    <string name="register_email_null">Email cannot be empty</string>
+    <string name="ci">times</string>
+    <string name="QQ">QQ</string>
+
+    <string name="xinxianshi_share">#Put new things#</string>
+    <string name="shareto">Share to</string>
+    <string name="xinlang">Sina Weibo</string>
+    <string name="qqzone">Qzone</string>
+    <string name="wechat">Wechat</string>
+    <string name="friendcirle">Wechat timeline</string>
+    <string name="qiandaonum">People Signed in</string>
+    <string name="selectphoto">Selection from handset album</string>
+    <string name="lastrefreshtime">Last update time：</string>
+
+    <string name="accountset">Account and Security</string>
+    <string name="account">Change a password</string>
+    <string name="bindwechat">Wechat</string>
+    <string name="bindweibo">Sina weibo</string>
+    <string name="bindqq"> QQ</string>
+    <string name="VideoView_error_text_unknown">This video cannot be played</string>
+    <string name="VideoView_error_button">Confirm</string>
+    <string name="contact_way">Contact information（compulsory)</string>
+    <string name="feedback_remind">Please input feedback</string>
+    <string name="act_title_not_empty">请输入活动标题</string>
+    <string name="act_thumb_not_empty">请添加封面</string>
+    <string name="act_content_not_empty">请输入正文</string>
+    <string name="failed_image">封面上传失败</string>
+    <string name="act_edit_country">国家</string>
+    <string name="act_edit_province">省/直辖市</string>
+    <string name="act_edit_city">城市</string>
+    <string name="input_address">请输入详细地点</string>
+    <string name="input_currLng_currLat">详细地点经纬度获取失败</string>
+    <string name="compear_time">结束时间应该大于开始时间</string>
+    <string name="person_num">活动人数不能为空</string>
+    <string name="person_money">活动费用不能为空</string>
+    <string name="activity_type">活动类型不能为空</string>
+    <string name="activity_msg">必要信息不能为空</string>
+    <string name="act_edit_succ">活动发布成功</string>
+    <string name="input_username">请输入真实姓名</string>
+    <string name="input_phone">请输入手机号</string>
+    <string name="input_country_register">请输入报名地址</string>
+    <string name="input_address_register">请输入报名详细地址</string>
+    <string name="input_email">请输入邮箱</string>
+    <string name="registeract_succ">活动报名成功</string>
+    <string name="cnonnot_delete">进行中、已结束的活动不能进行删除操作</string>
+    <string name="cannot_edit">该活动状态不允许编辑</string>
+    <string name="activity_fee">免费</string>
+    <string name="act_out">户外</string>
+    <string name="act_chat_send">发表</string>
+    <string name="not_null">输入不能为空</string>
+    <string name="act_comment">发表</string>
+    <string name="person_num_zero">活动人数不能小于1</string>
+    <string name="money_num_zero">活动费用不能小于0</string>
+    <string name="no_join_act">暂时还没有参与活动哦~</string>
+    <string name="no_publish_act">暂时还没有发布活动哦~</string>
+    <string name="no_baoming">暂无报名</string>
+    <string name="no_act_chat">暂无咨询</string>
+    <string name="msg_not_null">消息不能为空</string>
+    <string name="send_msg_succ">群发成功</string>
+    <string name="register_comment">报名后方可评论</string>
+    <string name="already_register">已报名</string>
+    <string name="now_register">立即报名</string>
+    <string name="register_manager">活动管理</string>
+    <string name="full_register">活动名额已满</string>
+    <string name="no_passing">未通过审核</string>
+    <string name="no_media_fresh">暂无新鲜事</string>
+    <string name="no_media_video">暂无短视频</string>
+    <string name="no_media_act">暂无活动</string>
+    <string name="no_media_news">暂无服务</string>
+    <string name="stop_register">此状态禁止报名</string>
+    <string name="report_comment">举报评论问题</string>
+    <string name="report_chat">举报咨询问题</string>
+    <string name="report_act">举报活动问题</string>
+    <string name="no_sign">No description has been added yet</string>
+    <string name="noattion">You haven not followed yet, go take a look now</string>
+    <string name="pwd_input_rule">Please enter a combination of 6 to 20 letters and numbers, and ensure that the two inputs are consistent</string>
+    <string name="findpwd_input_phone">Please enter the phone number linked to your account</string>
+    <string name="haikehao">haikehao</string>
+    <string name="know_ad">Learn more</string>
+    <string name="unshield">unshield</string>
+    <string name="unshield_reason">Not interested in this advertisement</string>
+    <string name="report_reason">Advertisements involving fraud and falsification, etc</string>
+    <string name="find_circle">find circle</string>
+    <string name="topic_select">topic select</string>
+    <string name="clock_in">clock</string>
+    <string name="all_cirlce">all circle</string>
+    <string name="my_like">my like</string>
+    <string name="hotcircle">hot circle</string>
+    <string name="my_circle">my circle</string>
+    <string name="look_all">look all</string>
+    <string name="living">直播中</string>
+    <string name="listener_audio">listener video</string>
+    <string name="listenin">listen in</string>
+    <string name="pause">pause</string>
+    <string name="changing">change</string>
+    <string name="like_up">like</string>
+    <string name="tofindcircle">去发现圈子</string>
+    <string name="chosen">video</string>
+    <string name="injoin_circle">injoin circle</string>
+    <string name="publishing">publishing</string>
+    <string name="publish_failed">publish failed</string>
+    <string name="flash">24-hour flash</string>
+    <string name="haicircle">haifriend circle</string>
+    <string name="dkplayer_error_message">Something went wrong, please try again later</string>
+    <string name="dkplayer_wifi_tip">You are currently using the mobile network, and continuing to play will consume traffic</string>
+    <string name="dkplayer_locked">已锁定</string>
+    <string name="dkplayer_unlocked">已解锁</string>
+    <string name="dkplayer_lock_tip">请先解锁屏幕</string>
+    <string name="play_last_video">play last video</string>
+    <string name="full_screen">full screen</string>
+    <string name="swipe_up">Swipe up to watch</string>
+
+</resources>

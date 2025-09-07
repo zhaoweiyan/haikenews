@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.lcworld.haiwainet.framework.widget.TitleBarView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:leftImage="@mipmap/titlebar_back"
+            app:myTextColor="#202437"
+            app:name="我的消息" />
+
+        <!--新增关注-->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:orientation="horizontal"
+            android:paddingLeft="@dimen/dp16"
+            android:paddingTop="@dimen/dp14"
+            android:paddingRight="@dimen/dp16"
+            android:paddingBottom="@dimen/dp14">
+
+            <RelativeLayout
+                android:id="@+id/rl_attention"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:id="@+id/img_attention"
+                    android:layout_width="@dimen/dp44"
+                    android:layout_height="@dimen/dp44"
+                    android:src="@mipmap/add" />
+
+                <TextView
+                    android:id="@+id/tv_attention"
+                    android:layout_marginTop="@dimen/dimen_4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:includeFontPadding="false"
+                    android:layout_marginLeft="@dimen/dimen_12"
+                    android:layout_toRightOf="@+id/img_attention"
+                    android:text="新增关注"
+                    android:textColor="@color/a19191B"
+                    android:textSize="@dimen/dimen_16" />
+
+                <TextView
+                    android:includeFontPadding="false"
+                    android:id="@+id/tv_attention_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/tv_attention"
+                    android:layout_marginLeft="@dimen/dimen_12"
+                    android:layout_marginTop="3dp"
+                    android:layout_toRightOf="@+id/img_attention"
+                    android:text="暂无新关注"
+                    android:textColor="#A0A3AF"
+                    android:textSize="@dimen/sp_12" />
+
+                <TextView
+                    android:id="@+id/tv_attention_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:text="08-10 112:07"
+                    android:textColor="@color/color_B0B0B0"
+                    android:textSize="@dimen/sp_12"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/tv_attention_num"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/tv_attention_time"
+                    android:layout_alignParentRight="true"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/shape_circle_f8151e"
+                    android:gravity="center"
+                    android:paddingLeft="@dimen/dp5"
+                    android:paddingRight="@dimen/dp5"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/sp_12"
+                    android:visibility="gone" />
+
+            </RelativeLayout>
+
+            <ImageView
+                android:id="@+id/iv_attention_more"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:layout_gravity="center_vertical"
+                android:src="@mipmap/enter" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:layout_marginLeft="@dimen/dp72"
+            android:background="@color/divider" />
+
+        <!--收到的赞-->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:orientation="horizontal"
+            android:paddingLeft="@dimen/dp16"
+            android:paddingTop="@dimen/dp14"
+            android:paddingRight="@dimen/dp16"
+            android:paddingBottom="@dimen/dp14">
+
+            <RelativeLayout
+                android:id="@+id/rl_praise"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:id="@+id/img_praise"
+                    android:layout_width="@dimen/dimen_44"
+                    android:layout_height="@dimen/dimen_44"
+                    android:src="@mipmap/fabulous_news" />
+
+                <TextView
+                    android:id="@+id/tv_praise"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/dimen_4"
+                    android:includeFontPadding="false"
+                    android:layout_marginLeft="@dimen/dimen_12"
+                    android:layout_toRightOf="@+id/img_praise"
+                    android:text="收到的赞"
+                    android:textColor="@color/a19191B"
+                    android:textSize="@dimen/dimen_16" />
+
+                <TextView
+                    android:id="@+id/tv_praise_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/tv_praise"
+                    android:layout_marginLeft="@dimen/dimen_12"
+                    android:layout_marginTop="3dp"
+                    android:includeFontPadding="false"
+                    android:layout_toRightOf="@+id/img_praise"
+                    android:text="暂无收到的赞"
+                    android:textColor="#A0A3AF"
+                    android:textSize="@dimen/sp_12" />
+
+                <TextView
+                    android:id="@+id/tv_praise_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:text="08-10 112:07"
+                    android:textColor="@color/color_B0B0B0"
+                    android:textSize="@dimen/sp_12"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/tv_praise_num"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/tv_praise_time"
+                    android:layout_alignParentRight="true"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/shape_circle_f8151e"
+                    android:gravity="center"
+                    android:paddingLeft="@dimen/dp5"
+                    android:paddingRight="@dimen/dp5"
+                    android:text="0"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/sp_12"
+                    android:visibility="gone" />
+
+            </RelativeLayout>
+
+            <ImageView
+                android:id="@+id/iv_praise_more"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:layout_gravity="center_vertical"
+                android:src="@mipmap/enter"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:layout_marginLeft="@dimen/dp72"
+            android:background="@color/divider" />
+
+        <!--评论回复-->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:orientation="horizontal"
+            android:paddingLeft="@dimen/dp16"
+            android:paddingTop="@dimen/dp14"
+            android:paddingRight="@dimen/dp16"
+            android:paddingBottom="@dimen/dp14">
+
+            <RelativeLayout
+                android:id="@+id/rl_comment"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:id="@+id/img_comment_news"
+                    android:layout_width="@dimen/dimen_44"
+                    android:layout_height="@dimen/dimen_44"
+                    android:src="@mipmap/comment_news" />
+
+                <TextView
+                    android:id="@+id/tv_comment_reply"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/dimen_12"
+                    android:includeFontPadding="false"
+                    android:layout_marginTop="@dimen/dimen_4"
+                    android:layout_toRightOf="@+id/img_comment_news"
+                    android:text="评论/回复"
+                    android:textColor="@color/a19191B"
+                    android:textSize="@dimen/dimen_16" />
+
+                <TextView
+                    android:id="@+id/tv_comment_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/tv_comment_reply"
+                    android:layout_marginLeft="@dimen/dimen_12"
+                    android:layout_marginTop="3dp"
+                    android:includeFontPadding="false"
+                    android:layout_toRightOf="@+id/img_comment_news"
+                    android:text="暂无评论/回复消息"
+                    android:textColor="#A0A3AF"
+                    android:textSize="@dimen/sp_12" />
+
+                <TextView
+                    android:id="@+id/tv_comment_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:text="08-10 112:07"
+                    android:textColor="@color/color_B0B0B0"
+                    android:textSize="@dimen/sp_12"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/tv_comment_num"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/tv_comment_time"
+                    android:layout_alignParentRight="true"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/shape_circle_f8151e"
+                    android:gravity="center"
+                    android:paddingLeft="@dimen/dp5"
+                    android:paddingRight="@dimen/dp5"
+                    android:text="0"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/sp_12"
+                    android:visibility="gone" />
+
+
+            </RelativeLayout>
+
+            <ImageView
+                android:id="@+id/iv_comment_more"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_gravity="center_vertical"
+                android:src="@mipmap/enter" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:background="@color/d8d8d8_alpha20" />
+
+        <!--活动提醒-->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:orientation="horizontal"
+            android:paddingLeft="@dimen/dp16"
+            android:paddingTop="@dimen/dp14"
+            android:paddingRight="@dimen/dp16"
+            android:paddingBottom="@dimen/dp14">
+
+            <RelativeLayout
+                android:id="@+id/rl_activity"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:id="@+id/img_activity"
+                    android:layout_width="@dimen/dimen_44"
+                    android:layout_height="@dimen/dimen_44"
+                    android:src="@mipmap/remind_news" />
+
+                <TextView
+                    android:id="@+id/tv_activity"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/dimen_12"
+                    android:layout_toRightOf="@+id/img_activity"
+                    android:text="系统通知"
+                    android:layout_marginTop="@dimen/dimen_4"
+                    android:includeFontPadding="false"
+                    android:textColor="@color/a19191B"
+                    android:textSize="@dimen/dimen_16" />
+
+                <TextView
+                    android:id="@+id/tv_activity_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/tv_activity"
+                    android:layout_marginLeft="@dimen/dimen_12"
+                    android:layout_marginTop="3dp"
+                    android:includeFontPadding="false"
+                    android:layout_toRightOf="@+id/img_activity"
+                    android:text="暂无通知提醒"
+                    android:textColor="#A0A3AF"
+                    android:textSize="@dimen/sp_12" />
+
+                <TextView
+                    android:id="@+id/tv_activity_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:textColor="@color/color_B0B0B0"
+                    android:textSize="@dimen/sp_12"
+                    android:visibility="visible"
+                    tools:text="08-10 112:07" />
+
+                <TextView
+                    android:id="@+id/tv_activity_num"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/tv_activity_time"
+                    android:layout_alignParentRight="true"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/bg_red_point_range"
+                    android:gravity="center"
+                    android:paddingLeft="@dimen/dp5"
+                    android:paddingRight="@dimen/dp5"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/sp_12"
+                    android:visibility="gone" />
+
+            </RelativeLayout>
+
+            <ImageView
+                android:id="@+id/iv_activity_more"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:layout_gravity="center_vertical"
+                android:src="@mipmap/enter"
+                android:visibility="gone" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/bottom_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="68dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="16dp"
+        android:background="@color/transparent" />
+</RelativeLayout>

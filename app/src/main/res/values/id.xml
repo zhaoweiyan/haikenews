@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="dgv_wobble_tag" type="id" />
+    <item name="cb_edit" type="id" />
+    <item type="id" name="bgaqrcode_camera_preview" />
+    <item type="id" name="iv_big_like" />
+</resources>

@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ll_adapter"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <include layout="@layout/include_divider_spacing" />
+
+    <include layout="@layout/include_divider_line" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/layout"
+        >
+
+        <CheckBox
+            android:id="@+id/cb_edit"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/checkbox_favorite_selector"
+            android:button="@null"
+            android:visibility="gone"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toEndOf="@id/cb_edit"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <LinearLayout
+                android:id="@+id/ll_all"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp">
+
+                <include layout="@layout/include_top_function" />
+
+                <TextView
+                    android:id="@+id/tv_content"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="中国首艘航母中国首艘航母中国首艘航母中国首艘航母中国首艘航母"
+                    android:textColor="#0D0D00"
+                    android:textSize="@dimen/font_xl_18" />
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/cl_image"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp">
+
+                    <!--单个大图-->
+                    <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+                        android:id="@+id/iv_one"
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:scaleType="centerCrop"
+                        android:src="@mipmap/ic_video_rectangle"
+                        app:layout_constraintDimensionRatio="16:9"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:roundHeight="@dimen/dimen_2"
+                        app:roundWidth="@dimen/dimen_2" />
+
+                    <!--两张图-->
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@+id/cl_two_img"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+                            android:id="@+id/iv_two_1"
+                            android:layout_width="0dp"
+                            android:layout_height="0dp"
+                            android:scaleType="centerCrop"
+                            android:src="@mipmap/ic_video_rectangle"
+                            app:layout_constraintDimensionRatio="1:1"
+                            app:layout_constraintEnd_toStartOf="@id/iv_two_2"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:roundHeight="@dimen/dimen_2"
+                            app:roundWidth="@dimen/dimen_2" />
+
+                        <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+                            android:id="@+id/iv_two_2"
+                            android:layout_width="0dp"
+                            android:layout_height="0dp"
+                            android:layout_marginLeft="5dp"
+                            android:scaleType="centerCrop"
+                            android:src="@mipmap/ic_video_rectangle"
+                            app:layout_constraintDimensionRatio="1:1"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toEndOf="@id/iv_two_1"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:roundHeight="@dimen/dimen_2"
+                            app:roundWidth="@dimen/dimen_2" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <!--三张图-->
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@+id/cl_three_img"
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:visibility="gone"
+                        app:layout_constraintDimensionRatio="20.5:9"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+                            android:id="@+id/iv_three_1"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:scaleType="centerCrop"
+                            android:src="@mipmap/ic_video_rectangle"
+                            app:layout_constraintDimensionRatio="16:9"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:roundHeight="@dimen/dimen_2"
+                            app:roundWidth="@dimen/dimen_2" />
+
+                        <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+                            android:id="@+id/iv_three_2"
+                            android:layout_width="0dp"
+                            android:layout_height="0dp"
+                            android:layout_marginLeft="5dp"
+                            android:scaleType="centerCrop"
+                            android:src="@mipmap/ic_video_rectangle"
+                            app:layout_constraintBottom_toTopOf="@id/iv_three_3"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toEndOf="@id/iv_three_1"
+                            app:layout_constraintTop_toTopOf="@id/iv_three_1"
+                            app:roundHeight="@dimen/dimen_2"
+                            app:roundWidth="@dimen/dimen_2" />
+
+                        <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+                            android:id="@+id/iv_three_3"
+                            android:layout_width="0dp"
+                            android:layout_height="0dp"
+                            android:layout_marginTop="5dp"
+                            android:scaleType="centerCrop"
+                            android:src="@mipmap/ic_video_rectangle"
+                            app:layout_constraintBottom_toBottomOf="@id/iv_three_1"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toStartOf="@id/iv_three_2"
+                            app:layout_constraintTop_toBottomOf="@id/iv_three_2"
+                            app:roundHeight="@dimen/dimen_2"
+                            app:roundWidth="@dimen/dimen_2" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <TextView
+                        android:id="@+id/tv_img_count"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="8dp"
+                        android:layout_marginBottom="8dp"
+                        android:background="@drawable/longpic_shape"
+                        android:gravity="center"
+                        android:includeFontPadding="false"
+                        android:paddingLeft="5dp"
+                        android:paddingTop="4dp"
+                        android:paddingRight="5dp"
+                        android:paddingBottom="4dp"
+                        android:text="共9张"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/font_xs_12"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent" />
+
+                    <ImageView
+                        android:id="@+id/iv_play"
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:src="@mipmap/play"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <!--评论内容   图片  标题-->
+
+                <LinearLayout
+                    android:id="@+id/ll_news"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/shape2_33_d8d8d8"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="@dimen/dp12">
+
+                    <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+                        android:id="@+id/iv_news_imag"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_vertical"
+                        android:background="@mipmap/catalog"
+                        android:scaleType="centerCrop"
+                        app:roundHeight="@dimen/dimen_2"
+                        app:roundWidth="@dimen/dimen_2" />
+
+                    <TextView
+                        android:id="@+id/tv_news_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginLeft="@dimen/dp10"
+                        android:layout_marginRight="7dp"
+                        android:ellipsize="end"
+                        android:maxLines="2"
+                        android:text="@string/content_more"
+                        android:textColor="#515666"
+                        android:textSize="14sp" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tv_comment_content"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/shape2_33_d8d8d8"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:paddingLeft="12dp"
+                    android:paddingTop="10dp"
+                    android:paddingRight="12dp"
+                    android:paddingBottom="10dp"
+                    android:textColor="#515666"
+                    android:textSize="14sp" />
+
+                <LinearLayout
+                    android:id="@+id/ll_circle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/shape2_33_d8d8d8"
+                    android:gravity="center_vertical"
+                    android:paddingLeft="2dp"
+                    android:paddingTop="2dp"
+                    android:paddingRight="8dp"
+                    android:paddingBottom="2dp">
+
+                    <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+                        android:id="@+id/iv_circle"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:scaleType="centerCrop"
+                        android:src="@mipmap/ic_launcher"
+                        app:roundHeight="2dp"
+                        app:roundWidth="2dp" />
+
+                    <TextView
+                        android:id="@+id/tv_circle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="8dp"
+                        android:text="哈佛大学"
+                        android:textColor="#797E8B"
+                        android:textSize="12sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/video_bottom"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/dp14"
+                    android:layout_marginBottom="@dimen/dp18"
+                    android:orientation="horizontal"
+                    android:visibility="gone">
+
+                    <com.lcworld.haiwainet.framework.widget.video.BehavierView
+                        android:id="@+id/behaivor_lyout"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp26" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/iv_baoliao"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginTop="@dimen/dp12"
+                android:layout_marginRight="@dimen/dp62"
+                android:src="@mipmap/ic_baoliao"
+                android:visibility="visible" />
+        </RelativeLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <include layout="@layout/include_dynamic_bottom" />
+</LinearLayout>

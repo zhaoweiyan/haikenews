@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/titlebar_height"
+
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:id="@+id/img_back"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:paddingLeft="12dp"
+                android:paddingRight="10dp"
+                android:src="@mipmap/titlebar_back" />
+
+            <TextView
+                android:id="@+id/tv_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:text="字号设置"
+                android:textColor="@color/text_black"
+                android:textSize="@dimen/dimen_18" />
+        </RelativeLayout>
+
+        <com.lcworld.haiwainet.ui.mine.view.XQJustifyTextView
+            android:id="@+id/tv_font_result"
+            android:layout_marginTop="@dimen/dp20"
+            android:layout_marginLeft="@dimen/dp16"
+            android:layout_marginRight="@dimen/dp16"
+            android:textSize="@dimen/dimen_26"
+            android:includeFontPadding="false"
+            android:lineHeight="@dimen/dimen_32"
+            android:textColor="@color/text_black"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="滑动下方按钮，预览字号设置效果" />
+        <TextView
+            android:layout_marginTop="@dimen/dp20"
+            android:layout_marginLeft="@dimen/dp16"
+            android:layout_marginRight="@dimen/dp16"
+            android:textSize="@dimen/dimen_12"
+            android:textColor="@color/color_8019191B"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="海外网 2019-09-20 06:02:24" />
+        <com.lcworld.haiwainet.ui.mine.view.XQJustifyTextView
+            android:id="@+id/tv_font_content"
+            android:layout_marginTop="@dimen/dp20"
+            android:layout_marginLeft="@dimen/dp16"
+            android:layout_marginRight="@dimen/dp16"
+            android:includeFontPadding="false"
+            android:lineHeight="@dimen/dimen_28"
+            android:textSize="@dimen/dimen_17"
+            android:textColor="@color/text_grey"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="滑动下方按钮，预览字号设置效果。设置成功后，可在正文页阅读时生效。" />
+    </LinearLayout>
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="@dimen/dimen_17"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+    <RelativeLayout
+        android:gravity="center_vertical"
+        android:layout_width="match_parent"
+        android:layout_height="150dp">
+
+        <LinearLayout
+            android:layout_marginTop="41dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="1dp"/>
+            <TextView
+                android:layout_weight="6"
+                android:background="#d8d8d8"
+                android:layout_width="0dp"
+                android:layout_height="1dp"/>
+            <TextView
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="1dp"/>
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:id="@+id/ll_little"
+                android:orientation="vertical"
+                android:layout_weight="1"
+                android:gravity="center_horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <!--文字-->
+                <TextView
+                    android:id="@+id/tv_little"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="小"
+                    android:textColor="#434448"
+                    android:textSize="16dp" />
+                <!-- 大小点 -->
+                <RelativeLayout
+
+                    android:id="@+id/rl_little"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    >
+
+                    <ImageView
+                        android:layout_marginTop="16dp"
+                        android:id="@+id/iv_little"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/gray_size_change" />
+
+                    <ImageView
+                        android:layout_marginTop="12dp"
+                        android:id="@+id/iv_little_press"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/blue_size_change" />
+                </RelativeLayout>
+
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/ll_normal"
+                android:orientation="vertical"
+                android:layout_weight="1"
+                android:gravity="center_horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <!--文字-->
+                <TextView
+                    android:id="@+id/tv_normal"
+                    android:textSize="16dp"
+                    android:text="标准"
+                    android:textColor="#434448"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <!-- 大小点 -->
+                <RelativeLayout
+                    android:id="@+id/rl_normal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    >
+
+                    <ImageView
+                        android:layout_marginTop="16dp"
+                        android:id="@+id/iv_normal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/gray_size_change" />
+
+                    <ImageView
+                        android:layout_marginTop="12dp"
+                        android:id="@+id/iv_normal_press"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone"
+                        android:background="@drawable/blue_size_change" />
+                </RelativeLayout>
+
+
+
+            </LinearLayout>
+            <LinearLayout
+                android:orientation="vertical"
+                android:id="@+id/ll_big"
+                android:layout_weight="1"
+                android:gravity="center_horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <!--文字-->
+                <TextView
+                    android:id="@+id/tv_big"
+                    android:textSize="16dp"
+                    android:text="大"
+                    android:textColor="#434448"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <!-- 大小点 -->
+                <RelativeLayout
+                    android:id="@+id/rl_big"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    >
+
+                    <ImageView
+                        android:layout_marginTop="16dp"
+                        android:id="@+id/iv_big"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/gray_size_change" />
+
+                    <ImageView
+                        android:layout_marginTop="12dp"
+                        android:id="@+id/iv_big_press"
+                        android:visibility="gone"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/blue_size_change" />
+                </RelativeLayout>
+
+            </LinearLayout>
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_weight="1"
+                android:id="@+id/ll_bigger"
+                android:gravity="center_horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <!--文字-->
+                <TextView
+                    android:id="@+id/tv_bigger"
+                    android:textSize="16dp"
+                    android:text="超大"
+                    android:textColor="#434448"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <!-- 大小点 -->
+                <RelativeLayout
+                    android:id="@+id/rl_bigger"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    >
+
+                    <ImageView
+                        android:layout_marginTop="16dp"
+                        android:id="@+id/iv_bigger"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/gray_size_change" />
+
+                    <ImageView
+                        android:layout_marginTop="12dp"
+                        android:id="@+id/iv_bigger_press"
+                        android:visibility="gone"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/blue_size_change" />
+                </RelativeLayout>
+
+
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </RelativeLayout>
+    <TextView
+        android:id="@+id/tv_finish"
+        android:gravity="center"
+        android:text="恢复默认"
+        android:textColor="@color/color_A0A3AF"
+        android:textSize="@dimen/dp16"
+        android:layout_width="match_parent"
+        android:layout_height="50dp" />
+    </LinearLayout>
+    <FrameLayout
+        android:id="@+id/bottom_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="68dp"
+        android:layout_marginBottom="16dp"
+        android:background="@color/transparent" />
+</RelativeLayout>

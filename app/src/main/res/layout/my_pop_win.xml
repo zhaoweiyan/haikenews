@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:id="@+id/rl_reply"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                    <ImageView
+                        android:id="@+id/iv_tit"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_marginRight="@dimen/dimen_45"/>
+                    <!--新闻弹窗-->
+
+                    <LinearLayout
+                        android:id="@+id/ll_reply"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/iv_tit"
+                        android:layout_marginLeft="@dimen/space_screen"
+                        android:background="@drawable/bg_sex_wi"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginRight="@dimen/dimen_5"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tv_sum"
+                                android:layout_width="match_parent"
+                                android:layout_height="0dp"
+                                android:layout_marginBottom="@dimen/space_screen"
+                                android:layout_marginTop="@dimen/space_screen"
+                                android:layout_weight="1"
+                                android:gravity="center"
+                                android:text="@string/shield"
+                                android:textColor="@color/gray" />
+
+                            <TextView
+                                android:id="@+id/tv_content"
+                                android:layout_width="match_parent"
+                                android:layout_height="0dp"
+                                android:layout_margin="@dimen/space_screen"
+                                android:layout_weight="1"
+                                android:gravity="center"
+                                android:text="@string/content"
+                                android:textColor="@color/bar_grey" />
+
+                            <include layout="@layout/horizontal_divider" />
+
+
+                            <TextView
+                                android:id="@+id/tv_nu"
+                                android:layout_width="match_parent"
+                                android:layout_height="0dp"
+                                android:layout_margin="@dimen/space_screen"
+                                android:layout_weight="1"
+                                android:gravity="center"
+                                android:textColor="@color/bar_grey" />
+
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginLeft="@dimen/dimen_5"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tv_no_in"
+                                android:layout_width="match_parent"
+                                android:layout_height="0dp"
+                                android:layout_margin="@dimen/space_screen"
+                                android:layout_weight="1"
+                                android:background="@color/blue"
+                                android:gravity="center"
+                                android:text="@string/no_interest"
+                                android:textColor="@color/white" />
+
+                            <TextView
+                                android:id="@+id/tv_have_seen"
+                                android:layout_width="match_parent"
+                                android:layout_height="0dp"
+                                android:layout_margin="@dimen/space_screen"
+                                android:layout_weight="1"
+                                android:gravity="center"
+                                android:text="@string/have_seen"
+                                android:textColor="@color/bar_grey" />
+
+                            <include layout="@layout/horizontal_divider" />
+
+                            <TextView
+                                android:id="@+id/tv_nu1"
+                                android:layout_width="match_parent"
+                                android:layout_height="0dp"
+                                android:layout_margin="@dimen/space_screen"
+                                android:layout_weight="1"
+                                android:gravity="center"
+                                android:textColor="@color/bar_grey" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <ImageView
+                        android:id="@+id/iv_tit_o"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_below="@+id/ll_reply"
+                        android:layout_marginRight="@dimen/dimen_45"
+                        android:rotation="180" />
+
+            </RelativeLayout>
+        </LinearLayout>
+    </ScrollView>
+    <!-- -->
+
+    <LinearLayout
+        android:id="@+id/ll_my"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="@dimen/space_screen"
+        android:orientation="vertical"
+        android:paddingLeft="@dimen/space_screen"
+        android:paddingRight="@dimen/space_screen"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_sex_wi"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_man"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/space_screen"
+                android:gravity="center"
+                android:text="@string/perfect_info_man"
+                android:textColor="@color/blue"
+                android:textSize="@dimen/font_xl" />
+
+            <include layout="@layout/horizontal_divider" />
+
+            <TextView
+                android:id="@+id/tv_woman"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/space_screen"
+                android:gravity="center"
+                android:text="@string/perfect_info_women"
+                android:textColor="@color/blue"
+                android:textSize="@dimen/font_xl" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/ll_ex"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_screen"
+            android:layout_marginTop="@dimen/dp20"
+            android:background="@drawable/bg_sex_wi"
+            android:paddingBottom="@dimen/space_screen"
+            android:paddingTop="@dimen/space_screen">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/cancel"
+                android:textColor="@color/blue"
+                android:textSize="@dimen/font_l" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <RelativeLayout
+        android:id="@+id/rl_reply_more"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_toEndOf="@+id/ll_my"
+        android:layout_toRightOf="@+id/ll_my">
+
+        <ImageView
+            android:id="@+id/iv_tit2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignRight="@+id/ll_reply_more"
+            android:layout_marginRight="@dimen/dimen_33"/>
+
+        <!--android:layout_width="@dimen/dimen_120"-->
+        <LinearLayout
+            android:id="@+id/ll_reply_more"
+            android:layout_width="148dp"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_below="@+id/iv_tit2"
+            android:layout_marginRight="@dimen/dimen_15"
+            android:background="@drawable/bg_sex_wi"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_cancel"
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                android:layout_gravity="center"
+                android:layout_marginBottom="@dimen/dimen_5"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp"
+                android:layout_marginTop="@dimen/dimen_5"
+                android:gravity="center"
+                android:paddingBottom="@dimen/dimen_5"
+                android:paddingTop="@dimen/dimen_5"
+                android:text="@string/no_in"
+                android:textColor="@color/color_black"
+                android:textSize="@dimen/font_norm" />
+
+            <TextView
+                android:id="@+id/tv_delecte"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_gravity="center"
+                android:layout_marginBottom="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp"
+                android:layout_marginTop="0dp"
+                android:background="@drawable/bg_sex_blue"
+                android:gravity="center"
+                android:paddingBottom="@dimen/dimen_5"
+                android:paddingTop="@dimen/dimen_5"
+                android:text="@string/delete"
+                android:textColor="@color/white"
+                android:textSize="@dimen/font_norm" />
+
+            <TextView
+                android:id="@+id/tv_attent"
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                android:layout_gravity="center"
+                android:layout_marginBottom="@dimen/dimen_5"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp"
+                android:layout_marginTop="@dimen/dimen_5"
+                android:gravity="center"
+                android:paddingBottom="@dimen/dimen_5"
+                android:paddingTop="@dimen/dimen_5"
+                android:text="@string/attention"
+                android:textColor="@color/color_black"
+                android:textSize="@dimen/font_norm" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/iv_tit2_o"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignRight="@+id/ll_reply_more"
+            android:layout_below="@+id/ll_reply_more"
+            android:layout_marginRight="@dimen/dimen_33"
+            android:rotation="180" />
+    </RelativeLayout>
+
+</RelativeLayout>

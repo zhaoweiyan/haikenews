@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/bg_content"
+    android:orientation="horizontal"
+    android:gravity="center"
+    android:padding="36dp" >
+
+    <RadioGroup
+        android:id="@+id/fontsize_rg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+         >
+
+        <RadioButton
+            android:id="@+id/fontsize_rb_1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableBottom="@drawable/radiobtn_selector_fontsize"
+            android:drawablePadding="8dp"
+            android:button="@null"
+            android:gravity="center"
+            android:text="@string/personal_large"
+            android:textColor="@color/font_norm_black"
+            android:textSize="@dimen/font_norm" />
+        
+        <View android:layout_width="100dp"
+            android:layout_height="1dp"
+            android:background="@color/divider"
+            android:layout_gravity="bottom"
+            android:layout_marginBottom="10dp"/>
+
+        <RadioButton
+            android:id="@+id/fontsize_rb_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableBottom="@drawable/radiobtn_selector_fontsize"
+            android:drawablePadding="8dp"
+            android:button="@null"
+            android:gravity="center"
+            android:text="@string/personal_middle"
+            android:textColor="@color/font_norm_black"
+            android:textSize="@dimen/font_norm" />
+        
+         <View android:layout_width="100dp"
+            android:layout_height="1dp"
+            android:background="@color/divider"
+            android:layout_gravity="bottom"
+            android:layout_marginBottom="10dp"/>
+
+        <RadioButton
+            android:id="@+id/fontsize_rb_3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableBottom="@drawable/radiobtn_selector_fontsize"
+            android:drawablePadding="8dp"
+            android:button="@null"
+            android:gravity="center"
+            android:text="@string/personal_small"
+            android:textColor="@color/font_norm_black"
+            android:textSize="@dimen/font_norm" />
+    </RadioGroup>
+
+</LinearLayout>

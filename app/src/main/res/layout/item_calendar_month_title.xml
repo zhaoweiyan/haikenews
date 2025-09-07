@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp20"
+    android:background="#ffffff"
+    android:layout_marginBottom="@dimen/dp16"
+    android:orientation="vertical">
+    <TextView
+        android:id="@+id/tv_month_title"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:textColor="@color/a19191B"
+        android:textSize="@dimen/sp_14"
+        tools:text="2016年10日" />
+</LinearLayout>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="@dimen/dp260"
+    android:layout_height="@dimen/dp146">
+
+    <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+        android:id="@+id/iv_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/a343435"
+        android:scaleType="centerCrop"
+        app:roundHeight="@dimen/dp2"
+        app:roundWidth="@dimen/dp2" />
+
+    <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/a343435_40"
+        android:scaleType="centerCrop"
+        app:roundHeight="@dimen/dp2"
+        app:roundWidth="@dimen/dp2" />
+
+    <LinearLayout
+        android:id="@+id/lin_jump_detail"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="@dimen/dp12"
+        android:layout_marginTop="@dimen/dp12"
+        android:layout_marginRight="@dimen/dp12"
+        android:layout_marginBottom="@dimen/dp12"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineHeight="@dimen/dimen_16"
+                android:text="@string/topic_select"
+                android:textColor="@color/ffffff_alpha30"
+                android:textSize="@dimen/sp_13" />
+
+            <TextView
+                android:id="@+id/hor_discussions_num"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:lineHeight="@dimen/dimen_16"
+                android:text="10000条评论"
+                android:textColor="@color/ffffff_alpha30"
+                android:textSize="@dimen/sp_13" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp16">
+
+            <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+                android:id="@+id/hor_topic_img"
+                android:layout_width="@dimen/dp82"
+                android:layout_height="@dimen/dp82"
+                android:layout_alignParentRight="true"
+                android:background="@mipmap/huati_moren"
+                android:scaleType="centerCrop"
+                app:roundHeight="@dimen/dp2"
+                app:roundWidth="@dimen/dp2" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="@dimen/dp1"
+                android:layout_toLeftOf="@+id/hor_topic_img">
+
+                <TextView
+                    android:id="@+id/hor_topic_content"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentLeft="true"
+                    android:ellipsize="end"
+                    android:lineHeight="@dimen/dp20"
+                    android:maxLines="2"
+                    android:text="1"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/sp_16"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/hor_join_topic"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/dp26"
+                    android:layout_alignParentLeft="true"
+                    android:layout_alignParentBottom="true"
+                    android:background="@drawable/bg_blue_frame"
+                    android:gravity="center"
+                    android:paddingLeft="@dimen/dp8"
+                    android:paddingRight="@dimen/dp8"
+                    android:text="参与讨论"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/sp_14" />
+
+            </RelativeLayout>
+
+        </RelativeLayout>
+
+
+    </LinearLayout>
+
+</RelativeLayout>

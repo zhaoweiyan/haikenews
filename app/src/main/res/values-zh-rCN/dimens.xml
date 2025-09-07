@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="dimen_400">400dp</dimen>
+    <dimen name="sp_24">24sp</dimen>
+    <dimen name="dp68">68dp</dimen>
+    <dimen name="dp188">188dp</dimen>
+    <dimen name="sp_15">15sp</dimen>
+    <dimen name="dp120">120dp</dimen>
+    <dimen name="dimen_143">143dp</dimen>
+    <dimen name="dp155">155dp</dimen>
+    <dimen name="dp87">87dp</dimen>
+    <dimen name="dp128">128dp</dimen>
+    <dimen name="dp156">156dp</dimen>
+    <dimen name="dp64">64dp</dimen>
+    <dimen name="dp172">172dp</dimen>
+    <dimen name="sp_14">14sp</dimen>
+    <dimen name="dp45">45dp</dimen>
+    <dimen name="dp260">260dp</dimen>
+    <dimen name="dp146">146dp</dimen>
+    <dimen name="sp_8">8sp</dimen>
+    <dimen name="dp135">135dp</dimen>
+    <dimen name="dp221">221dp</dimen>
+</resources>

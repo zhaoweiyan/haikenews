@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="false"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_01" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_02" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_03" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_04" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_05" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_06" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_07" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_08" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_09" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_10" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_11" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_12" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_13" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_14" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_15" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_16" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_17" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_18" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_19" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_20" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_21" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_22" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_23" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_24" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_25" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_26" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_27" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_28" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_29" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_30" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_31" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_32" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_33" />
+    <item android:duration="40" android:drawable="@drawable/refreshing_image_34" />
+</animation-list>

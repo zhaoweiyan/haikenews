@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:id="@+id/rk_background"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:background="@drawable/round_corner_border_white_protocol_bg"
+        android:paddingTop="@dimen/dp24">
+
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:lineHeight="@dimen/dp22"
+            android:text="提示"
+            android:textColor="@color/a19191B"
+            android:textSize="@dimen/sp_20" />
+
+        <com.lcworld.haiwainet.ui.mine.view.textalign.JustTextView
+            android:id="@+id/tv_appeal_message"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/tv_title"
+            android:layout_marginLeft="@dimen/dp20"
+            android:layout_marginTop="@dimen/dp16"
+            android:layout_marginRight="@dimen/dp20"
+            android:lineHeight="@dimen/dp21"
+            android:lineSpacingExtra="0.5dp"
+            android:text="@string/content_more"
+            android:textColor="@color/a19191B"
+            android:textSize="@dimen/sp_16" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/tv_appeal_message"
+            android:layout_marginLeft="@dimen/dp26"
+            android:layout_marginTop="@dimen/dp23"
+            android:layout_marginRight="@dimen/dp26"
+            android:layout_marginBottom="@dimen/dp27"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tv_giveup"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/dp44"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="放弃"
+                android:background="@drawable/shape2_d8d8d8"
+                android:textColor="@color/white"
+                android:textSize="@dimen/sp_16" />
+
+            <TextView
+                android:id="@+id/tv_appeal"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/dp44"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:layout_marginLeft="@dimen/dp11"
+                android:text="我要申诉"
+                android:background="@drawable/shape_2_44a8fe"
+                android:textColor="@color/white"
+                android:textSize="@dimen/sp_16" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

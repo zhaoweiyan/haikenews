@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <!--    0321问了慧姐，单行比多行的矮，不固定高度-->
+
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:lineHeight="@dimen/dp24"
+            android:maxLines="2"
+            android:paddingLeft="@dimen/dp16"
+            android:paddingTop="@dimen/dp10"
+            android:paddingRight="@dimen/dp23"
+            android:text="@string/content_more"
+            android:textColor="@color/a19191B"
+            android:textSize="@dimen/sp_16" />
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/audio_ing"
+            android:layout_width="@dimen/dp20"
+            android:layout_height="@dimen/dp20"
+            android:layout_marginTop="@dimen/dp10"
+            android:layout_marginRight="@dimen/dp16"
+            android:visibility="visible"
+            app:lottie_autoPlay="true"
+            app:lottie_fileName="live_audio.json"
+            app:lottie_imageAssetsFolder="images"
+            app:lottie_loop="true" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_audio_lenght"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp16"
+        android:layout_marginTop="@dimen/dp5"
+        android:lineHeight="@dimen/dp22"
+        android:text="10:20"
+        android:textColor="@color/color_A1A3AF"
+        android:textSize="@dimen/sp10" />
+
+    <View
+        android:id="@+id/tv_line"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp1"
+        android:layout_marginLeft="@dimen/dp16"
+        android:layout_marginTop="@dimen/dp12"
+        android:layout_marginRight="@dimen/dp16"
+        android:background="@color/d8d8d8_alpha30" />
+
+    <TextView
+        android:id="@+id/tv_all"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp49"
+        android:layout_marginTop="@dimen/dp12"
+        android:gravity="center"
+        android:text="已显示全部"
+        android:lineHeight="@dimen/dp16"
+        android:textColor="@color/A0A1A3"
+        android:textSize="@dimen/sp_13" />
+</LinearLayout>

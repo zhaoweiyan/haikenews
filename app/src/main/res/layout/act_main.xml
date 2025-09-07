@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ll_all"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical">
+
+
+    <RelativeLayout
+        android:id="@+id/fragment_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/ll_tab_bottom" />
+
+    <LinearLayout
+        android:id="@+id/ll_tab_bottom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="@color/color_F9FAFD"
+        android:orientation="vertical">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+
+            android:background="#0D000000" />
+
+        <LinearLayout
+            android:id="@+id/ll_bottom"
+            android:layout_width="match_parent"
+            android:layout_height="49dp"
+            android:background="@color/color_F9FAFD"
+            android:gravity="center_vertical">
+
+            <LinearLayout
+                android:id="@+id/bt_home"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+
+                <com.airbnb.lottie.LottieAnimationView
+                    android:id="@+id/iv_home"
+                    android:layout_width="27dp"
+                    android:layout_height="27dp"
+                    app:lottie_fileName="home.json"
+                    app:lottie_imageAssetsFolder="images" />
+
+                <TextView
+                    android:id="@+id/tv_home"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="@string/home"
+                    android:textColor="@color/btn_bottom_blue"
+                    android:textSize="@dimen/font_xs" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/bt_attention"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+
+                <com.airbnb.lottie.LottieAnimationView
+                    android:id="@+id/iv_video"
+                    android:layout_width="27dp"
+                    android:layout_height="27dp"
+                    app:lottie_fileName="video.json"
+                    app:lottie_imageAssetsFolder="images" />
+
+                <TextView
+                    android:id="@+id/tv_haikehao"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="@string/chosen"
+                    android:textColor="@color/btn_bottom_blue"
+                    android:textSize="@dimen/font_xs" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/bt_alerts"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+
+                <com.airbnb.lottie.LottieAnimationView
+                    android:id="@+id/iv_alerts"
+                    android:layout_width="27dp"
+                    android:layout_height="27dp"
+                    app:lottie_fileName="alerts.json"
+                    app:lottie_imageAssetsFolder="images" />
+
+                <TextView
+                    android:id="@+id/tv_alerts"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="快讯"
+                    android:textColor="@color/btn_bottom_blue"
+                    android:textSize="@dimen/font_xs" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/bt_discover"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+
+                <com.airbnb.lottie.LottieAnimationView
+                    android:id="@+id/iv_find"
+                    android:layout_width="27dp"
+                    android:layout_height="27dp"
+                    app:lottie_fileName="find.json"
+                    app:lottie_imageAssetsFolder="images" />
+
+                <TextView
+                    android:id="@+id/tv_discover"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="@string/haikehao"
+                    android:textColor="@color/btn_bottom_blue"
+                    android:textSize="@dimen/font_xs" />
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:id="@+id/bt_mine"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+
+                <com.airbnb.lottie.LottieAnimationView
+                    android:id="@+id/iv_mine"
+                    android:layout_width="27dp"
+                    android:layout_height="27dp"
+                    app:lottie_fileName="mine.json"
+                    app:lottie_imageAssetsFolder="images" />
+
+                <TextView
+                    android:id="@+id/tv_mine"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="@string/mine"
+                    android:textColor="@color/btn_bottom_blue"
+                    android:textSize="@dimen/font_xs" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/bottom_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/ll_tab_bottom"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="68dp"
+        android:layout_marginBottom="16dp"
+        android:background="@color/transparent" />
+
+</RelativeLayout>

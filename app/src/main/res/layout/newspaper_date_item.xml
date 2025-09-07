@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:custom="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="10dp">
+
+    <TextView
+        android:id="@+id/newspaper_date_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_centerVertical="true"
+        android:textColor="@color/font_norm_black"
+        android:textSize="@dimen/font_norm" />
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true">
+
+        <TextView
+            android:id="@+id/newspaper_offline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableLeft="@mipmap/panel_newspaper_selected"
+            android:drawablePadding="5dp"
+            android:text="@string/news_read_off"
+            android:textSize="@dimen/font_norm"
+            android:visibility="gone" />
+
+        <com.lcworld.haiwainet.ui.home.view.NumberProgressBar
+            android:id="@+id/newspaper_numberprogressbar"
+            style="@style/NumberProgressBar_Default"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            custom:progress="0" />
+
+        <ImageView
+            android:id="@+id/newspaper_download"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:padding="3dp"
+            android:src="@mipmap/panel_newspaper_download" />
+    </RelativeLayout>
+
+</RelativeLayout>

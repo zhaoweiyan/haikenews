@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="publish_huodong" translatable="false">发布活动</string>
+    <string name="hint_search_haike" translatable="false">今天要不要看世界</string>
+    <string name="search_content_is_empty" translatable="false">搜索内容不能为空</string>
+    <string name="editor_hint" translatable="false">正文</string>
+    <string name="editor_title" translatable="false">活动标题</string>
+    <string name="add_editor_cover" translatable="false">添加封面</string>
+    <string name="pre" translatable="false">上一步</string>
+    <string name="act_setting" translatable="false">活动设置</string>
+    <string name="act_type_title" translatable="false">活动分类</string>
+    <string name="search_haike_tag" translatable="false">搜索海客号</string>
+
+
+    <string name="all_haike_title" translatable="false">海客号</string>
+    <string name="act_basic_msg" translatable="false">基本信息</string>
+    <string name="act_country" translatable="false">活动城市</string>
+    <string name="act_location" translatable="false">详细地点</string>
+    <string name="act_location_adress" translatable="false">详细地址</string>
+    <string name="act_start_time" translatable="false">开始时间</string>
+    <string name="act_end_time" translatable="false">结束时间</string>
+    <string name="test_text" translatable="false">基督城和皇后镇穿越新西兰南岛七天经典自驾第二期多动火爆招募</string>
+    <string name="act_basic_set" translatable="false">活动设置</string>
+    <string name="act_type" translatable="false">活动类型</string>
+    <string name="act_msg_info" translatable="false">必要信息</string>
+    <string name="act_part_num">活动人数</string>
+    <string name="act_unit_person">人</string>
+    <string name="act_unit_rmb">RMB</string>
+    <string name="act_money">活动费用</string>
+    <string name="my_activity">我的活动</string>
+    <string name="my_act_released">我发布的</string>
+    <string name="my_act_joined">我参与的</string>
+    <string name="my_act_data">数据</string>
+    <string name="my_act_joiner">参与者</string>
+    <string name="my_act_edit">编辑活动</string>
+    <string name="my_act_chat">咨询</string>
+    <string name="my_act_chat_title">活动咨询</string>
+    <string name="my_act_comment_title">活动评论</string>
+    <string name="my_act_reply">回复</string>
+    <string name="act_detail" translatable="false">活动详情</string>
+    <string name="act_joined_num">已报名%1$s人</string>
+    <string name="act_publish_user">活动组织者</string>
+    <string name="act_group_user">活动发起人</string>
+    <string name="act_publish_user_follow">关注</string>
+    <string name="act_register_now">立即报名</string>
+    <string name="act_detail_tips" translatable="false">详情</string>
+
+    <string name="recommen_attention">推荐关注</string>
+    <string name="act_data" translatable="false">活动数据</string>
+    <string name="act_pay_free">免费</string>
+    <string name="act_invitation">活动邀请函</string>
+    <string name="act_register_rate">报名率</string>
+    <string name="act_register_num">报名</string>
+    <string name="save_picture">保存图片到相册</string>
+    <string name="cancel_join">取消报名</string>
+    <string name="act_all_register" translatable="false">全部报名</string>
+    <string name="act_has_register">已报名%1$s</string>
+    <string name="act_all_chat" translatable="false">全部咨询</string>
+    <string name="act_chat_reply" translatable="false">回答</string>
+    <string name="act_group_send_notice">群发通知</string>
+    <string name="act_search_joiner">搜手机号/姓名</string>
+    <string name="act_go_chat">提问</string>
+    <string name="act_group_go_chat">向活动发起人提问</string>
+    <string name="act_group_notify_edit_hint">报名活动通知内容</string>
+    <string name="act_joiner_detail_msg">详细信息</string>
+    <string name="act_joined_time">报名时间</string>
+    <string name="act_joined_real_name">真实姓名</string>
+    <string name="act_joiner_phone_num">手机号</string>
+    <string name="act_invitation_save_tips">长按二维码即可报名</string>
+    <string name="year">年</string>
+    <string name="month">月</string>
+    <string name="day">日</string>
+    <string name="act_register_msg">选择报名者需提交的信息</string>
+    <string name="act_email" translatable="false">E-mail</string>
+    <string name="act_address" translatable="false">通讯地址</string>
+    <string name="act_select_cover">选择封面</string>
+    <string name="act_email_input_hint">输入邮箱</string>
+    <string name="act_address_input_hint_01" translatable="false">国家 省 地区 街道</string>
+    <string name="act_address_input_hint_02" translatable="false">详细地址输入</string>
+    <string name="act_phone_input_hint">输入手机号</string>
+    <string name="act_real_name_hint">输入真实姓名</string>
+    <string name="act_look_detail">查看详情</string>
+
+</resources>

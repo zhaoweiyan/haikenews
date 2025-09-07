@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/dp8"
+    android:layout_marginRight="@dimen/dp8"
+    android:layout_marginBottom="@dimen/dp12"
+    android:background="@mipmap/special_bg"
+    android:orientation="vertical"
+    android:paddingLeft="@dimen/dp8"
+    android:paddingRight="@dimen/dp8">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="@dimen/dp14"
+        android:paddingRight="@dimen/dp2"
+        android:paddingBottom="@dimen/dp12">
+
+        <TextView
+            android:id="@+id/tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="精品"
+            android:includeFontPadding="false"
+            android:textColor="@color/a0096e0"
+            android:textSize="@dimen/sp_18"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toRightOf="@+id/tv"
+            android:text="节目"
+            android:includeFontPadding="false"
+            android:textColor="@color/a19191B"
+            android:textSize="@dimen/sp_18"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/lin_change"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@+id/tv"
+            android:layout_alignBottom="@+id/tv"
+            android:layout_alignParentRight="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginTop="@dimen/dp1"
+                android:src="@mipmap/icon_special_change" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp2"
+                android:lineHeight="@dimen/dp20"
+                android:text="@string/changing"
+                android:textColor="@color/a44A8FE"
+                android:textSize="@dimen/sp_13" />
+        </LinearLayout>
+
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        >
+
+        <com.lcworld.haiwainet.framework.widget.video.SpecialCardView
+            android:id="@+id/subject_card_view1"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:layout_alignParentLeft="true" />
+
+        <com.lcworld.haiwainet.framework.widget.video.SpecialCardView
+            android:id="@+id/subject_card_view2"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@+id/subject_card_view1"
+            android:layout_centerHorizontal="true" />
+
+        <com.lcworld.haiwainet.framework.widget.video.SpecialCardView
+            android:id="@+id/subject_card_view3"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@+id/subject_card_view1"
+            android:layout_alignParentRight="true" />
+    </RelativeLayout>
+</LinearLayout>

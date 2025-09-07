@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.zaaach.citypicker.view.AutoFitTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cp_hot_item_name"
+    android:layout_width="match_parent"
+    android:layout_height="36dp"
+    android:background="@drawable/bg_round_corner_city"
+    android:ellipsize="end"
+    android:gravity="center"
+    android:maxLines="2"
+    android:paddingLeft="4dp"
+    android:paddingRight="4dp"
+    android:text="中国"
+    android:textColor="#434448"
+    android:textSize="16dp" />

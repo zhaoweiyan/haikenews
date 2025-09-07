@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+
+    <LinearLayout
+        android:layout_width="@dimen/dimen_140"
+        android:layout_height="@dimen/dimen_196"
+        android:orientation="vertical"
+        android:layout_marginRight="@dimen/dimen_8"
+        android:gravity="center_horizontal"
+        android:background="@drawable/shape_5_grey_and_white">
+
+        <com.lcworld.haiwainet.framework.widget.CircleImageView
+            android:id="@+id/iv_avatar"
+            android:layout_width="@dimen/dimen_60"
+            android:layout_height="@dimen/dimen_60"
+            android:src="@mipmap/defalut_avatar"
+            android:textColor="@color/font_norm_black"
+            android:layout_marginTop="@dimen/dimen_10"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dimen_14"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="人民网"
+            android:textColor="@color/font_norm_black"
+            android:textSize="@dimen/font_l" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dimen_4"
+            android:layout_marginLeft="@dimen/dimen_8"
+            android:layout_marginRight="@dimen/dimen_8"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:text="三个地方树大根深广东韶关市"
+            android:textColor="@color/color_A0A3AF"
+            android:textSize="@dimen/font_norm" />
+
+        <Button
+            android:id="@+id/bt_attention_status"
+            android:layout_width="@dimen/dimen_70"
+            android:layout_height="28dp"
+            android:layout_marginTop="@dimen/dimen_10"
+            android:background="@drawable/shape_14_blue_and_white"
+            android:gravity="center"
+            android:textSize="@dimen/font_norm_14"
+            style="?android:attr/borderlessButtonStyle"/>
+
+
+    </LinearLayout>
+
+
+
+</LinearLayout>

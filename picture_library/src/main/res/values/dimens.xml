@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="margin_top">8dp</dimen>
+    <dimen name="dp3">3dp</dimen>
+    <dimen name="sp_16">16sp</dimen>
+    <dimen name="dp40">40dp</dimen>
+    <dimen name="dp26">26dp</dimen>
+    <dimen name="dp10">10dp</dimen>
+    <dimen name="dp44">44dp</dimen>
+    <dimen name="dp28">28dp</dimen>
+    <dimen name="dp18">18dp</dimen>
+
+</resources>

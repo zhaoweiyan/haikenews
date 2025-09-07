@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:id="@+id/ll_huati"
+    android:paddingLeft="@dimen/dp16"
+    android:paddingTop="@dimen/dp12"
+    android:paddingRight="@dimen/dp16"
+    android:paddingBottom="@dimen/dp12">
+
+    <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+        android:id="@+id/iv_huati"
+        android:layout_width="@dimen/dp48"
+        android:layout_height="@dimen/dp48"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/huati_moren"
+        app:roundHeight="@dimen/dp2"
+        app:roundWidth="@dimen/dp2" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="@dimen/dp10"
+        android:gravity="center_vertical"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_huati_title"
+            android:singleLine="true"
+            android:ellipsize="end"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/a19191B"
+            android:textSize="@dimen/sp_16" />
+
+        <TextView
+            android:id="@+id/tv_huati_content"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp4"
+            android:text="点击添加新话题"
+            android:textColor="@color/color_A0A3AF"
+            android:textSize="@dimen/sp_12" />
+    </LinearLayout>
+</LinearLayout>

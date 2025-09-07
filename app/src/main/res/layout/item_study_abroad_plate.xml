@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <com.lcworld.haiwainet.framework.widget.HorizontalScrollListenerView
+        android:id="@+id/scroll_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbarSize="3dp"
+        android:scrollbarStyle="outsideOverlay"
+        android:scrollbarThumbVertical="@drawable/bg_seekbar"
+        android:scrollbars="none">
+
+    </com.lcworld.haiwainet.framework.widget.HorizontalScrollListenerView>
+    <!--透明度已改-->
+    <SeekBar
+        android:id="@+id/sb"
+        android:layout_width="44dp"
+        android:layout_height="3dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="11dp"
+        android:paddingStart="0dp"
+        android:paddingLeft="0dp"
+        android:paddingEnd="0dp"
+        android:paddingRight="0dp"
+        android:progressDrawable="@drawable/bg_seekbar"
+        android:thumb="@drawable/bg_seekbar_thumb"
+        android:thumbOffset="0dp"
+        android:visibility="gone" />
+</LinearLayout>

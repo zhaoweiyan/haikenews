@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rel_comment"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/dimen_6"
+    android:paddingLeft="@dimen/dp10"
+    android:paddingRight="@dimen/dp10">
+
+    <RelativeLayout
+        android:id="@+id/ll_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingLeft="@dimen/dp6">
+
+        <RelativeLayout
+            android:id="@+id/rl_head"
+            android:layout_centerVertical="true"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <com.lcworld.haiwainet.framework.widget.CircleImageView
+                android:id="@+id/civ_header"
+                android:layout_width="@dimen/dp32"
+                android:layout_height="@dimen/dp32"
+                android:src="@mipmap/defalut_avatar" />
+
+            <ImageView
+                android:id="@+id/iv_vip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@+id/civ_header"
+                android:layout_marginLeft="-12dp"
+                android:layout_toRightOf="@+id/civ_header"
+                android:src="@mipmap/v_icon" />
+        </RelativeLayout>
+
+        <com.lcworld.haiwainet.ui.htmltext.HtmlTextView
+            android:id="@+id/tv_nickname"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="6dp"
+            android:layout_toRightOf="@+id/rl_head"
+            android:layout_centerVertical="true"
+            android:ellipsize="end"
+            android:singleLine="true"
+            android:textStyle="bold"
+            android:textColor="@color/a19191B"
+            android:textSize="@dimen/sp_14"
+            tools:text="测试" />
+        <LinearLayout
+            android:id="@+id/ll_praise"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingRight="6dp">
+
+
+            <com.airbnb.lottie.LottieAnimationView
+                android:id="@+id/img_praise"
+                android:layout_width="@dimen/dp40"
+                android:layout_height="@dimen/dp40"
+                android:layout_marginRight="-7dp"
+                android:layout_marginBottom="@dimen/dp1"
+                android:src="@mipmap/icon_praise_normal"
+                app:lottie_imageAssetsFolder="images" />
+
+            <TextView
+                android:id="@+id/tv_praise_num"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="点赞"
+                android:textColor="@color/color_A1A3AF"
+                android:textSize="@dimen/sp_12" />
+        </LinearLayout>
+    </RelativeLayout>
+
+    <ImageView
+        android:id="@+id/img_select"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/ll_header"
+        android:layout_marginLeft="6dp"
+        android:layout_marginTop="4dp"
+        android:src="@drawable/icon_selected"
+        android:visibility="invisible" />
+
+    <com.lcworld.haiwainet.ui.htmltext.HtmlTextView
+        android:id="@+id/tv_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/ll_header"
+        android:layout_marginLeft="@dimen/dimen_15"
+        android:layout_marginTop="-1dp"
+        android:lineSpacingExtra="3dp"
+        android:paddingRight="6dp"
+        android:layout_toRightOf="@+id/img_select"
+        android:textColor="@color/color_515666"
+        android:textSize="@dimen/sp_16"
+        tools:text="评论" />
+
+    <LinearLayout
+        android:id="@+id/lin_bottom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/tv_content"
+        android:layout_alignLeft="@+id/tv_content"
+        android:layout_marginTop="@dimen/dp2"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tv_country_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:textColor="@color/color_A1A3AF"
+            android:textSize="12dp"
+            android:paddingTop="@dimen/dp10"
+            tools:text="美国 · 09-12 14:56 · " />
+
+        <TextView
+            android:id="@+id/tv_reply"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="回复TA"
+            android:paddingTop="@dimen/dp10"
+            android:textColor="@color/color_4A7EB0"
+            android:textSize="12dp" />
+
+        <TextView
+            android:id="@+id/tv_delete"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center_vertical|right"
+            android:paddingRight="@dimen/dimen_6"
+            android:paddingTop="@dimen/dp10"
+            android:text="删除"
+            android:textColor="@color/color_A0A3AF"
+            android:textSize="12dp" />
+    </LinearLayout>
+</RelativeLayout>

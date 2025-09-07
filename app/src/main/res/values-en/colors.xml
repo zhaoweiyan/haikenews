@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black_translucent_light">#66000000</color>
+    <color name="devider">#EBECF1</color>
+    <color name="running">#8EDF5D</color>
+    <color name="isfinishing">#A0A3AF</color>
+    <color name="black_alpa">#AA000000</color>
+    <color name="F4D8A7">#F4D8A7</color>
+    <color name="color_F4D8A7_80">#33F4D8A7</color>
+    <color name="c_292D32">#292D32</color>
+    <color name="color_F6F6F7">#F6F6F7</color>
+    <color name="a8B8C8C">#8B8C8C</color>
+    <color name="b3111010">#b3111010</color>
+    <color name="f78361">#f78361</color>
+    <color name="ff2b4a">#ff2b4a</color>
+    <color name="a66111010">#66111010</color>
+    <color name="ff1414">#ff1414</color>
+    <color name="c_6A767E">#6A767E</color>
+    <color name="a3c98ff">#3c98ff</color>
+    <color name="a4AB4FE">#4AB4FE</color>
+    <color name="a3D94FE">#3D94FE</color>
+    <color name="d8d8d8d">#8D8D8D</color>
+    <color name="a5835e">#A5835E</color>
+    <color name="a885b2f">#885B2F</color>
+    <color name="a3d4ca0">#3D4CA0</color>
+    <color name="a98a0cd">#98A0CD</color>
+</resources>

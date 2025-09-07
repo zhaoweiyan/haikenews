@@ -1,0 +1,780 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.lcworld.haiwainet">
+
+    <queries>
+        <package android:name="com.tencent.mobileqq" />
+        <package android:name="com.tencent.mm" />
+        <package android:name="com.sina.weibo" />
+    </queries>
+    <!--    华为分析 https://developer.huawei.com/consumer/cn/doc/HMSCore-Guides/android-integrating-sdk-0000001050161876#ZH-CN_TOPIC_0000001055224466__zh-cn_topic_0000001050041594_li547444421611-->
+<!--    <uses-sdk tools:overrideLibrary="com.huawei.agconnect.credential,com.huawei.agconnect.core,com.huawei.agconnect.https,com.huawei.agconnect.datastore" />-->
+
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_LOCATION_EXTRA_COMMANDS" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+    <!--    //谷歌市场去掉，国内市场加上-->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission
+        android:name="android.permission.WRITE_SETTINGS"
+        tools:ignore="ProtectedPermissions" />
+<!--    用于更改部分设备配置，比如系统语言之类的-->
+    <uses-permission
+        android:name="android.permission.CHANGE_CONFIGURATION"
+        tools:ignore="ProtectedPermissions" /> <!-- <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />&lt;!&ndash;所有文件访问权限 设备文件广泛访问，核心用例app&ndash;&gt; -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="com.android.launcher.permission.READ_SETTINGS" /> <!-- 这个权限用于进行网络定位 -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" /> <!-- 这个权限用于访问GPS定位 粗略位置 -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" /> <!-- 用于访问wifi网络信息，wifi信息会用于进行网络定位 精准位置 -->
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" /> <!-- 获取运营商信息，用于支持提供运营商信息相关的接口 -->
+    <uses-permission android:name="android.permission.ACCESS_NETWOdroid.tools.build:gradlRK_STATE" />
+    <uses-permission android:name="android.permission.INTERNET" /> <!-- 访问网络，网络定位需要上网 -->
+    <uses-permission android:name="android.permission.RECEIVE_USER_PRESENT" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+     <!--  snowball  Athena  SDK统计权限   随时注释掉 -->
+<!--    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />-->
+
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+
+
+    <uses-permission android:name="android.permission.VIBRATE" /> <!-- 为了友盟统计增加的权限 -->
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+<!--    主要是用于挂载外部存储-->
+    <uses-permission
+        android:name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS"
+        tools:ignore="ProtectedPermissions" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" /> <!-- Optional. Required for location feature -->
+    <!-- 用于开启 debug 版本的应用在6.0 系统上 层叠窗口权限 20231103高位权限，没有找到使用的地方，暂时注释-->
+    <!--    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />-->
+
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.GET_TASKS" /> <!-- 极光推送权限 -->
+    <!-- 去除极光依赖包的后台位置权限，防止谷歌市场被下架 -->
+    <uses-permission
+        android:name="android.permission.ACCESS_BACKGROUND_LOCATION"
+        tools:node="remove" /> <!-- 友盟统计权限 -->
+    <!-- 必须的权限 -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.INTERNET" /> <!-- 推荐的权限 -->
+    <!-- 添加如下权限，以便使用更多的第三方SDK和更精准的统计数据 -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+
+
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+<!--    通知和角标的权限-->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!--  广播-->
+<!--    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />-->
+    <!-- android14闹钟权限-->
+<!--    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />-->
+    <!--vivo角标-->
+    <uses-permission android:name="com.vivo.notification.permission.BADGE_ICON" />
+
+    <uses-permission android:name="com.android.launcher.permission.BADGE_COUNT_READ"/>
+    <uses-permission android:name="com.android.launcher.permission.BADGE_COUNT_WRITE"/>
+    <!--华为角标-->
+    <uses-permission android:name="com.huawei.android.launcher.permission.CHANGE_BADGE " />
+
+
+
+<!--    权限允许应用程序在用户之间进行交互。这包括在其他用户的应用程序中创建活动、发送广播和执行其他操作-->
+    <uses-permission
+        android:name="android.permission.INTERACT_ACROSS_USERS"
+        tools:ignore="ProtectedPermissions" />
+    <uses-permission
+        android:name="android.permission.INTERACT_ACROSS_USERS_FULL"
+        tools:ignore="ProtectedPermissions" />
+
+    <uses-feature
+        android:name="android.hardware.camera.autofocus"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.camera.flash"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.camera.autofocus"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.camera.flash"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.telephony"
+        android:required="false" />
+
+    <application
+        android:name=".framework.application.SoftApplication"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:largeHeap="true"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:persistent="true"
+        android:preserveLegacyExternalStorage="true"
+        android:requestLegacyExternalStorage="true"
+        android:supportsRtl="true"
+        android:theme="@style/AppBaseTheme"
+        android:usesCleartextTraffic="true"
+        tools:replace="android:allowBackup">
+        <activity
+            android:name=".ui.login.activity.InputVerificationCodeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.login.activity.PasswordLoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.mine.activity.FontSeetingAty"
+            android:exported="false" />
+        <activity
+            android:name=".ui.mine.activity.MyHistoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.mine.activity.MyAbroadStudyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.home.activity.AuthorizedInviteActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <meta-data
+            android:name="com.baidu.lbsapi.API_KEY"
+            android:value="Aw1570yh1mmcFvrlrx2hksbc8tqKy0nE" />
+        <!--     阿里云   请输入您的LicenseKey的值和证书-->
+
+        <meta-data
+            android:name="com.aliyun.alivc_license.licensekey"
+            android:value="6otXbwIw6NiRVFHkbd034f0af053e45708624c0d3a78261fb" />
+        <meta-data
+            android:name="com.aliyun.alivc_license.licensefile"
+            android:value="assets/cert/ali-license.crt" />
+
+        <activity
+            android:name=".ui.URLReceiveActivity"
+            android:exported="true">
+
+            <!-- Schame -->
+            <intent-filter>
+                <data
+                    android:host="haikenews"
+                    android:scheme="haiwainet" />
+
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".ui.main.MainActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize|layoutDirection"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait">
+
+            <!-- <intent-filter> -->
+            <!-- <action android:name="android.intent.action.VIEW" /> -->
+
+
+            <!-- <category android:name="android.intent.category.DEFAULT" /> -->
+            <!-- <category android:name="android.intent.category.BROWSABLE" /> -->
+
+
+            <!-- <data -->
+            <!-- android:host="haikenews" -->
+            <!-- android:scheme="haiwainet" /> -->
+            <!-- </intent-filter> -->
+            <!--            <intent-filter>-->
+
+            <!--                &lt;!&ndash; 听云打正式包的时候使用下面的 &ndash;&gt;-->
+            <!--                <data android:scheme="tingyun.39556" /> &lt;!&ndash; 正式环境  请将 scheme 中的“tingyun.xxxx”替换为听云报表设置页面中的 URL Scheme &ndash;&gt;-->
+            <!--                &lt;!&ndash; 听云测试环境使用下面的 &ndash;&gt;-->
+            <!--                &lt;!&ndash; <data android:scheme="tingyun.41686" /> &lt;!&ndash; 测试环境 &ndash;&gt; &ndash;&gt;-->
+            <!--                <action android:name="android.intent.action.VIEW" />-->
+
+            <!--                <category android:name="android.intent.category.DEFAULT" />-->
+            <!--                <category android:name="android.intent.category.BROWSABLE" />-->
+            <!--            </intent-filter>-->
+        </activity> <!-- android:launchMode="singleTask"  单任务桌面切换每次都重启app -->
+        <activity
+            android:name=".ui.main.WelcomeActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:theme="@style/SplashStyle">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- region 适配全面屏 -->
+            <!-- <meta-data -->
+            <!-- android:name="android.max_aspect" -->
+            <!-- android:value="2.4" /> -->
+            <!-- 刘海屏适配 -->
+            <meta-data
+                android:name="android.notch_support"
+                android:value="true" />
+            <!-- 友盟实时统计测试 -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data android:scheme="um.548c4237fd98c5f18200141f" />
+            </intent-filter>
+
+            <meta-data android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts"/>
+        </activity>
+        <activity
+            android:name=".ui.main.SplashActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"
+            android:theme="@style/SplashStyle" />
+        <activity
+            android:name=".ui.login.activity.SettingPwdActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan|stateHidden" />
+        <activity
+            android:name=".ui.login.activity.FindPwdInputPhoneActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan|stateHidden" />
+        <activity
+            android:name=".ui.main.activity.CoverEditActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan|stateHidden" />
+        <activity
+            android:name=".ui.home.activity.NewsPaperActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan|stateHidden" />
+        <activity
+            android:name=".ui.home.activity.ScrollerCalendarActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan|stateHidden" />
+        <activity
+            android:name=".ui.home.activity.NewsPaperListActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan|stateHidden" />
+        <activity
+            android:name=".ui.mine.activity.ChangeAcountActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan|stateHidden" />
+        <activity
+            android:name=".ui.mine.activity.WithDrawActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan|stateHidden" />
+        <activity
+            android:name=".ui.mine.activity.WithDrawInputPhoneActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan|stateHidden" />
+        <activity
+            android:name=".ui.login.activity.InputCodeWithdrawActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan|stateHidden" />
+        <activity
+            android:name=".ui.mine.activity.PGCLoginActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan|stateHidden" />
+        <activity
+            android:name=".ui.login.activity.RegisterActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan|stateHidden" />
+        <activity
+            android:name=".ui.home.activity.ChannelActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.home.activity.SearchActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize|layoutDirection"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.mine.activity.FeedbackActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.mine.activity.AppealActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.mine.activity.MyInfoActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.mine.activity.MyAbroadCountryActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.mine.activity.MyAbroadSchoolActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.mine.activity.SettingActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.mine.activity.AccountSetActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.login.activity.ChangePhoneActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.mine.activity.MyFansActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.mine.activity.MyCollectActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.mine.activity.MyMessageActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.mine.activity.HuodongActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.mine.activity.HuodongDetailsActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.attention.activity.PersonageActivity"
+            android:configChanges="orientation|keyboardHidden|locale|screenSize|layoutDirection"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan" />
+        <activity
+            android:name=".ui.mine.activity.AboutActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.home.activity.NewsDetailsActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:hardwareAccelerated="true"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan|stateHidden" />
+        <activity
+            android:name=".ui.main.activity.PublishActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.mine.activity.SearchAttentionActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.login.activity.VerifyPhoneActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.login.activity.FindPwdActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.home.activity.PaperDetailActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.attention.activity.MoreCommentActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.main.activity.HuatiActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.main.activity.HuatiDetaisActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.attention.activity.LookBigPicActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:launchMode="singleTop"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+        <activity
+            android:name=".ui.mine.activity.CountryActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.mine.activity.ProvinceActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.mine.activity.CityActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.login.activity.ProtocolActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.nearbyNew.ConsulWebViewActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.nearbyNew.WebViewActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" /> <!-- android:hardwareAccelerated="false" -->
+        <!-- 微信分享回调 -->
+        <activity
+            android:name=".wxapi.WXEntryActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:taskAffinity="com.lcworld.haiwainet"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <activity android:name=".ui.mine.activity.SignatureActivity" /> <!-- sh -->
+        <activity
+            android:name="cn.sharesdk.tencent.qq.ReceiveActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:noHistory="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data android:scheme="tencent1103440500" />
+            </intent-filter>
+        </activity> <!-- 填写您从Mob开发者后台中得到的Appkey和AppSecret -->
+        <meta-data
+            android:name="Mob-AppKey"
+            android:value="2393cb507ffdd" />
+        <meta-data
+            android:name="Mob-AppSecret"
+            android:value="0982ffb62b2845adf051de50f9767946" />
+
+<!--        <meta-data-->
+<!--            android:name="com.huawei.agconnect.AccessNetwork"-->
+<!--            android:value="false" />-->
+
+        <activity
+            android:name=".ui.mine.activity.PetNameActivity"
+            android:exported="false" />
+
+        <receiver
+            android:name=".jpush.MyReceiver"
+            android:enabled="true"
+            android:exported="true"
+           >
+            <intent-filter>
+                <!-- Required 用户注册SDK的intent -->
+                <action android:name="cn.haiwainet.android.intent.MESSAGE_RECEIVED" />
+            </intent-filter>
+        </receiver>
+
+        <receiver android:name=".jpush.PollingReceiver"
+            android:enabled="true"
+            android:exported="false"
+            android:process=":remote">
+            <intent-filter>
+                <action android:name="cn.haiwainet.android.intent.POLLING_RECEIVED" />
+            </intent-filter>
+        </receiver>
+
+
+        <!-- 例如: -->
+        <!-- 发到 Google Play 的APK可以设置为 google-play; -->
+        <!-- 发到其他市场的 APK 可以设置为 xxx-market。 -->
+        <!-- 打包Google市场的时候放开 google市场渠道包不用加固直接就可以了，其他注释掉 -->
+        <meta-data
+            android:name="UMENG_CHANNEL"
+            android:value="${UMENG_CHANNEL_VALUE}" />
+
+        <!-- JPUSH_CHANNEL 是为了方便开发者统计APK分发渠道。 -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.lcworld.haiwainet.fileProvider"
+            android:exported="false"
+            android:grantUriPermissions="true"
+            tools:replace="android:authorities">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <service
+            android:name=".ui.update.DownLoadAppService"
+            android:exported="false" />
+        <!--        <service android:name=".framework.FloatWindowService" />-->
+        <!--        <service android:name=".framework.AudioPlayerService" />-->
+
+        <activity
+            android:name=".ui.home.activity.H5SpecialActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize|layoutDirection"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.vote.VoteActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize|layoutDirection"/>
+        <activity
+            android:name=".ui.vote.H5VideoActivity"
+            android:configChanges="orientation|screenSize|keyboardHidden|fontScale"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.home.activity.SpecialScrollingActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize|layoutDirection"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.mine.activity.AddAttentionActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" /> <!-- haike -->
+        <activity
+            android:name=".ui.main.AdvertisementActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.circle.activitiy.FindCircleActivtiy"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.circle.activitiy.CircleDetailActivity"
+            android:configChanges="orientation|keyboardHidden|locale|screenSize|layoutDirection"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.video.activity.SmallVideoActivtiy"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" /> <!-- 图集的主题注释掉  android:theme="@style/ThemeTranslucent"  容易出现从后台再次打开图集时，整个屏幕变透明 -->
+        <activity
+            android:name=".ui.home.activity.ShowImagesActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.main.activity.PublishVideoActivity"
+            android:configChanges="orientation|keyboardHidden|locale"
+            android:exported="false"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="com.tencent.liteav.haikenews.videopreview" />
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".ui.home.activity.VideoDetailsActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize|layoutDirection"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.home.activity.VideoDetailActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize|layoutDirection"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".ui.home.activity.AudioDetailActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize|layoutDirection"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.home.activity.LiveRoomActivity"
+            android:configChanges="orientation|screenSize|keyboardHidden|fontScale"
+            android:exported="false"
+            android:hardwareAccelerated="true"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden|adjustPan" />
+        <activity
+            android:name=".ui.home.activity.ScanAty"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.home.activity.FirstTimeAty"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.home.activity.AuthorizedLoginAty"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.home.activity.AuthorizedFailureAty"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.home.activity.UGCDetailsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.home.activity.ScaleImageDetailAty"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.mine.activity.CommentReplyAty"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.mine.activity.ReceivedPraiseAty"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.mine.activity.NewFocusedAty"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.discover.activity.DiscoverDetailsAty"
+            android:configChanges="keyboardHidden|orientation|screenSize|layoutDirection"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.login.activity.LoginRegisterActivity"
+            android:exported="false"
+            android:launchMode="singleTask" />
+
+        <service
+            android:name=".ui.main.audio.PlayService"
+            android:enabled="true"
+            android:exported="false"
+            android:priority="1000" />
+    </application>
+
+</manifest>

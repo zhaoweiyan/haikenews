@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <!--根据慧姐的ui，将海客视频的右上角和右下角的角度16dp改成2dp 20221028-->
+    <corners
+        android:bottomLeftRadius="@dimen/dp28"
+        android:bottomRightRadius="@dimen/dp2"
+        android:topLeftRadius="@dimen/dp28"
+        android:topRightRadius="@dimen/dp2" />
+
+    <solid android:color="@color/a66111010" />
+
+</shape>

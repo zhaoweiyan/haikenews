@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:orientation="vertical">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.lcworld.haiwainet.framework.widget.CircleImageView
+            android:id="@+id/iv_avatar"
+            android:layout_width="@dimen/dimen_48"
+            android:layout_height="@dimen/dimen_48"
+            android:layout_gravity="center_vertical"
+            android:layout_marginLeft="@dimen/dimen_10"
+            android:layout_marginRight="@dimen/dimen_10"
+            android:src="@mipmap/defalut_avatar"
+            android:textColor="@color/font_norm_black" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dimen_14"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="央视财经"
+                android:textColor="@color/font_norm_black"
+                android:textSize="@dimen/font_l" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dimen_4"
+                android:layout_marginBottom="@dimen/dimen_12"
+                android:ellipsize="end"
+                android:maxLines="2"
+                android:lineSpacingExtra="@dimen/dimen_5"
+                android:text="好大啊浪费南方年的开发了多款翻领男短款礼服哪里到哪里你打了可能芬兰浪费那蓝蓝的"
+                android:textColor="@color/color_A0A3AF"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/bt_attention_status"
+            android:layout_width="@dimen/dimen_70"
+            android:layout_height="28dp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginLeft="@dimen/dimen_10"
+            android:layout_marginRight="@dimen/dimen_10"
+            android:background="@drawable/shape_14_blue_and_white"
+            android:gravity="center"
+            android:textSize="@dimen/font_norm_14"
+            style="?android:attr/borderlessButtonStyle"/>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"
+        android:background="@color/divider"
+        android:layout_marginRight="@dimen/dimen_12"
+        android:layout_marginLeft="@dimen/dimen_12"/>
+
+
+</LinearLayout>

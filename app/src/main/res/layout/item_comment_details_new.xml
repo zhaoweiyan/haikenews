@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingLeft="20dp"
+    android:paddingRight="20dp">
+
+    <View
+        android:id="@+id/line"
+        android:layout_width="match_parent"
+        android:layout_height="0.1dp"
+        android:background="#E1E2E6" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="12dp"
+        android:paddingTop="16dp">
+
+        <com.lcworld.haiwainet.framework.widget.CircleImageView
+            android:id="@+id/iv_avatar"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:scaleType="centerCrop"
+           />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="12dp"
+            android:orientation="vertical">
+            <!--昵称点赞评论-->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tv_name"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_weight="1"
+                    android:text="名称"
+                    android:textColor="#2B76BE"
+                    android:textSize="@dimen/font_l_16" />
+                <!--点赞评论-->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+                    <!--点赞-->
+                    <LinearLayout
+                        android:id="@+id/rl_zan"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true">
+
+                        <ImageView
+                            android:id="@+id/iv_zan"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@mipmap/haobaoliao_fabulous_gray" />
+
+                        <TextView
+                            android:id="@+id/tv_like_num"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center_vertical"
+                            android:layout_marginLeft="2dp"
+                            android:text="0"
+                            android:textColor="#797E8B"
+                            android:textSize="@dimen/font_norm_14" />
+
+                    </LinearLayout>
+                    <!--评论-->
+                    <LinearLayout
+                        android:id="@+id/ll_reply"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="20dp"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:id="@+id/iv_reply"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center_vertical"
+                            android:src="@mipmap/haobaoliao_comment" />
+
+                        <TextView
+                            android:id="@+id/tv_reply"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center_vertical"
+                            android:layout_marginLeft="2dp"
+                            android:text="0"
+                            android:textColor="#797E8B"
+                            android:textSize="@dimen/font_norm_14" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <!--内容-->
+            <TextView
+                android:id="@+id/tv_content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dimen_10"
+                android:lineSpacingMultiplier="1.2"
+                android:paddingBottom="8dp"
+                android:text="内容"
+                android:textColor="#202437"
+                android:textSize="@dimen/font_l_16" />
+
+            <!--地点时间举报-->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:id="@+id/tv_address"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_vertical"
+                        android:ellipsize="end"
+                        android:gravity="center"
+                        android:maxWidth="84dp"
+                        android:singleLine="true"
+                        android:textColor="#A0A3AF"
+                        android:textSize="@dimen/font_xs_12"
+                        android:text="dizhi"
+                        android:visibility="visible" />
+
+                    <TextView
+                        android:id="@+id/tv_dot"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="4dp"
+                        android:layout_marginRight="4dp"
+                        android:text=""
+                        android:textColor="#A0A3AF"
+                        android:textSize="@dimen/font_xs_12"
+                        android:visibility="gone" />
+
+                    <TextView
+                        android:id="@+id/tv_time"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_vertical"
+                        android:gravity="left|center_vertical"
+                        android:textColor="#A0A3AF"
+                        android:textSize="@dimen/font_xs_12" />
+                </LinearLayout>
+
+                <!--举报-->
+                <RelativeLayout
+                    android:id="@+id/rl_jvbao"
+                    android:layout_width="60dp"
+                    android:layout_height="20dp">
+
+                    <TextView
+                        android:id="@+id/tv_jvbao"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_gravity="center_vertical"
+                        android:text="举报"
+                        android:textColor="#C6C8D1"
+                        android:textSize="@dimen/font_xs_12">
+
+                    </TextView>
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/rl_delete"
+                    android:layout_width="60dp"
+                    android:layout_height="20dp"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:id="@+id/tv_delecte"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_gravity="center_vertical"
+                        android:text="删除"
+                        android:textColor="#C6C8D1"
+                        android:textSize="@dimen/font_xs_12" />
+                </RelativeLayout>
+
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+
+</LinearLayout>

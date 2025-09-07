@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pwd_input_rule">请输入6-20位字母数字组合，并保持两次输入一致</string>
+    <string name="findpwd_input_phone">请输入您账号绑定的手机号码</string>
+    <string name="haikehao">海客号</string>
+    <string name="know_ad">了解详情</string>
+    <string name="unshield">不感兴趣</string>
+    <string name="flash">24小时快讯</string>
+    <string name="dkplayer_error_message">出了点小问题，请稍后重试</string>
+    <string name="dkplayer_wifi_tip">您正在使用移动网络，继续播放将消耗流量</string>
+</resources>

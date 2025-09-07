@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:id="@+id/lin_unlike_circle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp16"
+        android:layout_marginTop="@dimen/dp6"
+        android:layout_marginRight="@dimen/dp16"
+        android:background="@color/f7f7f7"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingTop="@dimen/dp6"
+        android:paddingBottom="@dimen/dp16"
+        android:visibility="gone">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:src="@mipmap/defalut_circle_bg" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp7"
+            android:text="你目前没有喜欢的圈子,快去发现自己喜欢的圈子吧"
+            android:textColor="@color/color_98989C"
+            android:textSize="@dimen/sp12" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp12"
+            android:background="@drawable/shape_60bdff"
+            android:lineHeight="@dimen/dp22"
+            android:paddingLeft="@dimen/dp7"
+            android:paddingTop="@dimen/dp7"
+            android:paddingRight="@dimen/dp7"
+            android:paddingBottom="@dimen/dp7"
+            android:text="@string/tofindcircle"
+            android:textColor="@color/white"
+            android:textSize="@dimen/sp_16" />
+    </LinearLayout>
+
+    <View
+        android:id="@+id/view_space"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp10" />
+
+    <LinearLayout
+        android:id="@+id/lin_like_circle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingLeft="@dimen/dp16"
+        android:paddingTop="@dimen/dp6"
+        android:layout_below="@+id/view_space"
+        android:paddingRight="@dimen/dp7"
+        android:visibility="visible">
+
+        <com.lcworld.haiwainet.framework.widget.video.HotCircleCardView
+            android:id="@+id/hot_card"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:paddingRight="@dimen/dp9"
+            android:layout_weight="1" />
+
+        <com.lcworld.haiwainet.framework.widget.video.LiveCardView
+            android:id="@+id/live_card"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:paddingRight="@dimen/dp9"
+            android:layout_weight="1" />
+
+        <com.lcworld.haiwainet.framework.widget.video.MyCircleCardView
+            android:id="@+id/my_card"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingRight="@dimen/dp9"
+            android:visibility="gone" />
+
+        <View
+            android:id="@+id/view_place"
+            android:layout_width="0dp"
+            android:layout_height="2dp"
+            android:layout_weight="1" />
+
+
+    </LinearLayout>
+</RelativeLayout>

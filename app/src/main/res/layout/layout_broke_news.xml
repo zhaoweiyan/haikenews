@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/lins_reort"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/ll_break"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingLeft="@dimen/dp20"
+        android:paddingTop="@dimen/dp20"
+        android:paddingRight="@dimen/dp20"
+        android:paddingBottom="@dimen/dimen_5">
+
+        <ImageView
+            android:layout_width="3dp"
+            android:layout_height="16dp"
+            android:src="@mipmap/zhengwen_bkb" />
+
+        <TextView
+            android:id="@+id/tv_broke"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="7dp"
+            android:text="爆料"
+            android:textColor="#202437"
+            android:textSize="18dp"
+           />
+    </LinearLayout>
+
+
+    <com.lcworld.haiwainet.framework.widget.MyRecycleView
+        android:id="@+id/mrv_broke_news"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:focusable="false" />
+
+    <View
+        android:id="@+id/view_broke_news_divider"
+        android:layout_width="match_parent"
+        android:layout_height="4dp"
+        android:background="@color/divider" />
+
+
+    <LinearLayout
+        android:id="@+id/ll_recommend"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingLeft="@dimen/dp20"
+        android:paddingTop="@dimen/dp20"
+        android:paddingRight="@dimen/dp20"
+        android:paddingBottom="@dimen/dimen_5">
+
+        <ImageView
+            android:layout_width="3dp"
+            android:layout_height="16dp"
+            android:src="@mipmap/zhengwen_bkb" />
+
+        <TextView
+            android:id="@+id/tv_relate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="7dp"
+            android:text="相关推荐"
+            android:textColor="#202437"
+            android:textSize="18dp"
+            />
+    </LinearLayout>
+
+
+    <com.lcworld.haiwainet.framework.widget.MyRecycleView
+        android:id="@+id/mrv_recommend"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:focusable="false" />
+
+    <View
+        android:id="@+id/view_recommend_divider"
+        android:layout_width="match_parent"
+        android:layout_height="4dp"
+        android:background="@color/divider" />
+</LinearLayout>

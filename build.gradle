@@ -1,0 +1,129 @@
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+
+buildscript {
+
+//    ext.tingyun_sdk_version = '2.14.3'//听云SDK版本
+//    ext.tingyun_ndk_version = '1.2.1'//听云NDK版本
+    repositories {
+//        maven { url "http://nexus2.tingyun.com/nexus/content/repositories/snapshots/" }
+        /**
+         * snowball统计文档
+         * 传音开发者平台appid
+         * https://help-center.eagllwin.com/document?t=8950343&id=332
+         */
+        /**
+         * snowball maven库
+         * MobTech微信客服  2024年10月24因为请求这个链接错误注释了
+         *
+         * 20250213 android14的手机闪退，我怀疑是这里的原因，又放开
+         * 
+         * 按道理snowball  飓风传媒的统计早就不做了，注释了他却依然闪退，豆包提示
+         * 错误说明里的libcrypto.so 是一个功能强大且广泛使用的加密库，是 OpenSSL 项目的核心组件之一，怀疑和OpenSSL.so有关
+         */
+        maven { url 'https://mvn.shalltry.com/repository/maven-public/'}
+
+        maven { url 'https://maven.aliyun.com/repository/public/' }
+        maven { url 'https://maven.aliyun.com/repository/google' }
+        maven { url "https://jitpack.io" }
+        mavenLocal()
+        mavenCentral()
+        jcenter()
+        // 添加Mob Maven地址
+        maven {
+            url "https://mvn.mob.com/android"
+        }
+        google()
+        maven { url 'https://repo1.maven.org/maven2/' }
+
+        /**
+         * 华为分析sdk集成地址
+         * https://developer.huawei.com/consumer/cn/doc/HMSCore-Guides/android-integrating-sdk-0000001050161876
+         */
+//        maven {url 'https://developer.huawei.com/repo/'}
+
+    }
+    apply from: 'thirdparty-lib/config.gradle'
+    dependencies {
+        classpath 'com.android.tools.build:gradle:4.2.1'
+
+
+        classpath 'org.jetbrains.kotlin:kotlin-gradle-plugin:1.6.10'
+        classpath 'com.meituan.android.walle:plugin:1.1.6'
+        classpath 'com.github.dcendents:android-maven-gradle-plugin:2.1'
+        classpath 'com.jfrog.bintray.gradle:gradle-bintray-plugin:1.8.4'
+        //添加 Sensors Analytics android-gradle-plugin 依赖--神策--20250617 去掉神策
+
+//        classpath 'com.sensorsdata.analytics.android:android-gradle-plugin2:3.4.7'
+//        classpath 'com.jakewharton:butterknife-gradle-plugin:10.2.0'
+//        classpath "io.realm:realm-gradle-plugin:2.0.2"
+        // NOTE: Do not place your application dependencies here; they belong
+        // in the individual module build.gradle files
+
+//        classpath "com.networkbench.newlens.agent.android:agent-gradle-plugin:$tingyun_sdk_version"  听云没续费，注释服务
+//        classpath 'com.google.gms:google-services:4.3.12'  // Google Services plugin 4.3.3
+        classpath 'org.jetbrains.kotlin:kotlin-gradle-plugin:1.7.0'
+        classpath "org.jetbrains.kotlin:kotlin-android-extensions:1.7.0"
+        // 引入MobSDK
+        classpath 'com.mob.sdk:MobSDK:+'
+        //华为分析
+//        classpath 'com.huawei.agconnect:agcp:1.6.0.300'
+    }
+}
+
+allprojects {
+    repositories {
+//        maven { url "http://nexus2.tingyun.com/nexus/content/repositories/snapshots/" }
+        /**
+         * snowball统计文档
+         * 传音开发者平台appid
+         * https://help-center.eagllwin.com/document?t=8950343&id=332
+         */
+//        maven { url 'https://mvn.shalltry.com/repository/maven-public/'}
+        maven { url 'https://maven.aliyun.com/repository/public/' }
+        maven { url 'https://maven.aliyun.com/repository/google' }
+        maven { url "http://maven.aliyun.com/nexus/content/repositories/releases" }
+        maven { url "https://jitpack.io" }
+
+        mavenLocal()
+        mavenCentral()
+        jcenter()
+        google()  // Google's Maven repository
+
+        //添加 Sensors Analytics maven 库地址
+        maven { url 'https://repo1.maven.org/maven2/' }
+//        华为分析
+//        maven {url 'https://developer.huawei.com/repo/'}
+    }
+}
+
+task clean(type: Delete) {
+
+    delete rootProject.buildDir
+}
+
+ext {
+    minSdkVersion = 21
+
+
+    targetSdkVersion = 35
+
+    compileSdkVersion = 35
+
+    versionName = "9.1.34"
+
+
+    versionCode = 155
+
+
+
+
+    javaSourceCompatibility = JavaVersion.VERSION_1_7
+    javaTargetCompatibility = JavaVersion.VERSION_1_7
+
+    // Libraries
+    appcompat7Version = '30.0.2'
+
+    rxJava = '2.2.4'
+    rxAndroid = '2.1.0'
+    eventBus = '3.1.1'
+}

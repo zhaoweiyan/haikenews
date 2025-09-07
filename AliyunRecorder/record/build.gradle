@@ -1,0 +1,33 @@
+plugins {
+    id 'com.android.library'
+    id 'org.jetbrains.kotlin.android'
+}
+android {
+    compileSdkVersion externalCompileSdkVersion
+    defaultConfig {
+        minSdkVersion externalMinSdkVersion
+        targetSdkVersion externalTargetSdkVersion
+        consumerProguardFiles 'lib-proguard-rules.pro'
+    }
+    lintOptions {
+        warning 'InvalidPackage'
+    }
+
+
+}
+
+dependencies {
+    api project(':AliyunEditor')
+    implementation fileTree(include: ['*.jar','*.aar'], dir: 'libs')
+    implementation project(':AliyunSVideoBase')
+    implementation project(":AliyunSvideoMusic")
+    implementation project(path: ':AliyunFileDownLoader')
+    implementation externalGSON
+    implementation externalFaceUnity
+    implementation externalAliyunRace
+    implementation project(':AlivcMedia')
+    implementation project(':AliyunVideoCommon')
+    implementation externalAndroidAppCompatV7
+    implementation externalAndroidRecyclerView
+    implementation externalSvideostandard
+}

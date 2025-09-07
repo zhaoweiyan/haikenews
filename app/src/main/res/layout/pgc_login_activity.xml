@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.lcworld.haiwainet.framework.widget.TitleBarView
+            android:id="@+id/title_bar"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp44"
+            app:leftImage="@mipmap/guanbi_fabu" />
+
+        <EditText
+            android:id="@+id/et_email"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp54"
+            android:layout_marginLeft="@dimen/dp16"
+            android:layout_marginTop="@dimen/dp32"
+            android:layout_marginRight="@dimen/dp16"
+            android:background="@color/d8d8d8_alpha20"
+            android:hint="请输入邮箱"
+            android:paddingLeft="@dimen/dp16"
+            android:paddingRight="@dimen/dp16"
+            android:singleLine="true"
+            android:textColor="@color/a19191B"
+            android:textColorHint="@color/color_A0A3AF"
+            android:textSize="@dimen/sp_16" />
+
+        <EditText
+            android:id="@+id/et_pwd"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp54"
+            android:layout_marginLeft="@dimen/dp16"
+            android:layout_marginTop="@dimen/dp12"
+            android:background="@color/d8d8d8_alpha20"
+            android:hint="请输入密码"
+            android:paddingLeft="@dimen/dp16"
+            android:paddingRight="@dimen/dp16"
+            android:singleLine="true"
+            android:textColor="@color/a19191B"
+            android:textColorHint="@color/color_A0A3AF"
+            android:textSize="@dimen/sp_16" />
+
+        <TextView
+            android:id="@+id/tv_login_pgc"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp50"
+            android:layout_marginLeft="@dimen/dp39"
+            android:layout_marginTop="@dimen/dp44"
+            android:layout_marginRight="@dimen/dp39"
+            android:background="@drawable/first_time_tag_bg"
+            android:gravity="center"
+            android:text="登录"
+            android:textColor="@color/white"
+            android:textSize="@dimen/sp_18" />
+    </LinearLayout>
+    <FrameLayout
+        android:id="@+id/bottom_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="68dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="16dp"
+        android:background="@color/transparent" />
+</RelativeLayout>

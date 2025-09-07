@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/transparent"
+    android:orientation="vertical"
+    android:paddingLeft="@dimen/dp16"
+    android:paddingTop="@dimen/dp44"
+    android:paddingRight="@dimen/dp16"
+    android:paddingBottom="@dimen/dp12">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp44"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <!--        <HorizontalScrollView-->
+        <!--            android:layout_width="0dp"-->
+        <!--            android:layout_height="wrap_content"-->
+        <!--            android:layout_marginRight="@dimen/dp4"-->
+        <!--            android:layout_weight="1"-->
+        <!--            android:scrollbars="none">-->
+        <TextView
+            android:id="@+id/tv_video"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/dp4"
+            android:background="@drawable/shape_b3111010"
+            android:paddingLeft="@dimen/dp6"
+            android:paddingTop="@dimen/dp3"
+            android:paddingRight="@dimen/dp6"
+            android:paddingBottom="@dimen/dp3"
+            android:text="回放"
+            android:textColor="@color/white"
+            android:textSize="@dimen/sp_11" />
+
+        <com.lcworld.haiwainet.ui.main.audio.MarqueeTextview
+            android:id="@+id/tv_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/dp4"
+            android:layout_weight="1"
+            android:ellipsize="marquee"
+            android:focusable="true"
+            android:marqueeRepeatLimit="marquee_forever"
+            android:scrollHorizontally="true"
+            android:shadowColor="#66111010"
+            android:shadowDx="3.0"
+            android:shadowDy="3.0"
+            android:shadowRadius="0.5"
+            android:singleLine="true"
+            android:text="@string/content_more"
+            android:textColor="@color/white"
+            android:textSize="@dimen/sp_18" />
+        <!--        </HorizontalScrollView>-->
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tv_person_num"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textColor="@color/white_alpha_50"
+                android:textSize="@dimen/sp12"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tv_visible"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="人正在观看"
+                android:textColor="@color/white_alpha_50"
+                android:textSize="@dimen/sp12"
+                android:visibility="gone" />
+
+            <ImageView
+                android:id="@+id/iv_close"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp8"
+                android:src="@mipmap/video_guan" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/lin_avatar"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp28"
+        android:background="@drawable/shape_left_circle"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <com.lcworld.haiwainet.framework.widget.CircleImageView
+            android:id="@+id/iv_avatar"
+            android:layout_width="25dp"
+            android:layout_height="28dp"
+            android:layout_marginLeft="2dp"
+            android:src="@mipmap/defalut_avatar" />
+
+        <TextView
+            android:id="@+id/tv_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp5"
+            android:layout_marginRight="@dimen/dp8"
+            android:ellipsize="end"
+            android:maxEms="8"
+            android:singleLine="true"
+            android:text="昵称"
+            android:textColor="@color/white"
+            android:textSize="@dimen/sp12" />
+
+        <TextView
+            android:id="@+id/tv_attation"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp22"
+            android:layout_marginRight="@dimen/dp3"
+            android:background="@drawable/shape_gradient_3d94fe_4ab4fe"
+            android:gravity="center_vertical"
+            android:paddingLeft="@dimen/dp5"
+            android:paddingRight="@dimen/dp5"
+            android:text="关注"
+            android:textColor="@color/white"
+            android:textSize="@dimen/sp12"
+            android:visibility="gone" />
+    </LinearLayout>
+</LinearLayout>

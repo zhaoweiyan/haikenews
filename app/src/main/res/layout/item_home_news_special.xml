@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <View
+        android:id="@+id/spacing"
+        android:layout_width="match_parent"
+        android:layout_height="10dp"
+        android:background="@color/divider"
+        android:visibility="gone" />
+
+    <View
+        android:id="@+id/line"
+        android:layout_width="match_parent"
+        android:layout_height="2px"
+        android:layout_marginLeft="@dimen/space_screen"
+        android:layout_marginRight="@dimen/space_screen"
+        android:background="@color/divider"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:id="@+id/ll_special"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingLeft="@dimen/space_screen"
+                android:paddingRight="@dimen/space_screen">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginRight="@dimen/dimen_10"
+                    android:background="@drawable/bg_blue_frame"
+                    android:gravity="center"
+                    android:paddingBottom="@dimen/dimen_2"
+                    android:paddingLeft="6dp"
+                    android:paddingRight="6dp"
+                    android:paddingTop="@dimen/dimen_2"
+                    android:text="@string/special"
+                    android:textAlignment="center"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/font_xs" />
+
+                <TextView
+                    android:id="@+id/tv_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginRight="@dimen/dimen_10"
+                    android:text=""
+                    android:textColor="#999999"
+                    android:textSize="@dimen/font_s" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/ll_more"
+                android:layout_width="@dimen/dimen_60"
+                android:layout_height="@dimen/dp20"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:gravity="center_vertical|right"
+                android:orientation="horizontal"
+                android:paddingRight="@dimen/dimen_17">
+
+                <ImageView
+                    android:id="@+id/iv_more"
+                    android:layout_width="18dp"
+                    android:layout_height="12dp"
+                    android:src="@mipmap/icon_more_gray" />
+
+            </LinearLayout>
+
+        </RelativeLayout>
+
+        <!--<com.lcworld.haiwainet.framework.widget.ShowListView-->
+            <!--android:id="@+id/lv_special_news"-->
+            <!--android:layout_width="match_parent"-->
+            <!--android:layout_height="wrap_content" />-->
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:android_custom="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_tab"
+    android:orientation="vertical"
+    tools:context=".ui.main.MainActivity">
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:id="@+id/bg_occupy"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:scaleType="centerCrop" />
+        <!--        android:src="@drawable/bg_home_top_occupy"   不设默认，不然会出现换红色肤色前闪一下蓝色的情况-->
+        <com.google.android.material.appbar.AppBarLayout
+            android:id="@+id/ll_app_bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/transparent"
+            android:descendantFocusability="blocksDescendants"
+            android:fillViewport="true"
+            android:focusableInTouchMode="true"
+            android:overScrollMode="never"
+            app:elevation="0dp">
+
+            <View
+                android:id="@+id/view_occupy"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:orientation="vertical"
+                app:layout_scrollFlags="scroll|enterAlways" />
+
+            <LinearLayout
+                android:id="@+id/ll_top_content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingLeft="16dp"
+                    android:paddingTop="@dimen/dimen_7"
+                    android:paddingBottom="@dimen/dimen_7">
+
+                    <ImageView
+                        android:id="@+id/iv_logo"
+                        android:layout_width="74dp"
+                        android:layout_height="22dp"
+                        android:src="@mipmap/logo" />
+
+                    <RelativeLayout
+                        android:id="@+id/rel_search"
+                        android:layout_width="0dp"
+                        android:layout_height="32dp"
+                        android:layout_marginLeft="@dimen/dimen_12"
+                        android:layout_weight="1"
+                        android:background="@drawable/shape_channel_gray_circle"
+                        android:focusable="true"
+                        android:focusableInTouchMode="true">
+
+                        <ImageView
+                            android:id="@+id/iv_icon_search"
+                            android:layout_width="@dimen/dp20"
+                            android:layout_height="@dimen/dp20"
+                            android:layout_centerVertical="true"
+                            android:layout_marginLeft="8dp"
+                            android:src="@mipmap/sousuo_white" />
+
+                        <com.lcworld.haiwainet.ui.main.view.EllipsizeText
+                            android:id="@+id/et_search"
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center_vertical"
+                            android:layout_marginLeft="4dp"
+                            android:layout_toLeftOf="@+id/img_qr_code"
+                            android:layout_toRightOf="@+id/iv_icon_search"
+                            android:background="@null"
+                            android:ellipsize="end"
+                            android:gravity="center_vertical"
+                            android:singleLine="true"
+                            android:text="搜索"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/font_norm" />
+
+                        <ImageView
+                            android:id="@+id/img_qr_code"
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:layout_alignParentRight="true"
+                            android:layout_centerVertical="true"
+                            android:padding="7dp"
+                            android:src="@mipmap/icon_qr_code" />
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:id="@+id/rl_publish"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_marginLeft="@dimen/dp8"
+                        android:layout_marginRight="@dimen/dp12">
+
+                        <com.airbnb.lottie.LottieAnimationView
+                            android:id="@+id/publish_lottie"
+                            android:layout_width="@dimen/dp30"
+                            android:layout_height="@dimen/dp30"
+                            android:visibility="gone"
+                            app:lottie_fileName="publish_succ.json"
+                            app:lottie_imageAssetsFolder="images" />
+
+                        <com.lcworld.haiwainet.ui.home.view.BGAProgressBar
+                            android:id="@+id/progress_circle"
+                            style="@android:style/Widget.ProgressBar.Horizontal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:progress="0"
+                            android:visibility="gone"
+                            app:bga_pb_isCapRounded="true"
+                            app:bga_pb_mode="circle"
+                            app:bga_pb_radius="15dp"
+                            app:bga_pb_reachedColor="@color/white"
+                            app:bga_pb_reachedHeight="1.5dp"
+                            app:bga_pb_textColor="#FFFFFF"
+                            app:bga_pb_textSize="9sp"
+                            app:bga_pb_unReachedColor="#33FFFFFF"
+                            app:bga_pb_unReachedHeight="1.5dp" />
+
+                        <ImageView
+                            android:id="@+id/iv_publish"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerInParent="true"
+                            android:src="@mipmap/icon_publish"
+                            android:visibility="visible" />
+
+                    </RelativeLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/tab_linear"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/white"
+                    android:orientation="horizontal">
+
+                    <com.flyco.tablayout.ImgSlidingTabLayout
+                        android:id="@+id/layout_top"
+                        android:layout_width="0dp"
+                        android:layout_height="44dp"
+                        android:layout_marginLeft="4dp"
+                        android:layout_marginRight="-20dp"
+                        android:layout_weight="1"
+                        android_custom:ignore="SpeakableTextPresentCheck"
+                        app:tl_indicator_height="4dp"
+                        app:tl_indicator_width="22dp"
+                        app:tl_tab_padding="12dp"
+                        app:tl_textSelectColor="#202437"
+                        app:tl_textUnselectColor="#515666"
+                        app:tl_text_select_Bold="true"
+                        app:tl_text_select_size="18sp"
+                        app:tl_textsize="16sp" />
+
+                    <LinearLayout
+                        android:id="@+id/ll_more"
+                        android:layout_width="64dp"
+                        android:layout_height="44dp"
+                        android:background="@drawable/bg_add_channel"
+                        android:gravity="right|center_vertical"
+                        android:paddingRight="16dp">
+
+                        <ImageView
+                            android:id="@+id/iv_column"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@mipmap/nav_button_plus_gray" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <View
+                android:id="@+id/view_top_divider"
+                android:layout_width="match_parent"
+                android:layout_height="4dp"
+                android:background="@color/white" />
+
+            <TextView
+                android:id="@+id/tv_refresh_tip1"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:background="#1944A8FE"
+                android:gravity="center"
+                android:text="已为您加载了5条新信息"
+                android:textColor="#4A7EB0"
+                android:textSize="14sp" />
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <com.lcworld.haiwainet.framework.widget.NewsPaperViewPager
+            android:id="@+id/viewpage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android_custom:ignore="SpeakableTextPresentCheck"
+            app:layout_behavior="com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior" />
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+    <TextView
+        android:id="@+id/tv_refresh_tip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:alpha="0"
+        android:background="@drawable/shape_44a8fe_4"
+        android:paddingLeft="@dimen/dp12"
+        android:paddingTop="@dimen/dp7"
+        android:paddingRight="@dimen/dp12"
+        android:paddingBottom="@dimen/dp7"
+        android:text="已为您加载了5条新信息"
+        android:textColor="@color/white"
+        android:textSize="14sp" />
+    <!--将悬浮按钮放在homeFragment而不是RecommendFragment是因为RecommendFragment是可滑动的，顶部滑动会改变悬浮按钮的位置-->
+    <LinearLayout
+        android:id="@+id/lin_subscribe_paper"
+        android:layout_width="@dimen/dp80"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="@dimen/dp5"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="@dimen/dp26">
+
+        <RelativeLayout
+            android:id="@+id/rl_subscribe_paper"
+            android:layout_width="@dimen/dp80"
+            android:layout_height="@dimen/dp90"
+            android:visibility="gone">
+
+            <ImageView
+                android:id="@+id/iv_subscribe_paper"
+                android:layout_width="@dimen/dp80"
+                android:layout_height="@dimen/dp80"
+                android:layout_alignParentBottom="true"
+                android:scaleType="centerCrop"
+                />
+
+            <ImageView
+                android:id="@+id/iv_paper_close"
+                android:layout_width="@dimen/dp22"
+                android:layout_height="@dimen/dp22"
+                android:scaleType="centerCrop"
+                android:layout_alignParentRight="true"
+                android:layout_marginRight="@dimen/dp9"
+                android:src="@mipmap/paper_close" />
+        </RelativeLayout>
+    </LinearLayout>
+</RelativeLayout>

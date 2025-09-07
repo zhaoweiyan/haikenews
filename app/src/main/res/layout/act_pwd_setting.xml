@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:background="@color/white"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/iv_close"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp44"
+        android:layout_marginLeft="@dimen/dp19"
+        android:src="@mipmap/nav_button_close"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_id_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp30"
+        android:layout_marginTop="@dimen/dp32"
+        android:text="密码设置"
+        android:textColor="@color/a19191B"
+        android:textSize="@dimen/sp_24"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/iv_close" />
+
+    <TextView
+        android:id="@+id/tv_id_2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp30"
+        android:layout_marginTop="@dimen/dp3"
+        android:text="@string/pwd_input_rule"
+        android:textColor="@color/a19191B_50"
+        android:textSize="@dimen/sp_12"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_id_1" />
+
+
+    <com.lcworld.haiwainet.ui.login.view.ClearEditText
+        android:id="@+id/et_input_pwd_one"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp44"
+        android:layout_marginLeft="@dimen/dp26"
+        android:layout_marginTop="@dimen/dp40"
+        android:layout_marginRight="@dimen/dp26"
+        android:background="@drawable/shape2_4d_e1e2e6"
+        android:hint="@string/login_pwd"
+        android:paddingLeft="@dimen/dp16"
+        android:paddingRight="@dimen/dimen_16"
+        android:inputType="textPassword"
+        android:textColor="@color/a434448"
+        android:textColorHint="@color/a99999A_80"
+        android:textCursorDrawable="@drawable/shape_cursor"
+        android:textSize="@dimen/sp_16"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_id_2" />
+
+    <com.lcworld.haiwainet.ui.login.view.ClearEditText
+        android:id="@+id/et_input_pwd_two"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp44"
+        android:layout_marginLeft="@dimen/dp26"
+        android:layout_marginTop="@dimen/dp8"
+        android:layout_marginRight="@dimen/dp26"
+        android:background="@drawable/shape2_4d_e1e2e6"
+        android:drawablePadding="5dp"
+        android:inputType="textPassword"
+        android:hint="@string/login_pwd_again"
+        android:paddingLeft="@dimen/dp16"
+        android:paddingRight="@dimen/dimen_16"
+        android:textColor="@color/a434448"
+        android:textColorHint="@color/a99999A_80"
+        android:textCursorDrawable="@drawable/shape_cursor"
+        android:textSize="@dimen/sp_16"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/et_input_pwd_one" />
+
+    <TextView
+        android:id="@+id/tv_commit"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp44"
+        android:layout_marginLeft="@dimen/dp26"
+        android:layout_marginTop="@dimen/dp24"
+        android:layout_marginRight="@dimen/dp26"
+        android:background="@drawable/shape_2_solid_a_f6f6f7"
+        android:gravity="center"
+        android:paddingLeft="@dimen/dp16"
+        android:paddingRight="@dimen/dp16"
+        android:text="@string/perfect_info_finish"
+        android:textColor="@color/a8B8C8C"
+        android:textSize="@dimen/sp_16"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/et_input_pwd_two" />
+
+    <FrameLayout
+        android:id="@+id/bottom_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="68dp"
+        android:layout_marginBottom="16dp"
+        android:background="@color/transparent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

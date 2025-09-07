@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_12_half_white"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <HorizontalScrollView
+            android:id="@+id/hs_top"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:id="@+id/ll_top"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp6"
+                android:orientation="horizontal"
+                android:paddingRight="@dimen/dp6">
+
+                <LinearLayout
+                    android:id="@+id/ll_share"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+
+                    <TextView
+                        android:id="@+id/tv_haibao"
+                        style="@style/MoreBtn"
+                        android:drawableTop="@mipmap/icon_fx_haibao"
+                        android:text="生成海报"
+                        android:visibility="gone" />
+
+                    <TextView
+                        android:id="@+id/tv_refreash"
+                        style="@style/MoreBtn"
+                        android:drawableTop="@mipmap/icon_fx_freash"
+                        android:text="转发新鲜事"
+                        android:visibility="gone" />
+
+                    <TextView
+                        android:id="@+id/tv_wb"
+                        style="@style/MoreBtn"
+                        android:drawableTop="@mipmap/icon_fx_weibo"
+                        android:text="微博" />
+
+                    <TextView
+                        android:id="@+id/tv_wx"
+                        style="@style/MoreBtn"
+                        android:drawableTop="@mipmap/icon_fx_weixin"
+                        android:text="微信好友" />
+
+                    <TextView
+                        android:id="@+id/tv_friend"
+                        style="@style/MoreBtn"
+                        android:drawableTop="@mipmap/icon_fx_friend"
+                        android:text="朋友圈" />
+
+                    <TextView
+                        android:id="@+id/tv_qq"
+                        style="@style/MoreBtn"
+                        android:drawableTop="@mipmap/icon_fx_qq"
+                        android:text="QQ" />
+
+                    <TextView
+                        android:id="@+id/tv_qq_zcon"
+                        style="@style/MoreBtn"
+                        android:drawableTop="@mipmap/icon_fx_qqspace"
+                        android:text="QQ空间" />
+
+
+                    <TextView
+                        android:id="@+id/tv_request"
+                        style="@style/MoreBtn"
+                        android:drawableTop="@mipmap/circle_refresh"
+                        android:text="刷新"
+                        android:visibility="gone" />
+
+                    <TextView
+                        android:id="@+id/tv_copy_link"
+                        style="@style/MoreBtn"
+                        android:drawableTop="@mipmap/icon_fx_copy_url"
+                        android:text="复制链接"
+                        android:visibility="visible" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <View
+            android:id="@+id/view_line"
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="@color/divider" />
+
+        <HorizontalScrollView
+            android:id="@+id/hscroll_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scrollbars="none"
+            android:visibility="visible">
+
+            <LinearLayout
+                android:id="@+id/ll_bottom"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp6"
+                android:orientation="horizontal"
+                android:paddingRight="@dimen/dp6">
+
+                <TextView
+                    android:id="@+id/tv_comment"
+                    style="@style/MoreShareBtn"
+                    android:clickable="true"
+                    android:drawableTop="@mipmap/icon_fx_pl"
+                    android:text="评论"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/tv_like"
+                    style="@style/MoreShareBtn"
+                    android:drawableTop="@mipmap/icon_fx_z"
+                    android:text="点赞"
+                    android:visibility="gone" />
+
+
+                <TextView
+                    android:id="@+id/tv_collect"
+                    style="@style/MoreShareBtn"
+                    android:drawableTop="@mipmap/icon_fx_shc"
+                    android:text="收藏"
+                    android:visibility="gone" />
+
+
+                <TextView
+                    android:id="@+id/tv_audio"
+                    style="@style/MoreShareBtn"
+                    android:drawableTop="@mipmap/icon_fx_audio"
+                    android:text="听视频"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/tv_speed"
+                    style="@style/MoreShareBtn"
+                    android:drawableTop="@mipmap/icon_fx_speed"
+                    android:text="倍数播放"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/tv_font"
+                    style="@style/MoreShareBtn"
+                    android:drawableTop="@mipmap/icon_fx_font"
+                    android:text="字体设置"
+                    android:visibility="gone" />
+
+
+                <TextView
+                    android:id="@+id/tv_report"
+                    style="@style/MoreShareBtn"
+                    android:drawableTop="@mipmap/icon_fx_jb"
+                    android:text="举报"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/tv_un_interest"
+                    style="@style/MoreShareBtn"
+                    android:drawableTop="@mipmap/icon_fx_bgxq"
+                    android:text="不感兴趣"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/tv_black"
+                    style="@style/MoreShareBtn"
+                    android:drawableTop="@mipmap/icon_fx_hei"
+                    android:text="加入黑名单"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/tv_delete"
+                    style="@style/MoreShareBtn"
+                    android:drawableTop="@mipmap/icon_fx_shan"
+                    android:text="删除"
+                    android:visibility="gone" />
+
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="@color/divider" />
+
+        <TextView
+            android:id="@+id/tv_more_cancel"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp48"
+            android:gravity="center"
+            android:text="取消"
+            android:textColor="@color/a111010"
+            android:textSize="@dimen/sp_18" />
+    </LinearLayout>
+</LinearLayout>

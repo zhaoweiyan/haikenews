@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DevInfor>
+<SinaWeibo AppKey="933694717" AppSecret="3483f222ea9f1fc02fbac8f3f2138ca4" RedirectUrl="http://mserver.haiwainet.cn/MServer/social/oauth/receiver" />
+<TencentWeibo Enable="false" />
+<Douban Enable="false" />
+<QZone AppId="1103440500" AppKey="zt6GxDnemLer7JsS" />
+<Renren Enable="false" />
+<KaiXin Enable="false" />
+<Facebook Enable="false" />
+<Twitter Enable="false" />
+<Evernote Enable="false" />
+<FourSquare Enable="false" />
+<GooglePlus Enable="false" />
+<Instagram Enable="false" />
+<LinkedIn Enable="false" />
+<Tumblr Enable="false" />
+<Email Enable="false" />
+<ShortMessage Enable="false" />
+<Wechat AppId="wx6650fbf3d82f9082" AppSecret="fed6589cc5505542b1f9e5bf3e445bc9" userName="gh_afb25ac019c9" path="pages/index/index.html?id=4" WithShareTicket="true" MiniprogramType="2" />
+<WechatMoments AppId="wx6650fbf3d82f9082" AppSecret="fed6589cc5505542b1f9e5bf3e445bc9" />
+<QQ AppId="1103440500" AppKey="zt6GxDnemLer7JsS" />
+<Instapaper Enable="false" />
+<Pocket Enable="false" />
+<YouDao Enable="false" />
+<Pinterest Enable="false" />
+<Flickr Enable="false" />
+<Dropbox Enable="false" />
+<VKontakte Enable="false" />
+<WechatFavorite AppId="wx6650fbf3d82f9082" AppSecret="fed6589cc5505542b1f9e5bf3e445bc9" />
+<Yixin Enable="false" />
+<YixinMoments Enable="false" />
+<Mingdao Enable="false" />
+<Line Enable="false" />
+<WhatsApp Enable="false" />
+<KakaoTalk Enable="false" />
+<KakaoStory Enable="false" />
+<FacebookMessenger Enable="false" />
+<Alipay Enable="false" />
+<AlipayMoments Enable="false" />
+<Dingding Enable="false" />
+<Youtube Enable="false" />
+<Meipai Enable="false" />
+<Telegram Enable="false" />
+<Cmcc Enable="false" />
+<Reddit Enable="false" />
+<Telecom Enable="false" />
+<Accountkit Enable="false" />
+<Douyin Enable="false" />
+<Wework Enable="false" />
+<HWAccount Enable="false" />
+<Oasis Enable="false" />
+<XMAccount Enable="false" />
+<SnapChat Enable="false" />
+<Kuaishou Enable="false" />
+<Littleredbook Enable="false" />
+<Watermelonvideo Enable="false" />
+<Tiktok Enable="false" />
+<Taptap Enable="false" />
+</DevInfor>

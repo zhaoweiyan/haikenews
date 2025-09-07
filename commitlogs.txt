@@ -1,0 +1,2989 @@
+commit b355a9a5c59e6b3c230e1829f71e9536521b6af3
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Dec 9 10:16:42 2024 +0800
+
+    9.1.30 首次滑动的提示动画，需要不妨碍视频上下切换功能
+
+commit fa5649373204c85c3767a78866cba1a1ecd5282d
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Dec 9 09:10:23 2024 +0800
+
+    9.1.30 圈子投票倒计时结束
+
+commit 8eb1c7f3bcc23f18eaa747365921db9a740ace88
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Dec 6 16:56:04 2024 +0800
+
+    9.1.30 倒计时小于一分钟处理
+
+commit 5b3de4bbb6305315c69c5c006aea4bce1f23a7bb
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Dec 6 16:33:24 2024 +0800
+
+    9.1.30 投票和圈子组件UI优化
+
+commit 66eb84828079a4540f5908eebe5f9e98edb0b27f
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Dec 6 16:10:12 2024 +0800
+
+    9.1.30 倒计时接入接口初步完成
+
+commit b2c840bc5904ba5572c5ef0fead9b3d8d5735a96
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Dec 6 10:04:33 2024 +0800
+
+    9.1.30 视频清屏时文案半透明
+
+commit 76fc8e1c359e716ec8830ceed2b873cbeafb22bd
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Dec 6 09:56:19 2024 +0800
+
+    9.1.30 视频弹窗联动,监听评论弹窗的消失事件
+
+commit b69272fcd67aa77fab7fcc41cad20f98a3180e26
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Thu Dec 5 16:58:52 2024 +0800
+
+    9.1.30 视频弹窗联动
+
+commit 1230283a8ae12f4a17917367eb675ef410fa6ce7
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Thu Dec 5 13:18:40 2024 +0800
+
+    9.1.30 视频弹窗联动
+
+commit 27e36f431360b14b63f60ee6b87ed1e10edabc85
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Thu Dec 5 10:57:16 2024 +0800
+
+    9.1.30 视频弹窗联动
+
+commit 6ec36a7a166a3e3a9a5a99c848dd3b5d4cc1adb7
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Thu Dec 5 08:24:26 2024 +0800
+
+    9.1.30 闪评弹窗显示方式，限制最高最低以后给的视觉效果也得是从下到上
+
+commit 5a0fe2e6cdc85687099b5b4478e51273f38aa2f3
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Dec 4 15:18:26 2024 +0800
+
+    9.1.30 评论详情页的动画
+
+commit c67216748f54de7af6a9198eb8672be59fc8577f
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Dec 4 14:55:42 2024 +0800
+
+    9.1.30 退出清屏再次刷到要保持未清屏状态
+
+commit a7e62ce76c74df9f7094241885032824798570ea
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Dec 4 14:27:27 2024 +0800
+
+    9.1.30 退出清屏几个字需要在滑动的时候就隐藏
+
+commit 6e95c8b300abdca924f4019a707c1dda70fa394b
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Dec 4 13:59:36 2024 +0800
+
+    9.1.30 闪评UI优化
+
+commit 5e2e60e09729439aa01c6b8838b4028e6425e542
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Dec 4 10:32:14 2024 +0800
+
+    9.1.30 键盘输入时的闪评弹窗
+
+commit 0882e2cdef71b67bae355e3c9b722952fa8f6a1b
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Dec 3 16:56:01 2024 +0800
+
+    9.1.30 投票按照天数和分钟数显示倒计时
+
+commit 52d80c1e718b11f4baf3e3f990a9ed3dc9eec007
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Dec 3 16:24:53 2024 +0800
+
+    9.1.30 横屏圈子倒计时
+
+commit 259eee1b076282f87064ebcba6485e93806897cc
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Dec 3 16:14:49 2024 +0800
+
+    9.1.30 横屏圈子倒计时
+
+commit 6c9139b77b2dd7ddbaff8989e0725b46f3b22892
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Dec 3 15:49:51 2024 +0800
+
+    9.1.30 竖屏圈子倒计时
+
+commit 886e300e7314fcc13aefd59ba34d516617643257
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Dec 3 11:14:14 2024 +0800
+
+    9.1.30 横屏倒计时投票逻辑处理
+
+commit 35f9ec8d4f0c647e13d993708373a510e1ac4838
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Thu Nov 28 11:06:00 2024 +0800
+
+    9.1.30 倒计时投票逻辑处理
+
+commit 532f7628dd3b128d3fb9be933c2632174e540a86
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Nov 27 14:41:33 2024 +0800
+
+    9.1.30 倒计时投票UI
+
+commit b01640a0ea6e23254532221577f648d5d6a74605
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Nov 27 11:04:03 2024 +0800
+
+    9.1.22 一键清屏按钮
+
+commit b719980aefa217f48fed5959fe65b08e3f8f1904
+Merge: d681257b4 6cbe7a315
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Nov 25 13:55:52 2024 +0800
+
+    Merge branch '汇川正式环境_news_9.2.0_仿抖音' into news_9.1.30_仿抖音二期
+
+commit 6cbe7a315d505721bd637777a98ea864783c0cef
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Nov 25 13:54:29 2024 +0800
+
+    9.1.22 特别声明的布局
+
+commit d681257b4d20fee2474978d31a5e1227469ec0ab
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Nov 22 16:38:43 2024 +0800
+
+    9.1.30  map
+
+commit 1f52c237d739333b69639af7448587a01998c2d1
+Merge: 07da96557 740a83900
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Nov 22 14:48:38 2024 +0800
+
+    Merge branch '汇川正式环境_news_9.2.0_仿抖音' into news_9.1.30_仿抖音二期
+    
+    # Conflicts:
+    #       app/src/main/java/com/lcworld/haiwainet/ui/home/activity/NewsDetailsActivity.java
+
+commit 740a83900e2d5751c44ac37c8bfbacb9b448d2a0
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Nov 22 14:41:09 2024 +0800
+
+    9.1.22 接口获取特别声明
+
+commit 07da965578c163cc0515d4dec9f2ac47ab5919ed
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Nov 22 10:30:04 2024 +0800
+
+    9.1.30 评论弹窗的高度
+
+commit 4cda1e78573417bca7f320d7a9007e5f3d971ce2
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Nov 22 10:03:11 2024 +0800
+
+    9.1.30 闪评的最大高度随屏幕变化
+
+commit d5e1e3c35aeeead7b7ce929091903cbd07d181d6
+Merge: 400ab5534 6d19ef2e7
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Nov 22 09:37:10 2024 +0800
+
+    Merge branch '汇川正式环境_news_9.2.0_仿抖音' into news_9.1.30_仿抖音二期
+    
+    # Conflicts:
+    #       app/src/main/java/com/lcworld/haiwainet/ui/home/activity/NewsDetailsActivity.java
+    #       build.gradle
+
+commit 6d19ef2e73219714167455e96aae3e57e6f84420
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Nov 22 09:26:43 2024 +0800
+
+    9.1.22 图文无图不限制行数
+
+commit 400ab5534997260f590e2901b3ffce946bd7a76f
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Nov 22 08:51:04 2024 +0800
+
+    9.1.30 底部阴影
+
+commit 54b7cd86dbcbce9f0e63d36959e80158d4f9d06f
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Thu Nov 21 16:38:54 2024 +0800
+
+    9.1.30 底部阴影
+
+commit 35fbc3f2c6de1e79f859c4b081072894ac21c05c
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Thu Nov 21 11:23:03 2024 +0800
+
+    9.1.30 视频上滑提示-滑动动画
+
+commit 703c5cf4076b73b4d27937c6184a01f911abd5a0
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Thu Nov 21 10:43:28 2024 +0800
+
+    9.1.30 视频上滑提示-滑动动画
+
+commit fb938f8207ce357595ac5987cb19b45f577b54ea
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Thu Nov 21 09:24:18 2024 +0800
+
+    9.1.30 闪评流式布局字体颜色
+
+commit 37e1b30d8ed0c1f09c11fcb9eb082cd4790145ba
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Thu Nov 21 09:18:13 2024 +0800
+
+    9.1.30 闪评流式布局底部渐变透明
+
+commit 6880b42b4dcc372f1291e97a1e9a2a2a60bc5226
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Thu Nov 21 09:00:42 2024 +0800
+
+    9.1.30 闪评流式布局底部渐变透明
+
+commit 49642daef8380d690785782c2754780f0226ce1f
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Nov 20 14:59:30 2024 +0800
+
+    9.1.30 闪评流式布局的Textview的背景布局
+
+commit 12e269ec880d84473b48a58ef5e7685bfbc7dbca
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Nov 20 14:57:26 2024 +0800
+
+    9.1.30 闪评流式布局的Textview的背景布局
+
+commit ec393287d9f534ded8ff9c129015b4fb531a4658
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Nov 20 10:36:34 2024 +0800
+
+    9.1.30 视频清屏
+
+commit af60fb792c325c3394b5bd6230e11941e9a2eed5
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Nov 19 16:16:29 2024 +0800
+
+    9.1.30 闪评详情页点击发布评论
+
+commit 7543a50217accec42c9d30798f00fcbdddbd48a2
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Nov 19 16:11:22 2024 +0800
+
+    9.1.30 评论弹窗的闪评的流式布局布局完成
+
+commit 1df13afefeaa2feaeea4ea88a0fd1f3b91cc3a6b
+Merge: 474d23b6a 51d769cb3
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Nov 19 15:00:56 2024 +0800
+
+    Merge branch '汇川正式环境_news_9.2.0_仿抖音' into news_9.1.30_仿抖音二期
+    
+    # Conflicts:
+    #       build.gradle
+
+commit 474d23b6aeaa5ddc99ced87c100bc123101f6a48
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Nov 19 14:56:44 2024 +0800
+
+    9.1.30 闪评的流式布局布局完成
+
+commit 8f0e7f547772300020d08c3207df5b7c586ddf69
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Nov 18 09:50:32 2024 +0800
+
+    9.1.30 抽取闪评组件并视频详情页弹窗的闪评及底部逻辑
+
+commit f97d8cf934b5d27d4ef70b12cd0d2c170d3ca331
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Nov 18 09:40:47 2024 +0800
+
+    9.1.30 抽取闪评组件并视频详情页弹窗的闪评及底部逻辑
+
+commit a046de6ffd29d8f70e67a935254b930dab2cb6a1
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Nov 15 14:18:51 2024 +0800
+
+    9.1.30   评论弹窗底部组件
+
+commit 4a1623b5092fe83c4fe0c0df4caedf621716ec59
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Nov 15 13:25:39 2024 +0800
+
+    9.1.30   直播举例
+
+commit 51d769cb3babc8d780223df0adbc8cee2d20be2a
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Thu Nov 14 15:19:57 2024 +0800
+
+    9.1.30   汇川广告判断三方app是否已安装
+
+commit 61874034bf8432d8cd7fd7b2f2add02efd51c9b1
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Nov 13 16:32:10 2024 +0800
+
+    9.1.30   汇川广告获取OAID成功
+
+commit 42caa87b0b49c9776f0c714824cd2ea720e6f770
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Nov 12 15:47:49 2024 +0800
+
+    9.1.30   汇川广告
+
+commit 8004236ffb8aa9fb78c235bd3df4ec0c7a94d27e
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Nov 12 10:02:17 2024 +0800
+
+    9.1.30二期 闪评的显示逻辑
+
+commit 2d72a32a3aea1441f077c8fc58f540af681af470
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Nov 11 16:43:57 2024 +0800
+
+    9.1.30二期 评论弹窗非空判断
+
+commit cbf01206cc6312b6fdeb22d2564926a93211c90e
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Nov 11 16:30:35 2024 +0800
+
+    9.1.30二期 评论弹窗里的闪评部分
+
+commit 94a76eff663dd8cfb92c227cd6eaf32fea86b59b
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Nov 11 09:49:30 2024 +0800
+
+    9.1.30二期 评论弹窗列表里的分享弹窗逻辑
+
+commit f4fc12e75525fe0e3678c9d3fab1366f14c871ba
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Nov 8 16:23:50 2024 +0800
+
+    9.1.30二期 音频非空判断
+
+commit 9ace0b138961a07e896ad26a06a23e7392ac10d7
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Nov 8 15:19:24 2024 +0800
+
+    9.1.30二期  评论列表的点赞
+
+commit 31b1f64b337c558568cbe969a6640b5d2bf0eb92
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Nov 8 08:11:29 2024 +0800
+
+    9.1.20  人民日报海外版
+
+commit 0a177d08fbd019c8dd26d627acc3fd7b0cbcb3ae
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Nov 6 10:10:34 2024 +0800
+
+    9.1.30  评论弹窗底部图片
+
+commit 47137fb3aedd9e31af5368ac4b710c92a91217af
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Nov 5 14:32:18 2024 +0800
+
+    9.1.30  评论弹窗点击关闭按钮的隐藏方式
+
+commit eecf96756ed17319a69d159ed5da5eaf9ba0847d
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Nov 5 14:09:41 2024 +0800
+
+    9.1.30  评论弹窗消失后数字显示
+
+commit 1efa49a9dacf755a5b3eb7b82e3b3e7793a7c0ae
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Nov 5 13:41:48 2024 +0800
+
+    9.1.30  评论弹窗实现发布评论功能
+
+commit fcb4f1d2751f4a56d9a5b420a53fc8f062c12a6a
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Nov 5 10:37:53 2024 +0800
+
+    9.1.30  可滑动评论弹窗初步
+
+commit 7d85723f924bd1364441924368ba8f6d49379534
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Nov 4 14:03:15 2024 +0800
+
+    9.1.30  开始
+
+commit 15c2d26cd5b69f5fc262c7ab6c009e7298f18b21
+Merge: 70c72c851 02bc911ec
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Nov 4 13:50:09 2024 +0800
+
+    Merge branch 'news_9.2.0_仿抖音' into news_9.2.0_仿抖音_第二阶段
+
+commit 70c72c851ae8b91874c4fdf6c213c7d9a76514fe
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Sat Nov 2 13:56:45 2024 +0800
+
+    9.1.20  pagerAdapter的刷新方法更改
+
+commit e05d012407e051fa0465a599aff612eef9b09a4f
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Sat Nov 2 11:16:24 2024 +0800
+
+    9.1.20
+
+commit 9dadc0fe0d658c55e0c3e6a0c1c51201119774a6
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Sat Nov 2 08:36:34 2024 +0800
+
+    9.1.20 详情弹窗白名单显示
+
+commit 2514a6ffbc07706dc8236f45d02047450d5ac0ba
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Sat Nov 2 08:24:59 2024 +0800
+
+    9.1.20 搜索框顶部阴影
+
+commit 0c22af8b3036257ce706224d479a5c7db69f6597
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Thu Oct 31 16:31:26 2024 +0800
+
+    9.1.20 部分UI
+
+commit 83bd9eef661f69ca33491485bddd3dc80fa6bdf7
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Thu Oct 31 13:54:28 2024 +0800
+
+    9.2.0 改 9.1.20
+
+commit 6f6efcdd28770611d6983aa3841ab76c3000e23b
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Oct 29 15:00:50 2024 +0800
+
+    9.2.0 播放器按钮位置
+
+commit 83f2d6134a04bb0724f20ef4cf1719ac9d30862d
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Oct 28 16:13:11 2024 +0800
+
+    9.2.0 更换关闭按钮
+
+commit 63b6fb885bd79e62ddfd49042888a69a2c3f24a4
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Oct 28 15:56:34 2024 +0800
+
+    9.2.0 原创间距微调
+
+commit 5507e7477d8b2ea9ab2592f6fb3363bf8bcdda2c
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Oct 28 14:45:12 2024 +0800
+
+    9.2.0 蒙层微调
+
+commit b8ab6e89649083aee8cb6d2efd883414028dd356
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Oct 28 09:27:53 2024 +0800
+
+    9.2.0 距离微调
+
+commit 0b09ecc05412a81dd6a094a30fb6cc42fca4aa15
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Oct 28 09:15:54 2024 +0800
+
+    9.2.0 更新播放按钮
+
+commit 02bc911ec4b90d1260ad9a20b520eb1f79c206c3
+Merge: 983c52664 9e75728a6
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Oct 25 14:35:54 2024 +0800
+
+    Merge branch 'news_9.2.0_仿抖音_第二阶段' into news_9.2.0_仿抖音
+
+commit 9e75728a6c3644f7ad85b15ac91ca6c0685e1e0e
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Oct 25 11:00:35 2024 +0800
+
+    9.2.0 调整封面图
+
+commit a75c36bf2e0ede1987f870f4a3a0d13fcd318eee
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Thu Oct 24 13:29:23 2024 +0800
+
+    9.2.0 创建时间色值
+
+commit 24ab416a6bc4c934944682f37a874b97994c8d91
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Thu Oct 24 13:26:11 2024 +0800
+
+    9.2.0 进度条样式调整
+
+commit a49506b3e2eb24f6cb57dad6adbef11a79443997
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Thu Oct 24 09:55:03 2024 +0800
+
+    9.2.0 标题字数行数不限制
+
+commit c818b4108ff7019d84a398990412a7c429bfb3d0
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Oct 23 15:10:49 2024 +0800
+
+    9.2.0 昵称间距
+
+commit 0866680f782d42003776cc805189ed06e5324dfd
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Oct 23 14:53:11 2024 +0800
+
+    9.2.0 点赞数
+
+commit c2d9c432815b390e8373be3780d9b0ea97b81399
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Oct 23 14:35:21 2024 +0800
+
+    9.2.0 视频是正方形时居中
+
+commit 7c2b9ceb1e1efdf3580c0b46494c610f788ee858
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Oct 23 10:51:09 2024 +0800
+
+    9.2.0 进度条上下间距
+
+commit 1b80430a0fd21d6bc1a4821f18ada050266ca2c3
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Oct 23 09:39:50 2024 +0800
+
+    9.2.0 横屏上下间距
+
+commit 240555f55130c3aee492d8d6713ef9d64eddb64b
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Oct 21 16:46:39 2024 +0800
+
+    9.2.0 禁止随屏幕旋转
+
+commit ebf435c1a11a357e3d03ed52fc995a4230c90003
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Oct 21 16:29:58 2024 +0800
+
+    9.2.0 设置竖屏全屏时的上下间距
+
+commit 1665648e63624b18bfc5d9d45a99b0f468176922
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Oct 21 13:28:29 2024 +0800
+
+    9.2.0 底部评论缩小上间距
+
+commit 630b92f6896b8dd4b3895cbfff97b448b8279c2f
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Oct 21 11:17:54 2024 +0800
+
+    9.2.0 透明度
+
+commit baf4d46a240b5b415babc6637d41cf07d1e81501
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Oct 21 11:02:07 2024 +0800
+
+    9.2.0 播放按钮
+
+commit ed486830ac1495449b3426aec8c163170536d918
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Oct 21 10:30:18 2024 +0800
+
+    9.2.0 关注的加号
+
+commit 970ce84d423df33fdcf1f0b83ec3b0e9055fec31
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Oct 21 10:12:25 2024 +0800
+
+    9.2.0 视频的存入历史事件是contentDetailView，不是videoPlay
+
+commit 5b51a831feee65516c5d2ee338ea507395aff350
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Oct 18 14:15:33 2024 +0800
+
+    9.2.0 从视频播放页跳走时，视频需要暂停
+
+commit 58c37e3f9a0ea8a09520433afe8aa5f1650a618c
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Oct 18 11:15:21 2024 +0800
+
+    9.2.0 12、横竖屏切换时的ui切换
+
+commit b33d0d56a9bdc5c38d35038bd9381e604c89a568
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Oct 18 08:59:10 2024 +0800
+
+    9.2.0 12、滑动退出时需要标题等底部部分半透明
+
+commit 171a10935173a1b195f5b88d51b4f58b7741fd4c
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Thu Oct 17 11:31:30 2024 +0800
+
+    9.2.0 评论详情页
+
+commit 1839ca207380ece18939ad2cd53be2bb3339be84
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Oct 16 16:18:03 2024 +0800
+
+    9.2.0 横屏时上下间距
+
+commit bd0db5b4e278dd8e3b3c21a88a42fc71882f8988
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Oct 16 16:06:23 2024 +0800
+
+    9.2.0 横屏时左右间距
+
+commit f08772ff98a0c98d4ec4b4193dc98ee5a9f93f9b
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Oct 16 15:39:00 2024 +0800
+
+    9.2.0 部分UI
+
+commit e1289ac70bd8ee785556c66dd8201b49eafd12d7
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Oct 16 15:27:11 2024 +0800
+
+    9.2.0 部分UI
+
+commit 52a8c1695f42344811360e6ee0bc4453a25b93c8
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Oct 16 15:16:30 2024 +0800
+
+    9.2.0  搜索框宽度
+
+commit 075d8fc2742c825b7c59a78004d4a64e0c0b8249
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Oct 16 14:42:17 2024 +0800
+
+    9.2.0  跳转前先横屏变竖屏
+
+commit 67d777d6d7d1f347654e68567718ff133a39d4b2
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Oct 16 14:41:39 2024 +0800
+
+    9.2.0  跳转前先横屏变竖屏
+
+commit d6b09acb3cad385e21c656d245863b87ba8cd735
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Oct 16 14:09:24 2024 +0800
+
+    9.2.0  首页取消播放次数
+
+commit 17f7bca6501b72a7e6db1cbbd94d3a26c8ef6902
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Oct 16 14:02:02 2024 +0800
+
+    9.2.0  seekbar拖动变化
+
+commit 188aac2047ef54dac63974459ae1205d3f911b0c
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Oct 16 09:57:24 2024 +0800
+
+    9.2.0  视频详情弹窗ui
+
+commit 983c526646f02fbf64552625e9e02b165560e5c8
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Oct 16 08:12:12 2024 +0800
+
+    9.2.0  merge 禅道
+
+commit c841fc40f94507d234caf53e2aff0236bc92b5af
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Oct 15 17:02:18 2024 +0800
+
+    9.2.0   *16:9时，播放器的位置动态设置
+
+commit 3500c7d10bfe0216474d4e903aa71d17dad12c66
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Oct 15 13:48:14 2024 +0800
+
+    9.2.0   *倍速播放
+
+commit 51d1605b8ce25ad7533d54bc4b2b286f6d11cbe7
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Oct 15 13:32:17 2024 +0800
+
+    9.2.0   *跳转个人主页
+
+commit 4ee76d49e3bad1162743cabd6c8c5fbfb9b596e4
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Oct 15 13:11:27 2024 +0800
+
+    9.2.0   *点击封面进入视频详情，不再播放卡片
+
+commit 8bd33411b6327efbc3730658f9b0ba59b29aa8d3
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Oct 15 10:54:00 2024 +0800
+
+    9.2.0   * 暂时不能用ExoMediaPlayerFactory--切换全屏会出问题--
+                               * 直播更改播放器的时候再单独设置吧
+
+commit fb2280fd74eac551efead7c77d0b0b3689bb47b0
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Oct 15 10:46:04 2024 +0800
+
+    9.2.0 关注按钮
+
+commit f112b2c72faabaecfec1ed2216b49b467056321c
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Oct 15 09:58:21 2024 +0800
+
+    9.2.0 关注按钮
+
+commit af12d1301d1def393c6efabd859fdcb3965e9852
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Oct 15 09:10:22 2024 +0800
+
+    9.2.0 开始播放和播放结束的埋点
+
+commit 18f00bb1a61b7fcbc6ddc4443655d323a0c78dff
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Oct 14 15:16:20 2024 +0800
+
+    9.2.0 开始播放和播放结束的埋点
+
+commit 7e6af8c00d779c023ebc95d5ce72dbe165bd4e85
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Oct 14 11:03:20 2024 +0800
+
+    9.2.0 注释掉com.google.android.exoplayer:exoplayer:2.12.1
+
+commit efb0b10f26857c498b59905cad46eecd4e69bbe8
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Sat Oct 12 14:13:29 2024 +0800
+
+    9.2.0 拉黑的无法进入个人主页--统一一下
+
+commit 429fe5a52ad0a8d08b3bbe06869c15900740bcf2
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Sat Oct 12 10:12:50 2024 +0800
+
+    9.2.0 直播地址
+
+commit 1c4a6b56a8301ba4b3f1a1848aacc7d07dc8ce52
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Sat Oct 12 09:58:48 2024 +0800
+
+    9.2.0 直播地址
+
+commit 38874022f110fae611300a84c308b8ded4213401
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Sat Oct 12 08:56:43 2024 +0800
+
+    9.2.0  搜索框输入关键词
+
+commit 351101449883735a7a4833a5bbc155b4a4b74bee
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Oct 11 15:37:57 2024 +0800
+
+    9.2.0  点赞的livedata
+
+commit fe597754033689708ceced4228fa97dc3f339b8c
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Oct 11 15:26:57 2024 +0800
+
+    9.2.0  转圈圈
+
+commit e78b2ea7353dd4544023577fa065801efdf7ca77
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Oct 11 15:17:25 2024 +0800
+
+    9.2.0  微调
+
+commit 486fbb724248f4210c386b741179190e0027f375
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Oct 11 11:05:12 2024 +0800
+
+    9.2.0  更换了启动页又更换回来
+
+commit cc2c9a940766d723d958ef8e67ad201db0012823
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Oct 11 10:16:22 2024 +0800
+
+    9.2.0切换播放器分支  启动页更换播放器
+
+commit 329be3515787a3f967700e99fdd37ee19579b8d8
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Thu Oct 10 10:04:16 2024 +0800
+
+    9.2.0  其他地方的视频跳转
+
+commit 509bcf1dbcd3bb2410d91146e9d2ee0e141229e2
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Oct 9 16:58:12 2024 +0800
+
+    9.2.0  可拖动进度条
+
+commit 8230da053c6db1463f59d9955587dcf5053f3648
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Oct 9 15:17:09 2024 +0800
+
+    9.2.0  横屏全屏锁屏解锁
+
+commit 112bec1c40fdbf440e1b2d5e2ea412d263251d6f
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Oct 9 14:58:52 2024 +0800
+
+    9.2.0  封面图显示
+
+commit c6110edc38cef6bee9631dbac93220b27245fff0
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Oct 9 14:41:04 2024 +0800
+
+    9.2.0  点赞动画微调
+
+commit 70f04a84a4858572ff27a65369836b86c4af9219
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Oct 9 14:31:46 2024 +0800
+
+    9.2.0  底部标题背景渐变
+
+commit d63850bdee38bcc3418a7d4335028d80d34d4620
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Oct 9 13:19:13 2024 +0800
+
+    9.2.0 横屏按钮位置
+
+commit 4cd89ccd1231d82cd48ce3e0cd3faab5592e1318
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Oct 9 13:17:02 2024 +0800
+
+    9.2.0 横屏按钮位置
+
+commit 32a604c080d665cc72af6c1b0f8392923b33e188
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Oct 8 16:16:31 2024 +0800
+
+    9.2.0 横屏旋转图标
+
+commit 8659c6b4fc212afaf4668e306865cb641cbbe9a4
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Oct 8 15:56:08 2024 +0800
+
+    9.2.0 是否显示点赞
+
+commit cd3676bfdfae03c4857b18302c5f41bee4ab19b5
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Oct 8 15:46:43 2024 +0800
+
+    9.2.0 评论成功
+
+commit a8d6974bdf07a062fbb1c0367aae3aa4356da7f6
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Oct 8 15:17:52 2024 +0800
+
+    9.2.0 关注成功
+
+commit a534a6a672d5ce16fe05a6ca0af0c442b4762e01
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Oct 8 14:29:18 2024 +0800
+
+    9.2.0 音频跳转
+
+commit 6c62bd619af252dd372c1ca47dbc9a82d4f1e7d1
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Oct 8 10:25:23 2024 +0800
+
+    9.2.0 点赞按钮完成
+
+commit 8d385dc062d9f018f928d0b1175778063b815940
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Sep 30 14:54:47 2024 +0800
+
+    9.2.0 点赞按钮
+
+commit 81a39c9a9d9ff389a863bc502c131f109b8462d2
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Mon Sep 30 09:00:13 2024 +0800
+
+    9.2.0 收藏按钮
+
+commit a78c0f2680f8b0a37f7c9280a15c73a577ed0aa5
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Sun Sep 29 17:00:24 2024 +0800
+
+    9.2.0 收藏按钮初步
+
+commit 9fcd1417dded7985b928e9e16a80dbabd06cbb3d
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Sun Sep 29 14:54:55 2024 +0800
+
+    9.2.0 点击更多按钮，三个点。初步弹窗
+
+commit 3cf667558bc9b4979cfc787c1411c475c87a9162
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Sat Sep 28 16:11:46 2024 +0800
+
+    9.2.0 控制器和tiktokview分开赋值，因为实在无法统合到一处
+
+commit 38fa219b49aa2102f27dafeee1051b8c240ca82b
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Sat Sep 28 15:27:21 2024 +0800
+
+    9.2.0 顶部点击未完成
+
+commit 9c7aee342902ef8a03d5a96decfcd2478f1f52c0
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Sat Sep 28 10:25:47 2024 +0800
+
+    9.2.0 顶部点击未完成
+
+commit 9e08755f2121eee4d1c4b5cc7f0e5f37c473abf0
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Sat Sep 28 09:01:57 2024 +0800
+
+    9.2.0 横屏的播放按钮和播放进度ui
+
+commit 72d671858325eb65e8cf9b3442156b18806ab3a9
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Sep 27 14:03:35 2024 +0800
+
+    9.2.0 上间距
+
+commit bae8de49bf78405f53e9b68bf516ba5e6b78cb4b
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Sep 27 13:31:56 2024 +0800
+
+    9.2.0 关注控件随名称控件大小位置发生变化，但是最终会定格在最后，不会被挤压
+
+commit 13fed12e725c2cca38586861ae3ce7f93d07481a
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Fri Sep 27 09:35:18 2024 +0800
+
+    9.2.0 进度条和时间进度在横屏竖屏全屏时候的显示逻辑
+
+commit 046ee69761a6833a1dac13e4c032ea5a2cae40d2
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Sep 25 16:45:10 2024 +0800
+
+    9.2.0 顶部状态栏透明
+
+commit 159e04bbaff3b151952e6dccca40bdfb920cf17a
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Sep 25 16:35:56 2024 +0800
+
+    9.2.0 背景色黑色
+
+commit 5d5a7d8b13dd84dffba004f000b7b70dc5ee1c10
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Sep 25 16:06:56 2024 +0800
+
+    9.2.0 播放器进入页面就开始播放
+
+commit 2444b9195fee32558ca829dc38a6d402576b94f1
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Wed Sep 25 15:50:36 2024 +0800
+
+    9.2.0 更换播放器-DKPlayer
+
+commit fc3731bab6651043115cd91c10f579656a0a5973
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Sep 24 16:12:13 2024 +0800
+
+    9.2.0 差异化适配器
+
+commit 7d1cc713cfec6bb7b5bcc93e6fe4596303791e30
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Tue Sep 24 14:46:38 2024 +0800
+
+    9.2.0 初步界面显示
+
+commit 75db1ddf540a451712922bb133faf1e70c6a76e8
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Thu Sep 19 14:57:24 2024 +0800
+
+    9.2.0 仿抖音视频详情页开始
+
+commit a4dd76720d9b8edfd645251f2eb69d8f9a45fbf9
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Sep 19 10:52:53 2024 +0800
+
+    Update build.gradle
+
+commit ef062285e52ffaae8ef2eab7024626fb861934eb
+Author: zhaolihong <zhaolichong@haiwainet.cn>
+Date:   Thu Sep 19 10:32:51 2024 +0800
+
+    9.1.06 海客新闻
+
+commit ab7b30dc02e15c1acae2d1e5771efdbc9a2c52e9
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Sep 13 14:38:01 2024 +0800
+
+    9.1.06 海客新闻
+
+commit 6007f8d76fa457c3cd26e5053c1018e762577625
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Sep 13 11:05:44 2024 +0800
+
+    9.1.06 首页广告和横滑
+
+commit a57bf5a5afb6cb1a014d3ca88cbe45a7d54e9e53
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Sep 12 15:41:04 2024 +0800
+
+    9.1.06   游客不可跳转
+
+commit 8668009b69a09f984744e1ff395d132fd453d529
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Sep 12 13:31:34 2024 +0800
+
+    9.1.06推荐下拉界面停滞
+
+commit 01d71814ab9fb7a72bdab94da65272a66ca9c099
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Sep 11 14:25:31 2024 +0800
+
+    9.1.06 个人资料页的标题
+
+commit 1fcb6eda1a50f3e76d10c03bcf2c8fe48bb54e73
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Sep 11 09:49:55 2024 +0800
+
+    9.1.06 个人资料页的标题
+
+commit 218d73c4b50f620449d8c7eb0bc39ea5949a4ead
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Sep 10 10:12:11 2024 +0800
+
+    9.1.06 个人资料页的标题
+
+commit cbf388acf43b800b6d4fd680dc5933163ae327ce
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Sep 10 09:19:43 2024 +0800
+
+    9.1.06 个人资料页的标题
+
+commit cde7dd19f5d65266e268ed32e237913c841177e0
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Sep 9 16:14:59 2024 +0800
+
+    9.1.06 横滑卡片bug
+
+commit f1514b22cb03468efe8de22c2aa5027760a85e30
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Sep 9 13:49:31 2024 +0800
+
+    9.1.06 横滑卡片bug
+
+commit 7cf9745212d49bd3a6a73cce508ec5cc31209d42
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Sep 3 09:26:42 2024 +0800
+
+    9.1.06 横滑卡片ui
+
+commit 5c9c70c058f1af55ffcc7c32831e135005ae3065
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Sep 2 16:40:12 2024 +0800
+
+    9.1.06 横滑卡片ui
+
+commit f63b9e906216070dcbc07eb41d2c59adfcd822fe
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Sep 2 10:24:41 2024 +0800
+
+    9.1.06 横滑卡片ui
+
+commit 0e64ca7737a15a49197d7a24c5ac8525073b96f1
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Sep 2 09:34:36 2024 +0800
+
+    9.1.06 如果内容无标题，则变成广告样式的页面，但是去掉广告俩字
+
+commit 909a7181ec366171baafb08c6e98e21c80eade64
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Sep 2 09:27:03 2024 +0800
+
+    9.1.06 如果内容无标题，则变成广告样式的页面，但是去掉广告俩字
+
+commit 40e367b3a3cb5c2c9c37f4a3c77db95b077777d4
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Aug 27 14:43:00 2024 +0800
+
+    9.1.06 app长按快捷键的图标--手机会自动屏蔽图标周边的纯色
+
+commit be41dc54c7617416ddd78516f05b6322b0a78836
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Aug 27 14:42:27 2024 +0800
+
+    9.1.06 app长按快捷键的图标--手机会自动屏蔽图标周边的纯色
+
+commit c90d8b650f1181b4c0e252c37fdfa2e145d466bc
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Aug 27 09:00:43 2024 +0800
+
+    9.1.0 app快捷启动，防止首页和视频都蓝色图标
+
+commit bbf1395ff51fa0ae4ff87c0f157dff2d51538d66
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Aug 26 17:01:51 2024 +0800
+
+    9.1.06  app长按图标跳转逻辑
+
+commit 9331c7a36f345f7ae7652c3427271994384b8280
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Aug 23 10:56:10 2024 +0800
+
+    9.1.05  更换全屏按钮
+
+commit 9ac0cc2db52153a5bf994e2f9c865b3ccb0272f3
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Aug 22 15:42:17 2024 +0800
+
+    9.1.05  更换全屏按钮
+
+commit 5f450768de45f000d0dfb4587bfb3ecf346d95bd
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Aug 20 14:22:30 2024 +0800
+
+    9.1.06
+
+commit f73575e7b49cf5cdabdb096ba37f7979155170da
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Aug 15 17:01:07 2024 +0800
+
+    9.1.05 背景色值
+
+commit 5938a2898e53a63d79394c7ee12c76d3849da8a6
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Aug 14 13:08:01 2024 +0800
+
+    9.1.05 更换海报下载按钮
+
+commit 9f5f7d44392c463126dc4aa4a25a38351bb83ff0
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Aug 13 16:45:45 2024 +0800
+
+    9.1.05 闪屏要先判断是否有数据
+
+commit 0900dd4c9d39295423ff176b9ed04d54d8b79c19
+Merge: 554669a56 6591ff002
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Aug 13 08:44:05 2024 +0800
+
+    Merge remote-tracking branch 'origin/news_9.1.05_去除极光' into news_9.1.05_视频组件
+
+commit 6591ff002094c106ce9dabe1c3243600fc21341c
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Aug 13 08:23:13 2024 +0800
+
+    9.1.05 去掉轮询方式Wokemanger，因为会收集用户信息，也为了和iOS保持一致
+
+commit 6231dc974ad8c4a2abd10a89c76a9d9c24d54d1a
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Aug 9 14:55:43 2024 +0800
+
+    9.1.05 轮询放在隐私政策之后
+
+commit 8c783ede10874774dddc1de6f8c4e965b645a51a
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Aug 8 15:59:17 2024 +0800
+
+    9.1.05 点击消息出现跳转单一bug
+
+commit f803b2c398c9edb9acf058eebec4d0609b7ce9f9
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Aug 7 08:39:19 2024 +0800
+
+    9.1.05 点击统计消息接口
+
+commit 397ac0ded463c0c922292d9518a4c745eb510c48
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Aug 6 16:00:51 2024 +0800
+
+    9.1.05 点击统计消息接口
+
+commit 4de60668a31491b05c49be75ded955df38b76151
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Aug 6 14:46:15 2024 +0800
+
+    9.1.05 点击统计消息接口
+
+commit 82b00c63eeac158fa615394aefb782cfdf425865
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Aug 6 13:57:46 2024 +0800
+
+    9.1.05 合并使用两种轮询方式WorkManager和ScheduledExecutorService
+
+commit e93cedb5a8b75166831e2ebd9c62c91f00625e1b
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Aug 5 14:43:15 2024 +0800
+
+    9.1.05 lasttime还原
+
+commit a02444e6cbb656f4efbda0ef6f401ae0b6ae0320
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Aug 5 13:51:36 2024 +0800
+
+    9.1.05 小米和vivo、oppo适配----及备注
+
+commit 2777239e7efd0ef9aeacd0e1f13dfc09982a24fb
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Aug 5 13:49:02 2024 +0800
+
+    9.1.05 小米和vivo、oppo适配----及备注
+
+commit ebe200eb50415d034d792b1715f3fbc9fd53c236
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Aug 5 11:10:04 2024 +0800
+
+    9.1.05 三星角标成功
+
+commit af841614d10c4e148783b48c4e0975e60890ace2
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Aug 2 13:55:43 2024 +0800
+
+    9.1.05 优化通知请求
+
+commit e5633612f9b8a91d4ff9403a23f778559ab9239f
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Aug 1 13:57:15 2024 +0800
+
+    9.1.05 去掉极光推送SDK
+
+commit 248b70d8beefaeece083cc92153afd85bb6bab27
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Aug 1 11:09:10 2024 +0800
+
+    9.1.05 更换轮询方式，判断通知开启和权限
+
+commit 96c826d3771e3694829c3bd800bdeefd5a6e06f5
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jul 31 13:45:37 2024 +0800
+
+    9.1.05 去掉极光推送自定义方式判断是否开启了消息通知
+
+commit 1739bc663713a502b7a9e144a0c7a0e53da7bb17
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Jul 26 15:27:04 2024 +0800
+
+    9.1.05 去掉极光推送自定义发送通知
+
+commit 554669a565d78c447002216f5fe44a76a23d5ee9
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jul 24 09:50:46 2024 +0800
+
+    9.1.05 视频卡片的播放量按钮位置
+
+commit 7dfbebd93285752caa4f90116be05f682371dad7
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Jul 23 16:32:54 2024 +0800
+
+    9.1.05 视频卡片的播放按钮位置
+
+commit 5ae4a1d8aa2504b4a3573e52b8faddd556887124
+Merge: 0e72b6860 1785dc1aa
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Jul 23 10:28:23 2024 +0800
+
+    Merge remote-tracking branch 'origin/news_9.1.05' into news_9.1.05_视频组件
+
+commit 1785dc1aa54d1399d04076ddbb03d148428d3bd6
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Jul 19 10:49:50 2024 +0800
+
+    9.1.05 订报按钮大小和位置
+
+commit acd613b1e9c963bbb4dfc26be16552240b9770cb
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Jul 19 10:03:17 2024 +0800
+
+    9.1.05 订报按钮大小和位置
+
+commit 0e72b68600188b26f826525c4cebf2c400c6572f
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Jul 18 14:13:30 2024 +0800
+
+    9.1.05 视频卡片
+
+commit 2d26dcf73cf96704551f61d1f40ba8eaa15881a5
+Merge: ca9a91e4f 81ac7f026
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Jul 18 08:51:02 2024 +0800
+
+    Merge remote-tracking branch 'origin/news_9.1.05' into news_9.1.05_视频组件
+
+commit 81ac7f026505c34ef450a813d388a3438287de20
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Jul 16 15:02:45 2024 +0800
+
+    9.1.05 海客新闻-人民日报海外版客户端
+
+commit ca9a91e4f1a51452c433e2800199201f5d37b311
+Merge: 241c3cd00 19355da63
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Jul 16 13:40:51 2024 +0800
+
+    Merge remote-tracking branch 'origin/news_9.1.05' into news_9.1.05_视频组件
+    
+    # Conflicts:
+    #       app/src/main/java/com/lcworld/haiwainet/ui/home/HomeFragment.java
+
+commit 19355da63f14826ecb9c5d50597d437a0c83669d
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Jul 16 13:39:36 2024 +0800
+
+    9.1.05 读报按钮的显示优化
+
+commit f3c0234be05c5d25b62b251c424fcccd5354a7db
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Jul 15 10:31:56 2024 +0800
+
+    9.1.05 读报按钮的显示优化
+
+commit 241c3cd006f5fab1cc2e61dd8f76fc9a43a2b77a
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Jul 15 10:30:15 2024 +0800
+
+    9.1.05 精选节目的UI
+
+commit 755f6a59b046522ce46b3cd9f97924fd0651080c
+Merge: 222a240da 9ea01e489
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Jul 15 09:42:41 2024 +0800
+
+    Merge remote-tracking branch 'origin/news_9.1.05' into news_9.1.05_视频组件
+
+commit 222a240dab11c3e9bc21692389a67646b385b3ff
+Merge: 34f841621 e79093a93
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Jul 15 09:41:58 2024 +0800
+
+    Merge remote-tracking branch 'origin/news_9.0.26_合并_二期' into news_9.1.05_视频组件
+
+commit 9ea01e489cba7ab36c9e763ac372ce3bf33330da
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Jul 12 10:28:29 2024 +0800
+
+    9.1.05 精选节目的UI
+
+commit 9d2b5922db00a867d853d055dd6acd413a7651dd
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Jul 12 08:11:55 2024 +0800
+
+    9.1.05 部分bug
+
+commit a41c574d1e053761fc96c0d26e09d8b83b906bcc
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Jul 11 14:50:46 2024 +0800
+
+    9.1.05 部分bug
+
+commit 34556f5a67d3286160d0573450c35117851db69e
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Jul 11 14:50:28 2024 +0800
+
+    9.1.05 部分bug
+
+commit 0a07f272824f7f1dc5084ba042a41dee10d59191
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jul 10 16:51:39 2024 +0800
+
+    9.1.05 9.1.04  144
+
+commit f826e18e51e2eabe021bfe0b23e70aa297e8689f
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jul 10 16:04:35 2024 +0800
+
+    9.1.05 图文详情加载动画
+
+commit b6930f225e4c2c2937383a65aba65dc827464bb6
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jul 10 14:19:50 2024 +0800
+
+    9.1.05 小米的微信输入法导致请求两次
+
+commit c05f9e4eda87db9c51a9d8945c5ba7fd97331528
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Jul 9 14:33:24 2024 +0800
+
+    9.1.05 订报悬浮按钮的需求更改
+
+commit a8b52bb1242fbec641dcb837f930ad34b16cd204
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Jul 9 14:17:37 2024 +0800
+
+    9.1.05 订报悬浮按钮的需求更改
+
+commit e7d08b0432c6e4da09cb4552adde2719a0f5e627
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Jul 8 15:48:02 2024 +0800
+
+    9.1.05 精选节目的背景
+
+commit f951f7dd240b087e42b301c1f3fca44ecdb80d68
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Jul 8 10:08:44 2024 +0800
+
+    9.1.05 精选节目的背景
+
+commit 23ed9bbf20e9b836b50d43496ff0483938502787
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Jul 8 09:09:54 2024 +0800
+
+    9.1.05 精选节目的背景
+
+commit afc823b62ba503e7926beedade84fdbea2f181dc
+Merge: b328b4917 e79093a93
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Jul 5 14:41:18 2024 +0800
+
+    Merge remote-tracking branch 'origin/news_9.0.26_合并_二期' into news_9.1.05
+
+commit e79093a93361331de4248a8bf0bcf6696999c9e8
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Jul 5 14:38:07 2024 +0800
+
+    9.1.02  首页推荐重复数据问题
+
+commit e6ab5e723499417b5aad766a6701a1a9405e6a9c
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Jul 5 10:36:16 2024 +0800
+
+    9.1.02  首页推荐重复数据问题
+
+commit b328b491740a80b449abb6239bb6e1fe91220630
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Jul 4 16:41:10 2024 +0800
+
+    9.1.02  启动页和置灰logo
+
+commit 4ac33b55802108f1f683a31dc9035d322e816c03
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Jul 4 15:26:57 2024 +0800
+
+    9.1.02  启动页和置灰logo
+
+commit 34f8416213bf7843d8c421aa029d0965bfec9239
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Jul 4 14:26:42 2024 +0800
+
+    9.1.02  视频卡片
+
+commit 692743c7044e5d90adf1daa437654aee008cc595
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Jul 4 13:44:25 2024 +0800
+
+    9.1.02  新闻详情页加载动画
+
+commit 612f7254cdc62290eec9ead83596991e6a17782b
+Merge: 8297676e9 7cc4ea883
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jul 3 16:37:45 2024 +0800
+
+    Merge remote-tracking branch 'origin/news_9.0.26_font' into news_9.0.26_合并_二期
+    
+    # Conflicts:
+    #       app/src/main/java/com/lcworld/haiwainet/framework/application/SoftApplication.java
+    #       app/src/main/java/com/lcworld/haiwainet/framework/widget/dialog/SecretDailog.java
+
+commit 8297676e9059d1819d4d684170124023eaff3313
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jul 3 14:53:10 2024 +0800
+
+    9.1.02 二期部分优化
+
+commit fe589ecab8a59b572d46647d61c8aa5cba7166e6
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Jul 2 13:07:05 2024 +0800
+
+    9.1.02 二期部分优化
+
+commit d4d62d914ed2ababdea2f5fae77c208abd6fd9da
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Jun 27 16:59:25 2024 +0800
+
+    9.1.02 大广告位
+
+commit 9cee61e6cd7e5a7dacc3015c3969a56174e017fb
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jun 26 15:01:44 2024 +0800
+
+    9.1.02 频道定制
+
+commit 994601543914b18633f60d3ca343442126b457d2
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jun 26 09:14:53 2024 +0800
+
+    9.1.02 tempMap.put("productType", 1);//20240626  宇鹏吕杰，传固定值
+
+commit 4cd990b3acf8873b2f997d1d1427e2db7d35ab20
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jun 26 08:57:51 2024 +0800
+
+    9.1.02 webview跳转
+
+commit 7f29fa2a833975da64695d4973a4e6471e2b584f
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Jun 25 16:09:44 2024 +0800
+
+    9.1.02 视频发布完结
+
+commit 71ef3dd4ae690de654f80b5732ad6d5e71120462
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Jun 24 15:36:05 2024 +0800
+
+    9.1.02 视频发布完结
+
+commit 8752d6639dd6080fbeaae7e8b62d293f75890742
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Sat Jun 22 14:40:41 2024 +0800
+
+    9.1.02 视频发布
+
+commit fe24e68e6dca40ec829861b7838939b6ebe41254
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Sat Jun 22 13:27:52 2024 +0800
+
+    9.1.02 视频发布
+
+commit a8b33c94810cd01c08e65cd3d2a927f21a2aeb44
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Sat Jun 22 09:00:53 2024 +0800
+
+    9.1.02 视频发布初步逻辑
+
+commit 012abcf41082fdf5757781bd11d9fe12b7941d5f
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Jun 21 14:28:21 2024 +0800
+
+    9.1.02  首页海友圈
+
+commit 347e03dc119deb6d73977b46af8e071ed0250219
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Jun 21 13:59:11 2024 +0800
+
+    9.1.02  UserData.getUserInfo()非空判断
+
+commit 05dc4b9a75ae9aa1d9a0aacb48be4cce7d5eeda4
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Jun 21 13:26:30 2024 +0800
+
+    9.1.02  UserData.getUserInfo()非空判断
+
+commit 0ce0bf7443ee49dc70d7d7421911f35d122c00fb
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Jun 21 11:22:40 2024 +0800
+
+    9.1.02  隐私政策
+
+commit 45d6e4b3fff29a0ec5beb306023fbe87ade4d43d
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Jun 21 08:45:12 2024 +0800
+
+    9.1.02  隐私政策改名
+
+commit 1c9da62d79b9633d096a435f866b67a58fceb1d0
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Jun 20 10:34:19 2024 +0800
+
+    9.1.00  海客新闻，因你而精彩
+
+commit f6b90f215509bc95464ded3cd19cbb90ff851e74
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Jun 20 08:34:15 2024 +0800
+
+    9.1.00  去掉转发新鲜事
+
+commit 7b73e158fb90b851f18aa331576d1f43844b7dfa
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jun 19 09:28:28 2024 +0800
+
+    9.1.01  改名人民日报海外版
+
+commit 1a7f9e5c5035ddc6c55f6cf62b67307c509c6c72
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jun 19 09:24:51 2024 +0800
+
+    9.1.01  改名人民日报海外版
+
+commit 200bc607d450b9471084623384fd06bef1a2dbe3
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Jun 14 09:02:37 2024 +0800
+
+    9.1.00 合并--ui
+
+commit 68e04bc1143d2d8e6be854766613d27d9a27804e
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jun 12 16:31:18 2024 +0800
+
+    9.1.00 合并--ui
+
+commit 6471645c45e9fa3f2092b5d5f4ded26acb687d3e
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jun 12 13:52:17 2024 +0800
+
+    9.1.00 合并--ui
+
+commit 30466533dd405a32a0a24033886a232853e11275
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jun 12 10:02:31 2024 +0800
+
+    9.1.00 合并--ui
+
+commit 787ba81d1b6abc4106ebb4d3615fd29b0c2fe4c2
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jun 12 08:23:11 2024 +0800
+
+    9.1.00 合并--ui
+
+commit fd671177f041cac83fc3e6694e070faf742ada85
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Jun 11 14:23:29 2024 +0800
+
+    9.1.00 合并--视频列表关注按钮
+
+commit b40b37088e92c98c1faea476613369b5ffa916b4
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Jun 11 13:27:08 2024 +0800
+
+    9.1.00 合并--视频列表包括小视频
+
+commit 1c9dfd14cfb28a19f56e5ae4b5f45fb26d954802
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Jun 11 10:35:07 2024 +0800
+
+    9.1.00 合并--精选的轮播图可隐藏
+
+commit 6ee377e3e59e0bf44324afb9beeecae20e803a52
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Jun 10 14:03:47 2024 +0800
+
+    9.1.00 合并--ui
+
+commit 927cae8f7ea0b28f198e8716081498ae5c19ec0b
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Jun 10 13:55:11 2024 +0800
+
+    9.1.00 合并--ui
+
+commit 88ed256d6ab1cf5144430586be7910cb7c1c5e64
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Jun 10 13:36:45 2024 +0800
+
+    9.1.00 合并--ui
+
+commit f77a380130e2da2fd11df7e5c29c11e066beab4b
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Jun 10 11:27:38 2024 +0800
+
+    9.1.00 合并--RecyclerView自带角标越界IndexOutOfBoundsException的闪退bug
+
+commit e1ed2888f9c8981f3dfc9e5f59ddb52666fa3ca8
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Jun 7 13:33:10 2024 +0800
+
+    9.1.00 合并--喜欢按钮位置
+
+commit c67610fa870ecc571118dd773356b1455a61b9a2
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Jun 6 17:02:10 2024 +0800
+
+    9.1.00 合并--我喜欢的切换全部圈子和我喜欢的圈子列表
+
+commit b3a77f98052a50a6683ec43adf28ba0a08b36518
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Jun 6 15:06:06 2024 +0800
+
+    9.1.00 合并--直播下拉刷新后的直播播放问题
+
+commit 1abe1a7037cfbd34515be9379d5db8df975f5224
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Jun 6 14:32:32 2024 +0800
+
+    9.1.00 合并--ui和直播精英和滑动后再显示问题
+
+commit 41d3c72c5b543a8f390418498a035d309bd3e023
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jun 5 18:40:02 2024 +0800
+
+    9.1.00 合并--ui
+
+commit cc8eaf5ee2e19aa5c9759386e8ab8f3296a20ded
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jun 5 18:20:50 2024 +0800
+
+    9.1.00 合并--ui
+
+commit ebf982bf9e5d787ed56ef54d2d49d6d452a29b98
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jun 5 18:11:43 2024 +0800
+
+    9.1.00 合并--ui
+
+commit eefbe3bec5ed42b60a06a675214535f1fff0bc36
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jun 5 17:07:12 2024 +0800
+
+    9.1.00 合并--ui
+
+commit 12a9d0e0976903e7a828c68075bd335e23cfba01
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jun 5 14:34:16 2024 +0800
+
+    9.1.00 合并--ui
+
+commit f7aca9f3cfade28d9fc23eb934526ddcfb22f9c0
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jun 5 11:10:41 2024 +0800
+
+    9.1.00 合并--顶部热门圈子-直播等几个卡片
+
+commit 7cc4ea88337d37a1921de2aae484f4900a3b714a
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jun 5 09:06:14 2024 +0800
+
+    9.0.28  飓风
+
+commit 240461ad45cfdad00f0728d71d78e357adf9c7ee
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jun 5 08:23:29 2024 +0800
+
+    9.0.27 合并 ui
+
+commit acf9367d8f92709567750a3d8c8b3e250c511b56
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Jun 4 16:31:24 2024 +0800
+
+    9.0.27 合并 ui
+
+commit 7b6591bad46865e45498ecb5259687d28007d77b
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Jun 3 16:09:31 2024 +0800
+
+    9.0.27 合并 ui
+
+commit 285ea065bde37a628de7df463b4a2806ecc2234c
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Jun 3 15:57:19 2024 +0800
+
+    9.0.27 合并 ui
+
+commit 1c9dbd6e782b0fbaaebcff503127f4d2d6bfce25
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Jun 3 15:32:45 2024 +0800
+
+    9.0.27 合并 ui
+
+commit 2f46f7a0d1071233819e12cf2c8b6601f14f3671
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Jun 3 15:29:30 2024 +0800
+
+    9.0.27 合并 ui
+
+commit 5b6a23ed6bf7c28aa2f4ed1db3635db875ca9195
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Jun 3 15:12:17 2024 +0800
+
+    9.0.27 合并 ui
+
+commit 1d9b9da4db0272c5d5b377be9a467c2bc46dd9df
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Jun 3 14:54:11 2024 +0800
+
+    9.0.27 合并 ui
+
+commit 7636ad2367ce198be83197fa1c5850e4f25527ae
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Jun 3 14:34:45 2024 +0800
+
+    9.0.27 合并 ui
+
+commit f8f59f5f8a97a2539278b66b2e36a0f2fb4c4cfe
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Jun 3 14:07:36 2024 +0800
+
+    9.0.27 合并 ui
+
+commit f45f242c39c74f98724a6b7792f6263514f16d58
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Jun 3 10:41:10 2024 +0800
+
+    9.0.27 合并 点击喜欢的头像逻辑
+
+commit 40ce4abb197c42439887b7493f417e8933b036b0
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Jun 3 09:11:10 2024 +0800
+
+    9.0.27 合并 ui
+
+commit 908d7c230a1de818dab0ddd2beb1b82cbd99cbcf
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri May 31 16:19:52 2024 +0800
+
+    9.0.27 合并 ui
+
+commit 91e3152fdd940a34e2d7af1a6505201a341e7b22
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri May 31 11:01:39 2024 +0800
+
+    9.0.27 合并 专题h5页不需要自己做导航栏
+
+commit 6475184be3ab908b35ff5105fb5b3ec7cb1da29b
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri May 31 08:34:52 2024 +0800
+
+    9.0.27 合并 手势向左→滑动返回上一页时，会将全部投票页面关闭，应→划返回上一页
+
+commit aba3fa5d3a502ff658bd6bb552c16605fccede74
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu May 30 19:08:17 2024 +0800
+
+    9.0.27 合并 视频轮播定位
+
+commit 48d697451103721f26b8a6b2448f463612274862
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu May 30 17:13:23 2024 +0800
+
+    9.0.27 合并 视频轮播定位
+
+commit eab63a9554c7a47c117f2e5b2bf571145ef55c56
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu May 30 17:02:41 2024 +0800
+
+    9.0.27 合并 视频轮播定位
+
+commit a447f732b82518a93fee8d92fcc27c80ca08add2
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu May 30 11:21:33 2024 +0800
+
+    9.0.27 合并 增加喜欢的点击焦点
+
+commit 2f19874f6756faa221dabd62c875b440dfa0e797
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu May 30 10:47:42 2024 +0800
+
+    9.0.27 合并 焦点图滑动后，刷新列表后回归默认状态
+
+commit 694ed07d9eaf43c6e1feefc0f40cd5e078ffb971
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu May 30 10:41:30 2024 +0800
+
+    9.0.27 合并 喜欢头像数也随喜欢按钮变化
+
+commit 034f56a00516d56c3625fe345a48edc5c0882f4e
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu May 30 10:14:40 2024 +0800
+
+    9.0.27 合并 视频列表无网络空白页点击请求
+
+commit 1fddb590c76f07e5b2cef880f480ebbf857ef16a
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu May 30 09:30:33 2024 +0800
+
+    9.0.27 合并 精品节目单行
+
+commit 996fa472a3488126c13eb3b01ceb6e15633a0009
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu May 30 08:51:48 2024 +0800
+
+    9.0.27 合并 文字过亿，小数点
+
+commit 84fed686b3d02d959a289901c2a9f87452fa0dae
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu May 30 08:41:47 2024 +0800
+
+    9.0.27 合并 视频列表去掉重复数据
+
+commit 986377d477a791bddc3af86b4832ffc198916495
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed May 29 16:41:37 2024 +0800
+
+    9.0.27 合并 我喜欢的列表刷新时无圈子刷新后再显示，不要一开始就出现
+
+commit d07548d0cd7a0af6e22dbd47d54e126e26207205
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed May 29 13:39:10 2024 +0800
+
+    9.0.27 合并 专题详情增加分享返回
+
+commit 08ea3233a8d756e84698dc48de013d7c74aad4bd
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed May 29 11:00:50 2024 +0800
+
+    9.0.27 合并 复制成功
+
+commit 318dbd5946ab56428ebfff025f8c72581d770aa5
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed May 29 10:52:34 2024 +0800
+
+    9.0.27 合并 圈子详情页的刷新优化
+
+commit 0036d2e1342c72ea08c97a30b55266b48234526e
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed May 29 10:06:53 2024 +0800
+
+    9.0.27 合并 海友圈-我喜欢的列表，视频、小视频卡片下部的互动按钮顺序统一为：分享、评论、点赞
+
+commit 6af7681f135a5747ca9b393d5584cc9c1c359556
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed May 29 09:46:21 2024 +0800
+
+    9.0.27 合并 视频列表卡片放开顶部作者名称
+
+commit 590cd041edf8a281027ceffaecdfda2a85adf6c6
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed May 29 09:13:57 2024 +0800
+
+    9.0.27 合并 视频列表卡片放开顶部作者名称
+
+commit 50f091d08b4e0b86e8b7fb2e5a89685ac4445519
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed May 29 08:22:37 2024 +0800
+
+    9.0.27 合并 圈子详情轮播图跳转
+
+commit f2840a736b082fd6f4d3e95dd2e28fab7421c96c
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue May 28 18:32:06 2024 +0800
+
+    9.0.27 合并 新闻详情页打卡做半截
+
+commit 4b730d7173404c3640fb32201c0344317c262eb9
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue May 28 18:14:28 2024 +0800
+
+    9.0.27 合并 解决因为定位失败空指针引起的创建话题闪退
+
+commit 86935c5dcbc6e0a16654cf42a933e015f6051d66
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue May 28 17:13:36 2024 +0800
+
+    9.0.27 合并 发现圈子页面
+
+commit 4a642319d57ff082d6a04244fc5ebd515f172761
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue May 28 16:37:58 2024 +0800
+
+    9.0.27 合并 发现圈子页面
+
+commit 482f7566571839de0c50d7d22bf086ef9b0f0542
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue May 28 15:26:48 2024 +0800
+
+    9.0.27 合并 点击喜欢圈子后将本地头像增加进去
+
+commit 4a208a2196de4066262ae6a42c50b9d813176aca
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue May 28 15:13:31 2024 +0800
+
+    9.0.27 合并 点击喜欢圈子后将本地头像增加进去
+
+commit ea084a5c2cf6f57b073a4d7fc57da95e4e6c7604
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue May 28 13:37:06 2024 +0800
+
+    9.0.27 合并 简介公告弹窗
+
+commit 4251326110a560d920eece96e790a50f8e22c5ea
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue May 28 13:05:19 2024 +0800
+
+    9.0.27 合并 跳转专题
+
+commit 16fe425d30f32ef5d33ce283d182908ca13c2e63
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue May 28 11:10:27 2024 +0800
+
+    9.0.27 合并 更改bug
+
+commit 41c81424911fdaadd5c97e7e1c88246f01efe51e
+Merge: eecfdc1fb 6a282cddf
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue May 28 08:06:28 2024 +0800
+
+    Merge branch 'news_9.0.26_font' into news_9.0.26_合并
+
+commit eecfdc1fbce3e62306ce5e9a13eeb782f3bfaebe
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon May 27 17:25:32 2024 +0800
+
+    9.0.27 合并 圈子详情tab
+
+commit cc683de60d359acf1f5dbc4c74ca0190a438769d
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon May 27 16:04:46 2024 +0800
+
+    9.0.27 合并 全部圈子的圆环头像
+
+commit edf2673e8a5e3943b29b9b2bfa4b157b7aae36d2
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon May 27 15:26:39 2024 +0800
+
+    9.0.27 合并 游客打卡
+
+commit 58fff834ec484087ad1aee7d92e2f81516ec2ce0
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon May 27 14:07:35 2024 +0800
+
+    9.0.27 合并 直播暂时不用动画
+
+commit 38a35f4f2157a1a217c284a5fed3189facd9a993
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon May 27 13:44:27 2024 +0800
+
+    9.0.27 合并 分享弹窗的各种图标
+
+commit bb7a6d40b9a5348817bbf7fdf93be8544b8f021d
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon May 27 11:10:47 2024 +0800
+
+    9.0.27 合并 圈子详情页的UI及逻辑
+
+commit 4439497a1064a44b91fb890deca455ee48116e63
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu May 23 17:13:57 2024 +0800
+
+    9.0.27 合并 喜欢的圈子底部显示
+
+commit 053de9b5deaf9b14bec0ba8d6af3c85009cbf14d
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu May 23 13:39:17 2024 +0800
+
+    9.0.27 合并 喜欢的圈子底部显示
+
+commit c5631e8dae0e84b36cecdfa98e3b254efe885dcb
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu May 23 08:52:42 2024 +0800
+
+    9.0.27 合并 喜欢的圈子卡片
+
+commit b3a29e2e07f2cace6457bc375c4e50fca1d2b5eb
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue May 21 16:38:14 2024 +0800
+
+    9.0.27 合并 热门圈子和直播卡片对齐
+
+commit c6a049d8b5e01f7272938a031a4915b26bb3e9a9
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue May 21 14:08:13 2024 +0800
+
+    9.0.27 合并 搜索进入视频tab
+
+commit fcd699d0e2cafff2cf9e2e970c48b53b134b9acc
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue May 21 13:31:02 2024 +0800
+
+    9.0.27 合并 精品节目UI
+
+commit 7ebf5dbd2f577b3b9a1b16ffb94cd56cbfa0d6d6
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon May 20 16:02:07 2024 +0800
+
+    9.0.27 合并 轮播图的UI
+
+commit 8e925fe7c91b2ae2e4c82d0252900e737345e925
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon May 20 13:16:28 2024 +0800
+
+    9.0.27 合并 直播列表播放格式bu解决-使用阿里云播放内核
+
+commit 35a2db2f3dd83aec1a1674f71bd7f906b557ee84
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon May 20 10:14:53 2024 +0800
+
+    9.0.27 合并 音频按钮和挂件状态同步
+
+commit ef52f0d0c9a5ea92d9a02123bd4ea37f0d4c3a5f
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon May 20 08:41:41 2024 +0800
+
+    9.0.27 合并 音频按钮和挂件状态同步
+
+commit 0b7c400117f8226685436c3f2cb6cf4345b91132
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri May 17 13:44:48 2024 +0800
+
+    9.0.27 合并 音频按钮和挂件状态同步
+
+commit 74dc4649978510f605e28121ad78c2426ed386cf
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu May 16 14:15:22 2024 +0800
+
+    9.0.27 合并 音频按钮
+
+commit b8dd9f2ba7c9aa538bbe7029674eb9e65d6d827b
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed May 15 16:57:44 2024 +0800
+
+    9.0.27 合并 直播跳转个人页
+
+commit 3be730a8bbbb78be295b046b9921c3cc6737d5d8
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed May 15 15:41:05 2024 +0800
+
+    9.0.27 合并
+
+commit 6a282cddfe88d13ca81386fccfef5658b1fa9341
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed May 15 14:23:43 2024 +0800
+
+    9.0.28 32位
+
+commit d5fec22d7239ed4e649714b4e3df91d277c4d5f3
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed May 15 13:42:28 2024 +0800
+
+    9.0.27合并  视频列表直播卡片
+
+commit 5c9cda39f2c505685dff7811ac81c3bae2b18020
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue May 14 16:27:16 2024 +0800
+
+    9.0.27合并  视频列表专题卡片
+
+commit aa84f786e0359e92180638eb17fad9d03390cd9b
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue May 14 10:14:49 2024 +0800
+
+    9.0.27合并  视频列表顶部圈子直播轮播做一半
+
+commit 69a6fe1d3358a0bfedec1091d0878c311ecde1a2
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon May 13 15:58:17 2024 +0800
+
+    9.0.28  传音 snowball 渠道统计 jufeng5
+
+commit 4aecb5ea83224c07b35bb4ffd1de98540514af50
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon May 13 14:50:38 2024 +0800
+
+    9.0.28  传音 snowball 渠道统计 jufeng5
+
+commit 7a4c008af624e47e448bc088a2b05d58f6ce530e
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon May 13 11:22:50 2024 +0800
+
+    9.0.27  合并 -直播组件化初步
+
+commit 85af7d9c6845228659d098c189e4b950518b0974
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Sat May 11 16:43:50 2024 +0800
+
+    9.0.27  合并 -直播组件化初步
+
+commit 3de0d3d433d5a03603d5ecaaa54046f875dedf21
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri May 10 16:24:36 2024 +0800
+
+    9.0.27  合并 -我喜欢的圈子的热门圈子和我喜欢的tab组件化
+
+commit e54f63433f7a9e9ba09d8bad9443fdb73cce4257
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri May 10 10:15:42 2024 +0800
+
+    9.0.27  合并 -圈子详情的发布按钮和刷新
+
+commit b47c6cfe2ea46a467b0c0ca4d2c629c62b9b45c7
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu May 9 16:32:29 2024 +0800
+
+    9.0.27  合并 -全部圈子的三个封面图的位置逻辑
+
+commit 5527fcb5766f1c24cf47b34ab598ed38f3eed56b
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu May 9 16:06:39 2024 +0800
+
+    9.0.27  合并 -全部圈子的三个封面图的位置逻辑
+
+commit 9c79217b02f34ffa80eb735edea7d778bbe84cf5
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu May 9 14:28:03 2024 +0800
+
+    9.0.27  合并 -全部圈子的三个封面图的位置逻辑
+
+commit bbfe5ae01612e27b30132ed14e3725cfd732c6f5
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed May 8 13:31:01 2024 +0800
+
+    9.0.27  合并 -全部圈子的三个封面图的位置逻辑
+
+commit eaa084b902a66dd38bcc156bb07fc01eb65e50f2
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed May 8 10:14:53 2024 +0800
+
+    9.0.27  合并 -全部圈子的三个封面图的位置逻辑
+
+commit c59ca0ce7da33f41dfadadfad2f78f03bef9d84f
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue May 7 16:59:22 2024 +0800
+
+    9.0.27  合并 -圈子点赞
+
+commit 9442f9cad967eb5989f87809a4098754b0fa0301
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue May 7 16:28:17 2024 +0800
+
+    9.0.27  合并 -圈子点赞
+
+commit 9b9f3c963fe370268c06aefdf6ff5086a60efdfe
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue May 7 10:26:39 2024 +0800
+
+    9.0.26  准备打推广包-飓风传媒的渠道
+
+commit fcd054df7fa1bb277afae2c37c20de9fe3f24f4c
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue May 7 08:31:04 2024 +0800
+
+    9.0.26  准备打推广包
+
+commit 6aaeb280a58bd99fa83386dd6e527d942cdfd8f8
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue May 7 08:21:59 2024 +0800
+
+    9.0.27  全部圈子和圈子详情页的喜欢的状态同步
+
+commit d396f1b570183e888458ac80d2b9cc573617c094
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon May 6 11:02:58 2024 +0800
+
+    9.0.27  全部圈子和圈子详情页的喜欢的状态同步
+
+commit d38c5e164e6322b005cd530928c0dac29c0aae76
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu May 2 16:17:47 2024 +0800
+
+    9.0.27  全部圈子关联内容
+
+commit 7bc3200061ee0cfd038feb8de4c1c29a9878c92a
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu May 2 16:00:40 2024 +0800
+
+    9.0.27  全部圈子关联内容
+
+commit 021e1f43ebf51d3d02d96246974a9c60ec60ea35
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Apr 29 17:01:05 2024 +0800
+
+    9.0.27  HaiCircleFragment使用CommonFragment出现闪退，用MyCircleNewsFragment不会。不知道为啥
+
+commit a96be642b97cc120e237322d131a4c04e52f57ea
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Apr 29 08:32:07 2024 +0800
+
+    9.0.27  合并-海友圈我喜欢的fragment
+
+commit 8d4afc8b53b79adf51c2a66b1c22ada945f5e277
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Apr 26 10:08:56 2024 +0800
+
+    9.0.27  合并-新闻详情页的外链跳转
+
+commit d046c50a6584b1a19a512dfc41f95d2fe68a827c
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Apr 25 16:38:15 2024 +0800
+
+    9.0.27  合并圈子详情页
+
+commit d500ab0fd5b1431edb66845fd4564cbe08ef7aee
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Apr 25 16:16:33 2024 +0800
+
+    9.0.27  合并圈子详情页
+
+commit fa8fff4bac2ffbb67b74040136a7b96e436adfdd
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Apr 25 09:57:53 2024 +0800
+
+    9.0.27  合并
+
+commit 6d525095ad52f3ebe7a474ba01c35ab129044b21
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Apr 25 08:36:12 2024 +0800
+
+    9.0.27  合并，圈子详情页半截
+
+commit 4d73e970c9e7f421c799fdd20af2014300b023c1
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Apr 25 08:34:44 2024 +0800
+
+    9.0.27  合并，圈子详情页半截
+
+commit fba8211f7e005a3bdaa13179a135592032b98d88
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Apr 23 09:06:44 2024 +0800
+
+    9.0.27  合并，圈子详情页半截
+
+commit fa945df0abcda10a164d74dce819474765c8b4bf
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Apr 22 15:41:45 2024 +0800
+
+    9.0.27  合并，圈子详情页半截
+
+commit 35815a84727c32c318745df085b2abec0671db9b
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Apr 22 14:15:41 2024 +0800
+
+    9.0.27  合并，圈子详情页半截
+
+commit 88396e3c661057103ea585c592feb484d854e6a6
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Apr 19 15:48:49 2024 +0800
+
+    9.0.27  合并，圈子做半截
+
+commit 154094777e6cde1e9ecc1e749978afaccbe6390d
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Apr 18 11:30:05 2024 +0800
+
+    全部圈子
+
+commit e4880a7c19571a047a7473321a10c71ca58bab3c
+Merge: 8a9891b2c b0f48514c
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Apr 18 09:08:01 2024 +0800
+
+    Merge branch 'news_9.0.26_font' into news_9.0.26_合并
+    
+    # Conflicts:
+    #       app/Hacker_videos_gwfx/debug/output-metadata.json
+    #       app/src/main/java/com/lcworld/haiwainet/ui/home/holder/BaseViewHolder.java
+
+commit b0f48514cc9db580f949fca8fc8efb0f8ff89964
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Apr 18 08:50:43 2024 +0800
+
+    9.0.26广告流-UI
+
+commit 7c07cc49a289926dbeb192b43f2f5dc1fe0113c8
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Apr 17 16:31:20 2024 +0800
+
+    9.0.26广告流-内置外置外链的判断
+
+commit 554f486b2eb2af9c303c670a5ef29071b3cc4a85
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Apr 17 14:55:53 2024 +0800
+
+    9.0.26广告流-内置外置外链的判断
+
+commit c095967f7e89e5a3dde2f0108e6dff23722eadf3
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Apr 17 14:42:20 2024 +0800
+
+    9.0.26广告流-内置外置外链的判断
+
+commit accdd389951705e8a5a50dcbdac7bc275779609c
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Apr 17 13:27:01 2024 +0800
+
+    9.0.26广告流-bug
+
+commit 8a9891b2c2f2d22db4c34f20628f6d683b342143
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Apr 17 10:29:16 2024 +0800
+
+    9.0.26合并视频--圈子左边只有我的和全部圈子
+
+commit e57c4209fc675f9173ac162032b55b00fa682a71
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Apr 16 16:56:14 2024 +0800
+
+    9.0.26合并视频--投票跳转
+
+commit 97427ca1319a3917c88c1d4a2e6438d02595d846
+Merge: 61bbc430e b5a84b30b
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Apr 16 14:06:58 2024 +0800
+
+    Merge branch 'news_9.0.26_font' into news_9.0.26_合并
+
+commit b5a84b30bcbac72326e0be3ba48ad634ff6a0e59
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Apr 16 09:50:47 2024 +0800
+
+    9.0.26分支  更改购买的字体为默认
+
+commit f2894d0ea9bc967d635a21a4226dd7b21712a080
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Apr 15 16:47:58 2024 +0800
+
+    9.0.26分支  更改购买的字体为默认
+
+commit bcfbd54d376e24122fd332fa709a9f0d8f09b08a
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Apr 15 16:47:33 2024 +0800
+
+    9.0.26分支  更改购买的字体为默认
+
+commit 61bbc430e325ac57b7825584098c188a01b1da75
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Apr 15 13:22:04 2024 +0800
+
+    9.0.26合并
+
+commit f276ce4b6fd5a69b65e50d3ff36a1ac9285b9d41
+Merge: 2bb7e5d47 f6f8b26b3
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Apr 15 13:21:05 2024 +0800
+
+    Merge branch 'news_9.0.26_font' into news_9.0.26_合并
+
+commit f6f8b26b3be9474307be7f5df13ad70b543033c2
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Apr 15 13:08:28 2024 +0800
+
+    9.0.26分支  更换带购买字体的图片
+
+commit 0fc9d2609423edb9179f886e249a69c7d1636bf1
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Apr 12 21:41:41 2024 +0800
+
+    9.0.26分支  点击广告视频缓存
+
+commit 911f80ae0415ba2318d1f442c99ea0947075a25e
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Apr 12 20:15:41 2024 +0800
+
+    9.0.26分支  点击广告视频跳转
+
+commit 7c65ea0c94535f15586554b1205ad4c74c687f42
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Apr 12 19:53:35 2024 +0800
+
+    9.0.26分支  跳转
+
+commit 3d291b2797924a7cf3cf5be69cfce2d16ac150c9
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Apr 12 19:53:00 2024 +0800
+
+    9.0.26分支  跳转
+
+commit a8e37af6cb81f7e9e8da6acafe7a88367a6474c6
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Apr 12 19:32:24 2024 +0800
+
+    9.0.26分支  广告视频的静音
+
+commit 9182e60afd0fe0282f52a15e79a0b03493b35a53
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Apr 12 18:21:27 2024 +0800
+
+    9.0.26分支  广告视频的不感兴趣和举报接口
+
+commit 93ba5d63a0d66ef97244f61ca6f7111ff6dd12ab
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Apr 12 18:03:38 2024 +0800
+
+    9.0.26分支  广告视频的不感兴趣dialog位置
+
+commit 9b54b6f7c6ea067597f3656bf8488960b05bffc4
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Apr 11 14:13:24 2024 +0800
+
+    9.0.26分支  广告视频的播放逻辑完成节点
+
+commit 1601aea4fa496191a66681c086779d6decc2da8b
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Apr 11 09:47:57 2024 +0800
+
+    9.0.26分支  广告接口
+
+commit 2f173aeee02abeb7cac90741c029908cc269cbfe
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Apr 11 09:47:21 2024 +0800
+
+    9.0.26分支  广告接口
+
+commit d9868628d93290da8d67f7ff79482e7cd46cb1bb
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Apr 11 09:44:57 2024 +0800
+
+    9.0.26分支 饺子播放器
+
+commit 63e0c775adb92d2f0c33a00a84aa9b3ed13f3959
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Apr 11 09:44:05 2024 +0800
+
+    9.0.26分支 投票外链
+
+commit 2bb7e5d47ad4f2f6709038d22e46d356e2795a0a
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Apr 9 17:02:09 2024 +0800
+
+    9.0.26分支 投票外链
+
+commit 62db1240046aa2ae7769190fa107048be26f9d8e
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Apr 9 13:50:07 2024 +0800
+
+    9.0.26分支  更改成全局默认字体
+
+commit 886ff4fbf96363f23d1fcf61c192b23f363138b8
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Apr 9 09:39:41 2024 +0800
+
+    9.0.26分支  字体更改
+
+commit 742cb3da9a5d320d02ceedad1fdafabcd5fa44fc
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Apr 8 15:47:04 2024 +0800
+
+    9.0.26分支  字体更改
+
+commit 7b085c93719942025201be56ea209bebf02d4fd1
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Apr 8 15:34:56 2024 +0800
+
+    9.0.26分支  字体更改
+
+commit 429d812833a6651be894db7dfc540cade8e14cc4
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Apr 8 12:58:48 2024 +0800
+
+    9.0.26分支
+
+commit b23ce5d86792b0601725999f960935a94c846016
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Apr 2 14:45:03 2024 +0800
+
+    9.0.25  启动页视频bug和海报去缓存
+
+commit 0aebbdd1faf6040fa450a1be405d61758b4085ac
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Apr 1 14:08:23 2024 +0800
+
+    9.0.25  启动页视频bug和海报去缓存
+
+commit 6dd11337af13261128239c1a720ec91b6cfdd728
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Apr 1 14:02:46 2024 +0800
+
+    9.0.25  启动页视频bug和海报去缓存
+
+commit 3022b72f0ed5cc19553920436c6da7df5130d06a
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Mar 28 16:04:40 2024 +0800
+
+    9.0.25  合并海客号分支
+
+commit 119e92db857366bfe2cb2c75928f73a4a7090dcd
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Mar 28 15:56:00 2024 +0800
+
+    9.0.25  合并海客号分支
+
+commit a963d0ea1b78298bdf9b61e942568d87adbe2aa3
+Merge: 33e3921d9 bb0176ba7
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Mar 28 15:45:41 2024 +0800
+
+    Merge branch 'news_9.0.25_海客号需求' into news_9.0.20
+
+commit 33e3921d912da05a755ed69cdb6eec362f91f512
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Mar 28 15:11:42 2024 +0800
+
+    9.0.20 启动页加视频广告
+
+commit de1f3e06c70070bb5655ab4eafcb2cf2957be9c5
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Mar 28 14:44:21 2024 +0800
+
+    9.0.20 启动页加视频广告
+
+commit 89ddcbfefd4f6022374c6c17b794b2c39be4ada0
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Mar 28 13:15:19 2024 +0800
+
+    9.0.20 启动页加视频广告
+
+commit 9f10a900f5e6add275ee29f6d745d8a072a1306d
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Mar 28 13:14:39 2024 +0800
+
+    9.0.20 启动页加视频广告
+
+commit 667e2c39a47b040399928286ea1ac0591a4f2414
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Mar 26 09:03:52 2024 +0800
+
+    9.0.20 视频分享加上海报
+
+commit bb0176ba714fc0881f58f454631bf7684bb347fc
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Mar 18 09:51:59 2024 +0800
+
+    9.0.25 海客号
+
+commit 207821d771f3a5e0a13d9a231d8fdf159504badd
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Mar 14 11:08:43 2024 +0800
+
+    9.0.25 海客号
+
+commit 0502dbc8e0a68f0d1b25ab68436ea7e6ad002017
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Mar 13 11:19:31 2024 +0800
+
+    9.0.24 多渠道打包
+
+commit 0938d5a95b71837a9a9828bb3660ff9a215b58bd
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Mar 13 11:03:39 2024 +0800
+
+    9.0.24 多渠道打包
+
+commit beff0350cbb58313f5875435a5152a2bb9f08067
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Mar 7 09:11:40 2024 +0800
+
+    9.0.22 更换人民日报海外版logo
+
+commit 73cd41e465df0339a8c1854054636fbdbeac0c01
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Mar 4 14:47:24 2024 +0800
+
+    9.0.22 微信内浏览器呼起app
+
+commit a3df4b3f5e88ce809171e5ea338adf191100d575
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Feb 2 15:10:06 2024 +0800
+
+    9.0.22 更新glide和kotlin解决滤镜和字幕闪退的bug
+
+commit 79a4f5d593065f4922a23fdaa7dc2b6d262f9e4f
+Merge: b4f9834d9 9041f9858
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Jan 22 10:33:51 2024 +0800
+
+    Merge branch 'news_9.0.20_webview运行缓慢' into news_9.0.20
+
+commit b4f9834d922387b1a43e4fd34da7763ac001dae6
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Jan 22 10:31:29 2024 +0800
+
+    9.0.22 webview
+
+commit 20e0e819775233b4ce95ce7d1b75e3c3b53af1c7
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Jan 19 09:54:15 2024 +0800
+
+    9.0.22 webview  LOAD_CACHE_ELSE_NETWORK
+
+commit 9041f985889494985a1f2c0de1100bb08701cef2
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Jan 19 08:31:10 2024 +0800
+
+    9.0.20  创建分支webview
+
+commit d28078774b451e1344f1cf5fd63164e09769c04d
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Jan 18 14:27:43 2024 +0800
+
+    9.0.20
+    1、详情页和列表卡片createTime改成releaseTime
+    2、优化新闻详情页的webview的加载速度
+
+commit 51915c38d9a0b5205347712f4e968749b42bc09e
+Author: wangchao <w653391491@163.com>
+Date:   Tue Jan 16 15:44:42 2024 +0800
+
+    修改日期格式化
+
+commit a03580e6c7bd20ec24af948a7b016d803b2b7dee
+Merge: 19db85ee4 b85ccb20b
+Author: wangchao <w653391491@163.com>
+Date:   Fri Jan 12 13:58:55 2024 +0800
+
+    Merge branch 'news_9.0.20_gugong' into news_9.0.20
+    
+    # Conflicts:
+    #       app/src/main/java/com/lcworld/haiwainet/ui/login/LoginActivity.java
+
+commit 19db85ee4ae6c7a13596fa26f9f1367b09ff25fd
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Jan 12 11:21:25 2024 +0800
+
+    9.0.20 createTime改成releaseTime，推荐列表和关注频道列表不需要改
+
+commit b85ccb20bf7032b3831b3fb36e63580fc720ebf1
+Author: wangchao <w653391491@163.com>
+Date:   Thu Jan 11 16:48:39 2024 +0800
+
+    添加长按保存图片
+
+commit e7e8d04108f3fa16d2eccadc9854d7e3db06112e
+Author: wangchao <w653391491@163.com>
+Date:   Thu Jan 11 12:07:07 2024 +0800
+
+    故宫联调
+
+commit 5203ec1392cc86a73e62315a20f66f376bd3051a
+Merge: fb9108d67 8df2534cc
+Author: wangchao <w653391491@163.com>
+Date:   Wed Jan 10 09:19:18 2024 +0800
+
+    Merge remote-tracking branch 'origin/news_9.0.20' into news_9.0.20
+
+commit fb9108d67b6ae54d9ca0d984cbf4524c3ae34f98
+Merge: e7b68c30a 51808780d
+Author: wangchao <w653391491@163.com>
+Date:   Wed Jan 10 09:16:21 2024 +0800
+
+    Merge branch 'news_9.0.20_rollback_tcaptcha' into news_9.0.20
+    
+    # Conflicts:
+    #       app/src/main/assets/tcaptcha.html
+
+commit 51808780d851dddca4daedd425c4bf2b41f33885
+Author: wangchao <w653391491@163.com>
+Date:   Wed Jan 10 09:13:13 2024 +0800
+
+    更新滑块代码便于合并到主分支
+
+commit 2bb41fb7072836ebd23dea00db0578cb35b498cb
+Author: wangchao <w653391491@163.com>
+Date:   Wed Jan 10 09:12:40 2024 +0800
+
+    更新滑块代码便于合并到主分支
+
+commit a085a0091fe2349ad9561bf0eec1535e93842d96
+Author: wangchao <w653391491@163.com>
+Date:   Wed Jan 10 09:01:30 2024 +0800
+
+    故宫h5上传图片联调暂时提交
+
+commit 8df2534cc802c160eab95fac0c129e32eff8a369
+Merge: 2fdb39bdc 4df00e3e6
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Jan 10 08:55:10 2024 +0800
+
+    Merge branch 'news_9.0.20_protect' into news_9.0.20
+    
+    # Conflicts:
+    #       app/release/output-metadata.json
+
+commit 2fdb39bdcf5449d4ff59d94fbaf4647b9c68bf30
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Jan 9 13:34:44 2024 +0800
+
+    9.0.20 注释
+
+commit 26d03eac82956eb2bcd3faa6b51175edccbb545d
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Jan 4 13:47:56 2024 +0800
+
+    9.0.20 上线的几个隐私政策更改
+
+commit e7b68c30ae494d319fcebbecd612b935775d3d01
+Author: wangchao <w653391491@163.com>
+Date:   Tue Jan 2 09:46:55 2024 +0800
+
+    滑块验证修改
+
+commit fed7f367310984754a112dbcedea4665d49aca6c
+Author: wangchao <w653391491@163.com>
+Date:   Fri Dec 29 13:53:38 2023 +0800
+
+    热门圈子接口缺少contenttype
+
+commit c5475670e63fc62cb5b9e5502f60422084c2deaf
+Author: wangchao <w653391491@163.com>
+Date:   Thu Dec 28 15:26:39 2023 +0800
+
+    打包上线把滑块的地址先还原成旧的
+
+commit 7b6b3008da95a5d7657f860f00722f24d69f05e4
+Author: wangchao <w653391491@163.com>
+Date:   Thu Dec 28 15:24:56 2023 +0800
+
+    添加公共header
+
+commit 4df00e3e62bb31011156b8d61bb497a147212aad
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Dec 27 16:08:05 2023 +0800
+
+    9.0.20 更新微信sdk，为微信浏览器呼起app做铺垫
+
+commit 375ead08367464a3f6bde82d42c11842cce66011
+Author: wangchao <w653391491@163.com>
+Date:   Wed Dec 27 15:00:44 2023 +0800
+
+    1.更新滑块验证地址
+    2.更改图文页中间点赞图标
+    3.闪评列表弹窗设置最大最小高度
+
+commit 12d83ab62d740f55fa81599103b92b588b888cff
+Author: wangchao <w653391491@163.com>
+Date:   Wed Dec 27 14:59:58 2023 +0800
+
+    1.更新滑块验证地址
+    2.更改图文页中间点赞图标
+    3.闪评列表弹窗设置最大最小高度
+
+commit 8f4d36651a1487f44b96f9a30f7429fca081c457
+Merge: 0f1e25b43 ff264edc3
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Dec 27 13:46:43 2023 +0800
+
+    Merge branch 'news_9.0.20_更换logo' into news_9.0.20_protect
+    
+    # Conflicts:
+    #       app/release/output-metadata.json
+
+commit e3c971937f7f12bdb04d15a48f6158d5891c32be
+Author: wangchao <w653391491@163.com>
+Date:   Tue Dec 26 13:47:11 2023 +0800
+
+    评论按钮先滑动再判断是否可以评论
+
+commit 0f1e25b43d51c1f6582f0b7574eefbca2567ac52
+Merge: 1ce0788c9 46278144d
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Dec 25 16:36:44 2023 +0800
+
+    Merge remote-tracking branch 'origin/news_9.0.20' into news_9.0.20_protect
+
+commit 46278144d7d3cf29dac45863b0449d8731dfda41
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Dec 25 16:35:43 2023 +0800
+
+    9.0.20 401
+
+commit 1ce0788c9cf44e99552e6bc04f0c418fe89c2a94
+Author: wangchao <w653391491@163.com>
+Date:   Mon Dec 25 16:32:15 2023 +0800
+
+    生成的评论不展示闪评标签
+
+commit bab9e18c55235e345bb8a6063e631bc3543e0ceb
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Dec 25 13:56:29 2023 +0800
+
+    9.0.20 401
+
+commit 100700025522db07bc99535d0482f04be567bd76
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Mon Dec 25 10:10:00 2023 +0800
+
+    9.0.20 登录不走校验接口，直接走登录接口
+
+commit 8319304fc40c90c1c7c5cd4891bbbc8fbc3d9470
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Dec 22 17:02:35 2023 +0800
+
+    9.0.20 登录不走校验接口，直接走登录接口
+
+commit 24198dd0962b7ae96f7beffeaae2e21efbbc3e8d
+Author: wangchao <w653391491@163.com>
+Date:   Fri Dec 22 08:21:15 2023 +0800
+
+    生成的评论不展示闪评标签
+
+commit 216f7fe4740dc56842e5943cf841eec34ef3cfbe
+Author: wangchao <w653391491@163.com>
+Date:   Wed Dec 20 15:40:50 2023 +0800
+
+    生成的评论不展示闪评标签
+
+commit 3203d48ba5108beeea971cf699d98dbaa18c8a1f
+Author: wangchao <w653391491@163.com>
+Date:   Wed Dec 20 09:44:12 2023 +0800
+
+    修复禅道bug
+
+commit 578a0f954cd406d3c0ed815b9287a165f6e74351
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Tue Dec 19 16:01:10 2023 +0800
+
+    9.0.20 优化几个bug
+
+commit 6e8a6497d3558aa2330b192d1776623e20b35f52
+Author: wangchao <w653391491@163.com>
+Date:   Tue Dec 19 14:56:29 2023 +0800
+
+    爆料评论列表底部文案
+
+commit d0b69ec8ea5023aaaae89d96b769454d63882d7e
+Author: wangchao <w653391491@163.com>
+Date:   Mon Dec 18 14:55:54 2023 +0800
+
+    bug修复
+
+commit 25de0b48d5665e1277da89627a9f49806faa5d51
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Fri Dec 15 15:17:34 2023 +0800
+
+    9.0.20 图文详情页点赞动画
+
+commit ede1ec6218fd9a5bb6314488bbe4c7b1ea99425c
+Author: wangchao <w653391491@163.com>
+Date:   Fri Dec 15 10:45:15 2023 +0800
+
+    bug修复
+
+commit 87e8bad2d53c9863b59c75f59f63b88334c2f6d2
+Author: wangchao <w653391491@163.com>
+Date:   Thu Dec 14 16:52:27 2023 +0800
+
+    bug修复
+
+commit a9e13b60294be51ff24afcead6261fe83acc5baf
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Dec 14 16:09:34 2023 +0800
+
+    9.0.20 评论点赞
+
+commit 1c0c300d8552ecae631e71c90b7da379ecb68969
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Dec 14 15:17:50 2023 +0800
+
+    9.0.20 首页推荐不再传话题
+
+commit 1c345469d0b322122dc688c2e24834e3b836c58e
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Dec 14 14:43:17 2023 +0800
+
+    9.0.20 播放暂停
+
+commit 32aa676c5418831899b75a365e7a9e936de4c064
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Dec 14 14:04:54 2023 +0800
+
+    9.0.20 fragment.app.FragmentTransaction androidx.fragment.app.FragmentManager.beginTransaction()' on a null object reference
+
+commit 1950be983190fa2ad17f0d0e087cee21dc1af562
+Merge: 3b94b69d9 86995871f
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Dec 14 13:14:15 2023 +0800
+
+    Merge remote-tracking branch 'origin/news_9.0.20' into news_9.0.20
+
+commit 3b94b69d973c42f94f477828859dbdc36443f83c
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Thu Dec 14 13:14:04 2023 +0800
+
+    9.0.20 说点什么
+
+commit 86995871f3d668ff2322aea684a46e51f2c287f4
+Author: wangchao <w653391491@163.com>
+Date:   Wed Dec 13 16:50:59 2023 +0800
+
+    bug修复
+
+commit 06d571af855579ffd5ed8c95bfcac8cc3101192c
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Dec 13 15:34:47 2023 +0800
+
+    9.0.20 不同页面的评论的未审核通过的状态统一
+
+commit 6f9e7722d01e0a6216ea41629d635bb5ba2efbe4
+Author: wangchao <w653391491@163.com>
+Date:   Wed Dec 13 15:19:45 2023 +0800
+
+    bug修复
+
+commit 8fcde81ffe9548d821a98bc5aae2c7fd28fc8248
+Merge: d20faa8c1 c28aaa3b2
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Dec 13 11:27:53 2023 +0800
+
+    Merge remote-tracking branch 'origin/news_9.0.20' into news_9.0.20
+
+commit d20faa8c1c4a41018bc4c7acd11d49aa3d279ccb
+Author: zhaolichong <zhaolichong@haiwainet.cn>
+Date:   Wed Dec 13 10:10:19 2023 +0800
+
+    9.0.20 视频详情页过渡动画

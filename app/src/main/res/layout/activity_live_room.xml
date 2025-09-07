@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <ImageView
+        android:id="@+id/img_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#992B2727" />
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/live_full_screen_loading"
+        android:layout_width="120dp"
+        android:layout_height="68dp"
+        android:layout_centerInParent="true"
+        android:visibility="gone"
+        app:lottie_fileName="live_loading.json" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/lin_top"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="@dimen/dp52"
+        android:orientation="vertical">
+        <!--视频头部，固定-->
+        <FrameLayout
+            android:id="@+id/fram_video"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!--播放器-->
+            <com.lcworld.haiwainet.ui.home.manager.DkVideoView
+                android:id="@+id/jz_hor_video"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:visibility="gone" />
+
+            <ImageView
+                android:id="@+id/iv_live_state_bg"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clickable="true"
+                android:focusable="true"
+                android:visibility="gone" />
+
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="202.5dp">
+
+                <ImageView
+                    android:id="@+id/img_appointment_bg"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop" />
+
+                <View
+                    android:id="@+id/view_appointment_mask_bg"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#CC2B2727"
+                    android:visibility="gone" />
+
+                <LinearLayout
+                    android:id="@+id/ll_appointment"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_centerVertical="true"
+                    android:layout_gravity="center"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:includeFontPadding="false"
+                        android:text="直播还未开始，您可以点击预约"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/dp16" />
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/dp8"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <View
+                            android:layout_width="27dp"
+                            android:layout_height="0.5dp"
+                            android:background="#979797" />
+
+                        <TextView
+                            android:id="@+id/tv_appointment_time"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/dp8"
+                            android:layout_marginRight="@dimen/dp8"
+                            android:gravity="center"
+                            android:text="开播时间: 今天 15:00"
+                            android:textColor="#80FFFFFF"
+                            android:textSize="@dimen/dp14" />
+
+                        <View
+                            android:layout_width="27dp"
+                            android:layout_height="0.5dp"
+                            android:background="#979797" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/tv_appointment"
+                        android:layout_width="80dp"
+                        android:layout_height="36dp"
+                        android:layout_marginTop="@dimen/dp16"
+                        android:background="@drawable/selector_appointment_bg"
+                        android:gravity="center"
+                        android:includeFontPadding="false"
+                        android:text="预约"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/dp16" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tv_live_state"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:textColor="@color/white"
+                    android:textSize="16dp"
+                    android:visibility="gone"
+                    tools:text="直播已结束"
+                    tools:visibility="visible" />
+            </RelativeLayout>
+
+        </FrameLayout>
+
+        <RelativeLayout
+            android:id="@+id/rel_tab_layout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/fram_video">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <com.flyco.tablayout.SlidingTabLayout
+                        android:id="@+id/stl_live"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:paddingLeft="5dp"
+                        app:tl_indicator_color="@color/a44A8FE"
+                        app:tl_indicator_corner_radius="2dp"
+                        app:tl_indicator_height="3dp"
+                        app:tl_indicator_width="12dp"
+                        app:tl_indicator_width_equal_title="false"
+                        app:tl_tab_space_equal="true"
+                        app:tl_textSelectColor="@color/white"
+                        app:tl_textUnselectColor="@color/white"
+                        app:tl_text_select_Bold="true"
+                        app:tl_textsize="14dp"
+                        app:tl_underline_color="@color/transparent"
+                        app:tl_underline_height="12dp" />
+
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="0.5dp"
+                    android:background="#19FFFFFF" />
+
+                <androidx.viewpager.widget.ViewPager
+                    android:id="@+id/vp_live"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+
+            </LinearLayout>
+
+
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+    <FrameLayout
+        android:id="@+id/fram_vertica_video"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone">
+
+        <!--播放器-->
+        <com.lcworld.haiwainet.ui.home.manager.DkVideoView
+            android:id="@+id/jz_vertica_video"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone" />
+
+    </FrameLayout>
+
+    <include
+        android:id="@+id/lin_top"
+        layout="@layout/live_top" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/fragment_live"
+        android:layout_below="@+id/lin_top"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_full_live_state"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textColor="@color/white"
+            android:textSize="16dp"
+            android:visibility="gone"
+            tools:text="直播已结束"
+            tools:visibility="visible" />
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:id="@+id/ll_full_appointment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/fragment_live"
+        android:layout_centerVertical="true"
+        android:layout_marginBottom="143dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="直播还未开始，您可以点击预约"
+            android:textColor="@color/white"
+            android:textSize="@dimen/dp16" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp8"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <View
+                android:layout_width="27dp"
+                android:layout_height="0.5dp"
+                android:background="#979797" />
+
+            <TextView
+                android:id="@+id/tv_full_appointment_time"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp8"
+                android:layout_marginRight="@dimen/dp8"
+                android:gravity="center"
+                android:text="开播时间: 今天 15:00"
+                android:textColor="#80FFFFFF"
+                android:textSize="@dimen/dp14" />
+
+            <View
+                android:layout_width="27dp"
+                android:layout_height="0.5dp"
+                android:background="#979797" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_full_appointment"
+            android:layout_width="80dp"
+            android:layout_height="36dp"
+            android:layout_marginTop="@dimen/dp16"
+            android:background="@drawable/selector_appointment_bg"
+            android:includeFontPadding="false"
+            android:gravity="center"
+            android:text="预约"
+            android:textColor="@color/white"
+            android:textSize="@dimen/dp16" />
+    </LinearLayout>
+
+
+    <FrameLayout
+        android:id="@+id/fragment_live"
+        android:layout_width="match_parent"
+        android:layout_height="240dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="@dimen/dp52" />
+
+    <include
+        android:id="@+id/lin_bottom"
+        layout="@layout/live_bottom" />
+
+    <com.lcworld.haiwainet.framework.widget.ChristmasView
+        android:id="@+id/christmasView"
+        android:layout_width="68dp"
+        android:layout_height="200dp"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="@dimen/dp68" />
+
+    <include
+        android:id="@+id/ll_live_net_error"
+        layout="@layout/layout_net_error"
+        android:visibility="gone" />
+</RelativeLayout>

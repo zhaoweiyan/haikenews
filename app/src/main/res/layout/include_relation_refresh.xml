@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cl_relation"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="12dp"
+    android:background="@drawable/bg_relation_refresh"
+    android:paddingLeft="12dp"
+    android:paddingRight="12dp"
+    android:paddingBottom="10dp"
+    android:visibility="gone"
+    app:layout_constraintTop_toBottomOf="@id/iv_icon">
+
+    <RelativeLayout
+        android:id="@+id/fl_avator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp10"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.lcworld.haiwainet.framework.widget.CircleImageView
+            android:id="@+id/cv_avator"
+            android:layout_width="@dimen/dimen_24"
+            android:layout_height="@dimen/dimen_24"
+            android:src="@mipmap/defalut_avatar" />
+
+        <ImageView
+            android:id="@+id/iv_vip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBottom="@+id/cv_avator"
+            android:layout_marginLeft="-8dp"
+            android:layout_toRightOf="@+id/cv_avator"
+            android:src="@mipmap/v_icon" />
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/tv_nickname"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="35dp"
+        android:layout_marginLeft="35dp"
+        android:layout_marginRight="@dimen/dimen_35"
+        android:layout_marginEnd="@dimen/dimen_35"
+        android:singleLine="true"
+        android:ellipsize="end"
+        android:text="人民网"
+        android:textColor="#4A7EB0"
+        android:textSize="14sp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintBottom_toBottomOf="@+id/fl_avator"
+        app:layout_constraintTop_toTopOf="@+id/fl_avator" />
+
+    <LinearLayout
+        android:id="@+id/lins_up"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/iv_zan"
+            android:layout_width="@dimen/dp40"
+            android:layout_height="@dimen/dp40"
+            android:layout_marginRight="-10dp"
+            android:src="@mipmap/haobaoliao_fabulous_gray" />
+
+        <TextView
+            android:id="@+id/tv_zan_num"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="#A0A3AF"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_relation_content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:ellipsize="end"
+        android:maxLines="3"
+        android:text="作为90后的我们，有责任并且有义务去学习、保护作为90后的我们，有责任并且有义务去学习、保护我国的传统文化。我国的传统文化。作为90后的我们，有责任并且有义务去学习、保护我国的传统文化。"
+        android:textColor="#515666"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/fl_avator" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

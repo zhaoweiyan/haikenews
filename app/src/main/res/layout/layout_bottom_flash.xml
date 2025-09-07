@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rl_flash"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp38"
+    android:background="@color/white"
+    android:visibility="gone">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:gravity="bottom"
+        android:orientation="horizontal"
+        android:paddingLeft="@dimen/dp16"
+        >
+
+        <ImageView
+            android:layout_width="@dimen/dp28"
+            android:layout_height="@dimen/dp28"
+            android:src="@mipmap/icon_comment_flash" />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp11"
+            android:layout_marginLeft="@dimen/dp6"
+            android:layout_marginBottom="@dimen/dp8"
+            android:background="@drawable/bg_hor_lin" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_gravity="bottom"
+            android:layout_height="match_parent">
+
+            <!--        nestedScrollingEnabled=false 防止NestedScrollView无效-->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_flash_comment"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:paddingBottom="@dimen/dp3"
+                android:nestedScrollingEnabled="false" />
+
+            <ImageView
+                android:layout_width="@dimen/dp15"
+                android:layout_height="match_parent"
+                android:src="@drawable/bg_gradient_white_right" />
+        </RelativeLayout>
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/lin_flash_comment"
+        android:layout_width="@dimen/dp56"
+        android:layout_height="match_parent"
+        android:layout_alignParentRight="true"
+        android:background="@drawable/bg_gradient_white"
+        android:gravity="bottom|right"
+        android:paddingRight="@dimen/dp16">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/dp10"
+            android:src="@mipmap/jinru" />
+    </LinearLayout>
+
+
+</RelativeLayout>

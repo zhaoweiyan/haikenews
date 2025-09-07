@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+        android:id="@+id/cover_image"
+        android:layout_width="@dimen/dp42"
+        android:layout_height="@dimen/dp42"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/ic_default_small"
+        app:roundHeight="@dimen/dp2"
+        app:roundWidth="@dimen/dp2" />
+
+    <TextView
+        android:id="@+id/circle_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp8"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:text="标题标题标题标题标题标题标题标题标题标题标题标题标题"
+        android:textColor="@color/a885b2f"
+        android:textSize="@dimen/sp_14"
+        android:textStyle="bold" />
+</LinearLayout>

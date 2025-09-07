@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:orientation="vertical"
+    android:paddingTop="@dimen/dp12"
+    android:id="@+id/rl_layout"
+    android:paddingBottom="@dimen/dp9">
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FCFCFC" />
+
+    <com.lcworld.haiwainet.framework.widget.video.IndicatorManger
+        android:id="@+id/indiator"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_marginTop="@dimen/dp12"
+        android:layout_marginBottom="@dimen/dp36"
+        app:indicator_drawable_selected="@mipmap/huadong_video_xz"
+        app:indicator_drawable_unselected="@mipmap/huadong_video_wx_bd"
+        app:indicator_height="3dp"
+        app:indicator_margin="1dp"
+        app:indicator_width="@dimen/dp9" />
+
+</FrameLayout>

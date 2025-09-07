@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/shape_8_white_half">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <include layout="@layout/dialog_title" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal">
+
+            <ListView
+                android:id="@+id/list_table"
+                android:layout_width="@dimen/dp92"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:divider="@null"
+                android:scrollbars="none" />
+
+            <com.lcworld.haiwainet.framework.widget.smartrefreash.CustomSmartRefreshLayout
+                android:id="@+id/samrt_refresh"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <com.lcworld.haiwainet.framework.widget.smartrefreash.CustomRefreshHeader
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/white" />
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <ListView
+                        android:id="@+id/lv_circle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/white"
+                        android:divider="@null"
+                        android:scrollbars="none"></ListView>
+
+                    <TextView
+                        android:id="@+id/tv_no_circle"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:text="还没有关注圈子"
+                        android:textColor="@color/color_A0A3AF"
+                        android:textSize="@dimen/sp_16"
+                        android:visibility="gone" />
+                </RelativeLayout>
+
+
+                <com.lcworld.haiwainet.framework.widget.smartrefreash.CustomLoadMoreFooter
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:srlDrawableProgress="@drawable/anim_pull_loading" />
+            </com.lcworld.haiwainet.framework.widget.smartrefreash.CustomSmartRefreshLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/bottom_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="68dp"
+        android:layout_marginBottom="16dp"
+        android:background="@color/transparent" />
+
+    <View
+        android:id="@+id/view_day_night"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/day_night" />
+</RelativeLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/tv_item"
+    android:layout_width="wrap_content"
+    android:gravity="center_vertical"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp"
+    android:paddingLeft="15dp"
+    android:paddingRight="15dp"
+    android:ellipsize="end"
+    android:text="闪评"
+    android:textColor="@color/a19191B"
+    android:textSize="@dimen/sp_14"
+    android:lineHeight="@dimen/dp16"
+    android:background="@drawable/shape_flow_bg"
+    android:layout_height="wrap_content">
+
+</TextView>

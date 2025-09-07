@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+    </data>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/iv_back"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingLeft="@dimen/dimen_15"
+                android:paddingTop="@dimen/dimen_10"
+                android:paddingRight="@dimen/dimen_15"
+                android:paddingBottom="@dimen/dimen_10"
+                android:src="@mipmap/titlebar_back" />
+
+            <TextView
+                android:id="@+id/tv_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginLeft="@dimen/dp30"
+                android:layout_marginTop="@dimen/dp32"
+                android:text="输入验证码"
+                android:textColor="@color/font_norm_black"
+                android:textSize="@dimen/dimen_24" />
+
+            <TextView
+                android:id="@+id/tv_phoneno"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginLeft="@dimen/dp30"
+                android:layout_marginTop="@dimen/dp3"
+                android:text="验证码已发送至您的手机号 +861325"
+                android:textColor="@color/a8819191B"
+                android:textSize="@dimen/dp12"
+                android:visibility="invisible" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginLeft="@dimen/dimen_30"
+                android:layout_marginTop="32dp"
+                android:layout_marginRight="@dimen/dimen_30"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/et_verify_code_1"
+                    style="@style/VerifyCodeEdit"
+                    tools:text="1" />
+
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <EditText
+                    android:id="@+id/et_verify_code_2"
+                    style="@style/VerifyCodeEdit"
+                    tools:text="1" />
+
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <EditText
+                    android:id="@+id/et_verify_code_3"
+                    style="@style/VerifyCodeEdit"
+                    tools:text="1" />
+
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <EditText
+                    android:id="@+id/et_verify_code_4"
+                    style="@style/VerifyCodeEdit"
+                    tools:text="1" />
+
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <EditText
+                    android:id="@+id/et_verify_code_5"
+                    style="@style/VerifyCodeEdit"
+                    tools:text="1" />
+
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <EditText
+                    android:id="@+id/et_verify_code_6"
+                    style="@style/VerifyCodeEdit"
+                    android:imeOptions="actionDone"
+                    tools:text="1" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tv_resend"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginLeft="@dimen/dp30"
+                android:layout_marginTop="@dimen/dimen_24"
+                android:text="重发验证码"
+                android:textColor="#8B8C8C"
+                android:textSize="@dimen/dp12" />
+        </LinearLayout>
+
+        <FrameLayout
+            android:id="@+id/bottom_container"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="68dp"
+            android:layout_marginBottom="16dp"
+            android:background="@color/transparent" />
+
+        <WebView
+            android:id="@+id/webview"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/transparent"
+            android:visibility="gone" />
+    </RelativeLayout>
+</layout>

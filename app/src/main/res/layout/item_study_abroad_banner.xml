@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.youth.banner.Banner xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/banner"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:indicator_drawable_selected="@mipmap/huadong_xz"
+    app:indicator_drawable_unselected="@mipmap/huadong_wx_bd"
+    app:indicator_height="3dp"
+    app:indicator_margin="2dp"
+    app:indicator_width="16dp" />

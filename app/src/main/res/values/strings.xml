@@ -1,0 +1,771 @@
+<resources>
+
+<!--    <string name="app_name">人民日报海外版</string>-->
+    <string name="app_name">海客新闻</string>
+
+    <string name="uploading">正在上传 0%</string>
+    <string name="upload_failed">上传失败</string>
+    <!--刷新加载-->
+    <string name="pull_to_refresh">下拉刷新</string>
+    <string name="release_to_refresh">释放立即刷新</string>
+    <string name="refreshing">正在刷新...</string>
+    <string name="refresh_succeed">刷新成功</string>
+    <string name="refresh_fail">刷新失败</string>
+    <string name="pullup_to_load">上拉加载更多</string>
+    <string name="release_to_load">释放立即加载</string>
+    <string name="loading">正在加载...</string>
+    <string name="load_succeed">加载成功</string>
+    <string name="load_fail">加载失败</string>
+    <string name="see_more">查看更多</string>
+
+    <string name="Is_refreshing">正在刷新</string>
+    <string name="Release_began_to_refresh">释放开始刷新</string>
+    <string name="Date_last_updated">最后更新时间：</string>
+    <string name="Being_loaded">正在加载</string>
+    <string name="The_load_more">上拉加载更多</string>
+    <string name="Release_the_start_loading">释放开始加载</string>
+    <string name="The_last_loading_time">最后加载时间：</string>
+    <string name="view_header_last_time">上次更新：</string>
+    <!--常用-->
+    <string name="confirm">确定</string>
+    <string name="cancel">取消</string>
+    <string name="submit">提交</string>
+    <string name="make">创建</string>
+    <string name="finish">完成</string>
+    <string name="next">下一步</string>
+    <string name="search">搜索</string>
+    <string name="share">分享</string>
+    <string name="write_comments">写评论</string>
+    <string name="test">测试</string>
+    <string name="avatar">头像</string>
+    <string name="nickname">昵称</string>
+    <string name="sex">性别</string>
+    <string name="birthday">生日</string>
+    <string name="address">地址</string>
+    <string name="phone">电话</string>
+    <string name="fans">粉丝</string>
+    <string name="my_fans">我的粉丝</string>
+    <string name="my_favorite">我的收藏</string>
+    <string name="my_message">我的消息</string>
+    <string name="my_dynamic">我的动态</string>
+    <string name="my_tracks">我的足迹</string>
+    <string name="my_attention">我的关注</string>
+    <string name="signature">签名</string>
+    <string name="sign_in">签到</string>
+    <string name="something_article">资讯</string>
+    <string name="something_new">新鲜事</string>
+    <string name="something_disclose">爆料</string>
+    <string name="release">发布</string>
+    <string name="publish">发表</string>
+    <string name="login">登录海客</string>
+    <string name="pwd_login">密码登录</string>
+    <string name="verification_code_login">验证码登录</string>
+    <string name="special">专题</string>
+    <string name="activity">活动</string>
+    <string name="send">发送</string>
+    <string name="send_captcha">发送验证码</string>
+    <string name="resend">重新发送</string>
+    <string name="collect_1">收藏</string>
+    <!--  <string name="no_name">暂无名字</string>-->
+    <!-- <string name="no_address">暂无地址</string>
+    <string name="no_time">暂无时间</string>
+    -->
+    <!-- <string name="no_title">暂无标题</string>-->
+    <string name="qianming" translatable="false">签名：</string>
+    <string name="no_content2">签名: 暂无内容</string>
+    <string name="no_content">暂无内容</string>
+    <string name="input_comment_content">请输入评论内容</string>
+    <string name="sign_in_succ">签到成功</string>
+    <string name="cancel_succ">取消成功</string>
+    <string name="collection_succ">收藏成功</string>
+    <string name="enter_search">请输入搜索内容</string>
+
+
+    <!--主页-->
+    <string name="home">首页</string>
+    <string name="discover">发现</string>
+    <string name="mine">我的</string>
+    <string name="attention">视频</string>
+    <string name="can_not_attention" translatable="false">不可关注</string>
+    <string name="possi">条爆料</string>
+    <string name="zdjtcyy">再次点击将退出应用</string>
+    <!--首页模块-->
+
+    <!--首页列表-->
+    <string name="wonderful_picture">精彩组图</string>
+
+    <!--搜索页面-->
+    <string name="lshjl">历史搜索</string>
+    <string name="shsrc">近期热搜</string>
+    <string name="composite">综合</string>
+    <string name="site">地点</string>
+    <string name="disclose">爆料</string>
+    <string name="video">视频</string>
+    <string name="user">用户</string>
+
+    <!--正文详情页-->
+    <string name="to_report">我要爆料</string>
+    <string name="related_news">相关推荐</string>
+    <string name="comment">评论</string>
+    <string name="like">点赞</string>
+    <string name="disclose_num">条爆料</string>
+
+    <!--发布新鲜事页面-->
+    <string name="anonymity">匿名</string>
+    <string name="is_public">是否公开</string>
+    <string name="relevance">关联文章</string>
+    <string name="send_info">信息发往</string>
+    <string name="enter_content">请输入内容或图片</string>
+    <string name="select_address">请选择地址</string>
+    <string name="reply_num">条回复</string>
+    <string name="publish_succ">发布成功</string>
+    <string name="place_finder">查找地点</string>
+
+    <!--个人中心模块-->
+    <!--我的-->
+    <string name="system_settings">系统设置</string>
+    <string name="set">设置</string>
+    <string name="feedback">意见反馈</string>
+    <string name="scan">扫一扫</string>
+    <string name="message">我的消息</string>
+    <string name="report_content" translatable="false">举报内容</string>
+    <string name="my_collect">我的收藏</string>
+    <string name="my_history">我的历史</string>
+    <!--设置页面-->
+    <string name="Only_under_the_WIFI_display_images">仅WIFI下显示图片</string>
+    <string name="font_setting" translatable="false">字号设置</string>
+    <string name="edit_user" translatable="false">编辑资料</string>
+    <string name="account_security" translatable="false">账号与安全</string>
+    <string name="night_mode">夜间模式</string>
+    <string name="news_push">消息推送</string>
+    <string name="clear_cache">清除缓存</string>
+    <string name="about_haike">关于海客</string>
+    <string name="language_switch">语言切换</string>
+    <string name="switch_account">切换账户</string>
+    <string name="user_agreement">用户协议</string>
+    <string name="privacy_policy">隐私政策</string>
+    <string name="exit">退出登录</string>
+    <string name="confirm_exit">确定要退出吗？</string>
+    <string name="confirm_clear">清除后本地数据将丢失,确定要清除吗?</string>
+    <string name="confirm_unbind" translatable="false">确定要解绑吗？</string>
+
+    <!-- 关于海客 -->
+    <string name="about">关于海客</string>
+    <string name="about_app_name">海客新闻</string>
+    <string name="about_app_des">海客新闻为全球华人读者提供权威新闻资讯及时时事解读</string>
+    <string name="about_bottom">Copyright© 1997-2016 haiwainet.cn All rights reserved</string>
+
+    <string name="Please_input">请输入内容</string>
+    <string name="enter_the_phone_number">请输入手机号</string>
+    <string name="phone_number_format_is_wrong">手机号码格式有误</string>
+
+    <string name="wdbl">我的爆料</string>
+    <string name="gbxx">基本信息</string>
+    <string name="dynamic">动态</string>
+
+    <string name="no_friends">万水千山总是情，没有朋友怎么行</string>
+    <string name="interested_in">您可能感兴趣的人</string>
+
+    <!-- 读报 -->
+    <string name="news_read_system">报系</string>
+    <string name="news_read_catalog">目录</string>
+    <string name="news_read_salacious">版面</string>
+    <string name="news_read_off">已离线</string>
+    <string name="news_read_system_left">人民日报</string>
+    <string name="news_read_system_right">人民日报海外版</string>
+    <string name="news_catalog_page">版</string>
+
+    <!-- 注册 -->
+    <string name="register">注册</string>
+    <string name="enter_captcha">请输入验证码</string>
+    <string name="captcha">验证码</string>
+    <string name="register_pwd_null">密码不能为空</string>
+    <string name="enter_phone">请输入手机号</string>
+    <string name="set_pwd">设置密码</string>
+    <string name="phonenoexisted">手机号已被注册</string>
+    <string name="phonenoverfiyerror">手机号验证失败</string>
+    <string name="getverificationcodesucc">验证码发送成功</string>
+    <string name="getverificationcodefail">验证码发送失败</string>
+
+    <!--登录-->
+    <string name="login_hint">登录发现更多精彩</string>
+    <string name="login_error_hint">手机号或密码错误</string>
+    <string name="login_phone_error">手机号错误</string>
+    <string name="login_captcha_error">验证码错误</string>
+    <string name="new_pwd">请输入新密码</string>
+    <string name="login_pwd_different">登录密码不一致</string>
+    <string name="logging">登录中</string>
+    <string name="login_succ">登录成功</string>
+    <string name="pleasewait">请稍候...</string>
+
+    <!--频道定制页面-->
+    <string name="channel_custom">频道定制</string>
+    <string name="my_channel">我的频道</string>
+    <string name="sort_channel">按住拖动频道顺序</string>
+    <string name="add_channel">点击添加频道</string>
+
+    <!--签到页-->
+    <string name="Where_are_you">你在哪里</string>
+    <string name="search_for_nearby_check_in_points">搜索附近签到点</string>
+
+    <string name="hello_world">Hello world!</string>
+    <string name="action_settings">设置</string>
+    <string name="pwd_limit">0123456789abcdefghigklmnopqrstuvwxyzQWERTYUIOPASDFGHJKLZXCVBNM</string>
+    <!-- 主页底部 -->
+    <string name="tab_homepage">主页</string>
+    <string name="tab_live">直播</string>
+    <string name="tab_video">视频</string>
+    <string name="tab_newpaper">读报</string>
+    <string name="tab_personnal">我的</string>
+    <string name="tab_recoment">推荐</string>
+    <!-- 语言切换 -->
+    <string name="language_e">English</string>
+    <string name="language_t">繁体中文</string>
+    <string name="language_s">简体中文</string>
+    <!-- 我的 -->
+    <string name="personal_head_name_default">立即登录</string>
+    <string name="personal_collectnews">收藏新闻</string>
+    <string name="personal_rss">订阅专题</string>
+    <string name="personal_comment">发表评论</string>
+    <string name="personal_msg">推送消息</string>
+    <string name="personal_item_1">数据存储时间</string>
+    <string name="personal_item_2">仅wifi下图片显示</string>
+    <string name="personal_item_3">新闻推送</string>
+    <string name="personal_item_4">夜间模式</string>
+    <string name="personal_item_5">语言切换</string>
+    <string name="personal_item_6">字体大小</string>
+    <string name="personal_item_7">意见反馈</string>
+    <string name="personal_item_8">清除缓存</string>
+    <string name="personal_item_9">关于海客</string>
+    <string name="personal_week">周</string>
+    <string name="personal_month">月</string>
+    <string name="personal_s">简</string>
+    <string name="personal_t">繁</string>
+    <string name="personal_e">En</string>
+    <string name="personal_large">大</string>
+    <string name="personal_middle">中</string>
+    <string name="personal_small">小</string>
+    <string name="personal_clear_cache">是否清除缓存</string>
+    <string name="bottom_line">我们是有底线的</string>
+    <!-- 登录 -->
+    <string name="logout">退出登录</string>
+    <string name="login_name">请输入手机号</string>
+    <string name="login_pwd">请输入密码</string>
+    <string name="tip_login_pwd">请输入至少六位密码</string>
+    <string name="login_pwd_again">请再次输入密码</string>
+    <string name="login_forget_pwd">找回密码</string>
+    <string name="login_other_way">其它登录方式</string>
+    <string name="login_register_name">注册账号</string>
+    <string name="login_existing_account">登录已有账号</string>
+    <string name="verification_phone">手机号验证</string>
+    <string name="login_country">国家/地区</string>
+    <string name="login_chinacode">86</string>
+    <string name="login_china">中国</string>
+    <string name="login_nolessthansix">密码不得少于6位</string>
+
+
+    <string name="register_email">请输入邮箱</string>
+    <string name="register_pwd">请设置登录密码</string>
+    <string name="register_pwd_again">请再次输入登录密码</string>
+    <string name="post">提交</string>
+    <string name="fast_register">第三方一键注册</string>
+    <string name="fast_register_email">邮箱注册</string>
+    <string name="register_protocol">已阅读并同意《海客新闻服务使用协议》</string>
+    <string name="register_sucess">注册成功</string>
+    <string name="register_username_illegal">用户名不合法</string>
+    <string name="register_has_illegalwork">包含不允许注册的词语</string>
+    <string name="register_username_exsit">用户名已经存在</string>
+    <string name="register_email_format">Email 格式有误</string>
+    <string name="register_email_noregister">Email不允许注册</string>
+    <string name="register_email_registed">Email已经被注册</string>
+    <string name="register_username_null">用户名不能为空</string>
+
+    <!-- 找回密码 -->
+    <string name="find_pwd">找回密码</string>
+    <string name="find_pwd_email">请输入注册时填写的邮箱</string>
+    <string name="find_pwd_success">找回密码成功</string>
+    <string name="find_pwd_fail">找回密码失败</string>
+    <!-- 栏目管理 -->
+    <string name="manager_my_column">我的栏目</string>
+    <string name="manager_more_column">更多栏目</string>
+    <string name="manager_sort_delete">排序/删除</string>
+    <string name="manager_click_column">(点击添加栏目)</string>
+    <string name="manager_type_column">分类栏目</string>
+    <string name="manager_country_column">国家栏目</string>
+    <string name="manager_sort_pull">(拖动栏目排序)</string>
+    <string name="subject">专题</string>
+    <!-- 完善个人信息 -->
+    <string name="perfect_info">完善个人信息</string>
+    <string name="perfect_info_name">姓名</string>
+    <string name="perfect_info_phonenum">手机号</string>
+    <string name="perfect_info_phonenum_hint">(选填)</string>
+    <string name="perfect_info_email">邮箱</string>
+    <string name="perfect_info_email_hint">用于找回密码(必填)</string>
+    <string name="perfect_info_sex">性别</string>
+    <string name="perfect_info_man">男</string>
+    <string name="perfect_info_women">女</string>
+    <string name="perfect_info_addr">地址</string>
+    <string name="perfect_info_addr_hint">(必填)</string>
+    <string name="perfect_info_finish">完成</string>
+    <!-- 新闻列表 -->
+    <string name="news_list_original">原创</string>
+    <string name="news_list_stick">置顶</string>
+    <!-- 个人信息 -->
+    <string name="personinfo">个人信息</string>
+    <string name="personinfo_headpic">头像</string>
+    <string name="personinfo_name">姓名</string>
+    <string name="personinfo_phonenum">手机号</string>
+    <string name="personinfo_email">邮箱</string>
+    <string name="personinfo_sex">性别</string>
+    <string name="personinfo_addr">地址</string>
+    <string name="bindwechat">微信</string>
+    <string name="bindweibo">新浪微博</string>
+    <string name="bindqq">QQ</string>
+
+    <!--关注-->
+    <string name="nearby_people">附近的人</string>
+    <string name="change">换一组</string>
+    <string name="concern">已关注</string>
+    <string name="each_concern">互相关注</string>
+    <string name="detail_comment">评论</string>
+    <string name="praise">赞</string>
+    <string name="replay">回复</string>
+    <string name="shield">精准屏蔽</string>
+    <string name="no_interest">不感兴趣</string>
+    <string name="content">内容太水</string>
+    <string name="have_seen">看过了</string>
+    <string name="un_think">不想看:</string>
+    <string name="antistop">关键词</string>
+    <string name="guanli_wo">管理我的关注</string>
+    <string name="man">人</string>
+    <string name="delete">删除</string>
+    <string name="no_in">取消关注</string>
+    <string name="tr_ue">确定</string>
+    <string name="sta_address">所在地</string>
+    <string name="sign_tr">个性签名</string>
+    <string name="sign_save">保存</string>
+    <string name="to_zan">他刚刚赞过了</string>
+    <string name="pet_name">更改姓名</string>
+    <string name="place_login">请先登陆</string>
+    <string name="please_login">立即登陆</string>
+    <string name="add_attention">添加关注</string>
+    <string name="confirm_no_in">确定要取消关注吗？</string>
+
+    <!-- 意见反馈 -->
+    <string name="feedback_content_hint">写下您想反馈的内容</string>
+    <string name="feedback_phone_hint">写下您的邮箱(可不填)</string>
+    <!-- 订阅专题 -->
+    <string name="subcribe">订阅专题</string>
+    <string name="manager">管理</string>
+    <string name="subject_has_more">查看更多</string>
+    <!-- 收藏新闻 -->
+    <string name="collect">收藏新闻</string>
+    <string name="collect_least_one">请至少选择一个</string>
+    <!-- 新闻详情 -->
+    <string name="news_detail_relations">相关新闻</string>
+    <string name="news_detail_video">相关视频</string>
+    <string name="news_detail_comment">最新评论</string>
+    <!-- 上传图片 -->
+    <string name="takephoto">拍照</string>
+    <string name="takepic">相册</string>
+    <string name="upload_success">上传成功</string>
+    <string name="upload_fail">上传图片失败</string>
+    <string name="tip_onemoretap2quit">再次按回退退出</string>
+    <string name="photo_error">添加图片出错</string>
+    <!-- 搜索 -->
+    <string name="search_input">输入关键字搜索</string>
+    <string name="search_hot">近期热搜</string>
+    <string name="search_history">搜索历史</string>
+    <string name="search_clear_history">清除搜索历史</string>
+    <!-- 第三方登录分享 -->
+    <string name="share_completed">好东西分享完毕了，继续去玩吧......</string>
+    <string name="share_canceled">分享已取消</string>
+    <string name="share_error">分享失败，是不是网络出问题了？再试一次吧</string>
+    <string name="login_cancle">取消登录</string>
+    <string name="login_error">授权失败</string>
+    <string name="no_wechat_client">微信没有成功安装，检查一下吧</string>
+    <string name="no_qq_client">QQ没有成功安装，检查一下吧</string>
+    <string name="no_weibo_client">微博没有成功安装，检查一下吧</string>
+    <!-- 评论相关 -->
+    <string name="comment_edit_hint">我来说两句...</string>
+    <string name="comment_deidt_input">写评论...</string>
+    <string name="comment_edit_confirm">发布</string>
+    <string name="comments">评</string>
+    <string name="comment_edit_hinting">优质评论将靠前展示...</string>
+    <string name="comment_submit">发表</string>
+    <string name="comment_reply_pos">楼</string>
+    <string name="comment_success">发表评论成功</string>
+    <string name="comment_click_good_success">点赞成功</string>
+    <string name="comment_no_null">评论不能为空</string>
+    <string name="input_report_reason">填写举报内容</string>
+    <!-- 左上角二维码 -->
+    <string name="qr_code_save">保存到手机相册</string>
+    <string name="qr_code_wchat">推荐给微信好友</string>
+    <string name="qr_code_qq">推荐给QQ好友</string>
+    <!-- 时间显示 -->
+    <string name="just">刚刚</string>
+    <string name="minutes_ago">分钟前</string>
+    <string name="half_hour_ago">半小时前</string>
+    <string name="hours_ago">小时前</string>
+    <string name="days_ago">天前</string>
+    <string name="half_month_ago">半个月前</string>
+    <string name="months_ago">月前</string>
+    <string name="half_year_ago">半年前</string>
+    <string name="years_ago">年前</string>
+    <!-- 版本升级 -->
+    <string name="update">升级</string>
+    <string name="edite">编辑</string>
+    <string name="version">版本</string>
+
+    <string name="network_error">网络错误</string>
+    <!-- 其他 -->
+    <string name="video_no_network">当前无网络，不能播放</string>
+    <string name="no_network">当前无网络，请检查网络</string>
+    <string name="qcode_content">扫一扫二维码，下载海客新闻APP</string>
+    <string name="video_format_error">视频格式暂不支持</string>
+    <string name="loadmore_last_page">当前已是最后一页</string>
+    <string name="skip_ad_page">跳过广告页</string>
+    <string name="input_legal_email">请输入有效的邮箱</string>
+    <string name="comment_ding">请先登录，再点赞</string>
+    <string name="wechat_install_warning">请先安装微信客户端！</string>
+    <string name="register_email_null">邮箱不能为空</string>
+    <string name="ci">次</string>
+
+    <string name="QQ">QQ</string>
+
+    <string name="contact_way">手机或邮箱</string>
+    <string name="feedback_remind">请输入问题描述</string>
+    <string name="xinxianshi_share">发布新鲜事···</string>
+    <string name="shareto">分享至</string>
+    <string name="xinlang">新浪微博</string>
+    <string name="qqzone">QQ空间</string>
+    <string name="wechat">微信</string>
+    <string name="friendcirle">朋友圈</string>
+    <string name="qiandaonum">人已签到</string>
+    <string name="selectphoto">从手机相册选择</string>
+    <string name="lastrefreshtime">上次更新时间：</string>
+
+
+    <string name="qqauthorizsuccess">QQ授权成功</string>
+    <string name="weiboauthorizsuccess">微博授权成功</string>
+    <string name="wechatauthorizsuccess">微信授权成功</string>
+    <string name="unbindsuccess">解除绑定成功</string>
+
+
+    <!--12月24号新加-->
+    <string name="find">查找</string>
+
+    <string name="myadress">我的地址</string>
+    <string name="account">修改密码</string>
+    <string name="accountset" translatable="false">账号与安全</string>
+    <string name="deletecontent">确定要删除吗？</string>
+    <string name="he_tracks">他的足迹</string>
+    <string name="selected">选中</string>
+    <string name="baoliao_share">#分享爆料#</string>
+
+    <!--video使用-->
+
+    <string name="menu_local_video">本地视频</string>
+    <string name="menu_online_video">在线视频</string>
+
+
+    <string name="cube_views_load_more_loading">loading...</string>
+    <string name="cube_views_load_more_click_to_load_more">Click to load more</string>
+    <string name="cube_views_load_more_loaded_no_more">All the data has been loaded</string>
+    <string name="cube_views_load_more_loaded_empty">It is empty. :(</string>
+    <string name="cube_views_load_more_error">Load error, click to retry</string>
+    <string name="N_A">N/A</string>
+    <string name="close">Close</string>
+    <string name="sample">Sample</string>
+    <string name="recent">Recent</string>
+    <string name="settings">Settings</string>
+    <string name="tracks">Tracks</string>
+    <string name="toggle_player">Player</string>
+    <string name="toggle_render">Render</string>
+    <string name="toggle_ratio">Scale</string>
+    <string name="show_info">Info</string>
+    <string name="vdec">vdec</string>
+    <string name="fps">fps</string>RetrofitUtils
+    <string name="v_cache">v-cache</string>
+    <string name="a_cache">a-cache</string>
+
+    <string name="media_information">Media Information</string>
+    <string name="mi_player">Player</string>
+    <string name="mi_media">Media</string>
+    <string name="mi_profile_level">Profile level</string>
+    <string name="mi_pixel_format">Pixel format</string>
+    <string name="mi_resolution">Resolution</string>
+    <string name="mi_length">Length</string>
+    <string name="mi_stream_fmt1">Stream #%d</string>
+    <string name="mi_type">Type</string>
+    <string name="mi_language">Language</string>
+    <string name="mi_codec">Codec</string>
+    <string name="mi_frame_rate">Frame rate</string>
+    <string name="mi_bit_rate">Bit rate</string>
+    <string name="mi_sample_rate">Sample rate</string>
+    <string name="mi_channels">Channels</string>
+    <string name="mi__selected_video_track">*</string>
+    <string name="mi__selected_audio_track">*</string>
+
+    <string name="TrackType_video">Video</string>
+    <string name="TrackType_audio">Audio</string>
+    <string name="TrackType_subtitle">Subtitle</string>
+    <string name="TrackType_timedtext">Timed text</string>
+    <string name="TrackType_metadata">Meta data</string>
+    <string name="TrackType_unknown">Unknown</string>
+
+    <string name="VideoView_error_text_invalid_progressive_playback">Invalid progressive playback</string>
+    <string name="VideoView_error_text_unknown">此视频无法播放</string>
+    <string name="VideoView_error_button">确定</string>
+
+    <string name="VideoView_ar_aspect_fit_parent">Aspect / Fit parent</string>
+    <string name="VideoView_ar_aspect_fill_parent">Aspect / Fill parent</string>
+    <string name="VideoView_ar_aspect_wrap_content">Aspect / Wrap content</string>
+    <string name="VideoView_ar_match_parent">Free / Fill parent</string>
+    <string name="VideoView_ar_16_9_fit_parent">16:9 / Fit parent</string>
+    <string name="VideoView_ar_4_3_fit_parent">4:3 / Fit parent</string>
+
+    <string name="VideoView_render_none">Render: None</string>
+    <string name="VideoView_render_surface_view">Render: SurfaceView</string>
+    <string name="VideoView_render_texture_view">Render: TextureView</string>
+
+    <string name="VideoView_player_none">Player: None</string>
+    <string name="VideoView_player_AndroidMediaPlayer">Player: AndroidMediaPlayer</string>
+    <string name="VideoView_player_IjkMediaPlayer">Player: IjkMediaPlayer</string>
+    <string name="VideoView_player_IjkExoMediaPlayer">Player: IjkExoMediaPlayer</string>
+
+
+    <string name="giraffe_player_url_empty">Please specify the address of the video playback</string>
+
+    <string name="small_problem">Player encountered a small problem</string>
+
+    <string name="can_not_play">can not play this video</string>
+
+    <string name="not_support">player not support this device</string>
+    <string name="unknown_address">未知位置</string>
+
+
+    <string name="apkupdate">客户端升级</string>
+    <string name="updatemessage">发现新版本,建议立即更新使用.</string>
+    <string name="confirmupdate">更新</string>
+    <string name="updatecancel">取消</string>
+    <string name="downloading">正在下载更新</string>
+    <string name="read_agreement">我同意并阅读</string>
+    <string name="report">举报</string>
+    <string name="report_title">举报问题</string>
+    <string name="title_activity_special_scrolling">SpecialScrollingActivity</string>
+    <string name="appbar_scrolling_view_behavior" translatable="false">com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior</string>
+    <string name="large_text">
+        "Material is the metaphor.\n\n"
+
+        "A material metaphor is the unifying theory of a rationalized space and a system of motion."
+        "The material is grounded in tactile reality, inspired by the study of paper and ink, yet "
+        "technologically advanced and open to imagination and magic.\n"
+        "Surfaces and edges of the material provide visual cues that are grounded in reality. The "
+        "use of familiar tactile attributes helps users quickly understand affordances. Yet the "
+        "flexibility of the material creates new affordances that supercede those in the physical "
+        "world, without breaking the rules of physics.\n"
+        "The fundamentals of light, surface, and movement are key to conveying how objects move, "
+        "interact, and exist in space and in relation to each other. Realistic lighting shows "
+        "seams, divides space, and indicates moving parts.\n\n"
+
+        "Bold, graphic, intentional.\n\n"
+
+        "The foundational elements of print based design typography, grids, space, scale, color, "
+        "and use of imagery guide visual treatments. These elements do far more than please the "
+        "eye. They create hierarchy, meaning, and focus. Deliberate color choices, edge to edge "
+        "imagery, large scale typography, and intentional white space create a bold and graphic "
+        "interface that immerse the user in the experience.\n"
+        "An emphasis on user actions makes core functionality immediately apparent and provides "
+        "waypoints for the user.\n\n"
+
+        "Motion provides meaning.\n\n"
+
+        "Motion respects and reinforces the user as the prime mover. Primary user actions are "
+        "inflection points that initiate motion, transforming the whole design.\n"
+        "All action takes place in a single environment. Objects are presented to the user without "
+        "breaking the continuity of experience even as they transform and reorganize.\n"
+        "Motion is meaningful and appropriate, serving to focus attention and maintain continuity. "
+        "Feedback is subtle yet clear. Transitions are efﬁcient yet coherent.\n\n"
+
+        "3D world.\n\n"
+
+        "The material environment is a 3D space, which means all objects have x, y, and z "
+        "dimensions. The z-axis is perpendicularly aligned to the plane of the display, with the "
+        "positive z-axis extending towards the viewer. Every sheet of material occupies a single "
+        "position along the z-axis and has a standard 1dp thickness.\n"
+        "On the web, the z-axis is used for layering and not for perspective. The 3D world is "
+        "emulated by manipulating the y-axis.\n\n"
+
+        "Light and shadow.\n\n"
+
+        "Within the material environment, virtual lights illuminate the scene. Key lights create "
+        "directional shadows, while ambient light creates soft shadows from all angles.\n"
+        "Shadows in the material environment are cast by these two light sources. In Android "
+        "development, shadows occur when light sources are blocked by sheets of material at "
+        "various positions along the z-axis. On the web, shadows are depicted by manipulating the "
+        "y-axis only. The following example shows the card with a height of 6dp.\n\n"
+
+        "Resting elevation.\n\n"
+
+        "All material objects, regardless of size, have a resting elevation, or default elevation "
+        "that does not change. If an object changes elevation, it should return to its resting "
+        "elevation as soon as possible.\n\n"
+
+        "Component elevations.\n\n"
+
+        "The resting elevation for a component type is consistent across apps (e.g., FAB elevation "
+        "does not vary from 6dp in one app to 16dp in another app).\n"
+        "Components may have different resting elevations across platforms, depending on the depth "
+        "of the environment (e.g., TV has a greater depth than mobile or desktop).\n\n"
+
+        "Responsive elevation and dynamic elevation offsets.\n\n"
+
+        "Some component types have responsive elevation, meaning they change elevation in response "
+        "to user input (e.g., normal, focused, and pressed) or system events. These elevation "
+        "changes are consistently implemented using dynamic elevation offsets.\n"
+        "Dynamic elevation offsets are the goal elevation that a component moves towards, relative "
+        "to the component’s resting state. They ensure that elevation changes are consistent "
+        "across actions and component types. For example, all components that lift on press have "
+        "the same elevation change relative to their resting elevation.\n"
+        "Once the input event is completed or cancelled, the component will return to its resting "
+        "elevation.\n\n"
+
+        "Avoiding elevation interference.\n\n"
+
+        "Components with responsive elevations may encounter other components as they move between "
+        "their resting elevations and dynamic elevation offsets. Because material cannot pass "
+        "through other material, components avoid interfering with one another any number of ways, "
+        "whether on a per component basis or using the entire app layout.\n"
+        "On a component level, components can move or be removed before they cause interference. "
+        "For example, a floating action button (FAB) can disappear or move off screen before a "
+        "user picks up a card, or it can move if a snackbar appears.\n"
+        "On the layout level, design your app layout to minimize opportunities for interference. "
+        "For example, position the FAB to one side of stream of a cards so the FAB won’t interfere "
+        "when a user tries to pick up one of cards.\n\n"
+    </string>
+    <string name="act_title_not_empty">请输入活动标题</string>
+    <string name="act_thumb_not_empty">请添加封面</string>
+    <string name="act_content_not_empty" translatable="false">请输入正文</string>
+    <string name="act_login">请先登录再发布</string>
+    <string name="failed_image">封面上传失败</string>
+    <string name="act_edit_country" translatable="false">国家</string>
+    <string name="act_edit_province" translatable="false">省/直辖市</string>
+    <string name="act_edit_city" translatable="false">城市</string>
+    <string name="input_country">请输入活动城市</string>
+    <string name="input_address">请输入详细地点</string>
+    <string name="input_currLng_currLat">详细地点经纬度获取失败</string>
+    <string name="compear_time">结束时间应该大于开始时间</string>
+    <string name="person_num">活动人数不能为空</string>
+    <string name="person_money">活动费用不能为空</string>
+    <string name="activity_type">活动类型不能为空</string>
+    <string name="activity_msg">必要信息不能为空</string>
+    <string name="act_edit_succ" translatable="false">活动发布成功</string>
+    <string name="baoxiang">%1$d/%2$d　%3$s</string>
+    <string name="input_username">请输入真实姓名</string>
+    <string name="input_phone">请输入手机号</string>
+    <string name="input_country_register">请输入报名地址</string>
+    <string name="input_address_register">请输入报名详细地址</string>
+    <string name="input_email">请输入邮箱</string>
+    <string name="registeract_succ">活动报名成功</string>
+    <string name="cnonnot_delete">进行中、已结束的活动不能进行删除操作</string>
+    <string name="cannot_edit">该活动状态不允许编辑</string>
+    <string name="activity_fee">免费</string>
+    <string name="act_out">户外</string>
+    <string name="act_chat_send" translatable="false">发表</string>
+    <string name="not_null">输入不能为空</string>
+    <string name="commit_succ">提交成功</string>
+    <string name="act_comment" translatable="false">发表</string>
+    <string name="act_send_comment">发表评论</string>
+    <string name="person_num_zero">活动人数不能小于1</string>
+    <string name="money_num_zero">活动费用不能小于0</string>
+    <string name="no_join_act" translatable="false">暂时还没有参与活动哦~</string>
+    <string name="no_publish_act">暂时还没有发布活动哦~</string>
+    <string name="no_publish_content">TA还没有发布内容哦~</string>
+    <string name="no_baoming">暂无报名</string>
+    <string name="no_act_chat">暂无咨询</string>
+    <string name="msg_not_null">消息不能为空</string>
+    <string name="send_msg_succ">群发成功</string>
+    <string name="register_comment">报名后方可评论</string>
+    <string name="already_register">已报名</string>
+    <string name="now_register">立即报名</string>
+    <string name="register_manager">活动管理</string>
+    <string name="full_register">活动名额已满</string>
+    <string name="no_passing">未通过审核</string>
+    <string name="no_media_fresh" translatable="false">暂无新鲜事</string>
+    <string name="no_media_video" translatable="false">暂无短视频</string>
+    <string name="no_media_act" translatable="false">暂无活动</string>
+    <string name="no_media_news" translatable="false">暂无服务</string>
+    <string name="stop_register">此状态禁止报名</string>
+    <string name="report_comment">举报评论问题</string>
+    <string name="report_chat">举报咨询问题</string>
+    <string name="report_act">举报活动问题</string>
+    <string name="no_sign">还没有添加描述哦</string>
+    <string name="noattion">您还没有关注，快去看看吧</string>
+    <string name="scan_failed_tip">图片解析失败，换个图片试试.</string>
+    <string name="scanner_view_tip_text">将二维码/条形码放到框内，即可自动扫描</string>
+    <string name="content_more">内容内容内容内容内容内容内容容内容内容内，容容内内容容内容内容内容内容内容容内容内容内容内容内容容内容内容内容内容内容容内容内容内容内容内容，容内容内容内容内容内容容内容内容内容内容内容容内容内容内容内容内容内容内容内容内容内容内容内容容容内容内容内容内容内容内容内容内容内容内容内容内容内容容容内容内容内容内容内容内容内容内容内容内容内容内容内容容容内容内容内容内容内容内容内容内容内容内容内容内容内容容容内容内容内容内容内容内容内容内容内容张王立找周姐姐把你的骄傲所产生的容内容内容容内容结束</string>
+    <string name="five_to_six">由于海客新闻6.0用户系统升级，为了保证您的账号安全，您的登录密码需要重置，因此给您带来的不便敬请谅解！</string>
+    <string name="failure_notice">"可能由于以下原因 \n 当前海客号不是管理员或运营者\n 当前海客号运营权限已失效</string>
+    <string name="country_time">%1$s%2$s</string>
+    <string name="invitation">邀请人&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</string>
+    <string name="invitation_time">邀请时间&#160;&#160;&#160;&#160;</string>
+    <string name="registered_mail">注册邮箱&#160;&#160;&#160;&#160;</string>
+    <string name="id_card">身份证号&#160;&#160;&#160;&#160;</string>
+    <string name="to_expand_hint">展开</string>
+    <string name="to_shrink_hint">收起</string>
+    <string name="str_attention">关注</string>
+    <string name="str_fans">粉丝</string>
+    <string name="str_fresh_news">新鲜事</string>
+    <string name="str_small_video">小视频</string>
+
+    <string name="pickerview_cancel">取消</string>
+    <string name="pickerview_day">日</string>
+    <string name="pickerview_hours">时</string>
+    <string name="pickerview_minutes">分</string>
+    <string name="pickerview_month">月</string>
+    <string name="pickerview_seconds">秒</string>
+    <string name="pickerview_submit">确定</string>
+    <string name="pickerview_year">年</string>
+
+    <string name="N_disabledString">日期超出许可范围</string>
+    <string name="N_start_after_end">startDate必须在endDate之前</string>
+    <string name="N_date_format_jump">jumpDate的参数需要正确的年月日数据</string>
+    <string name="N_date_format_illegal">需要 yyyy-MM-dd 格式的日期</string>
+    <string name="pwd_input_rule">请输入6-20位字母数字组合，并保持两次输入一致</string>
+    <string name="findpwd_input_phone">请输入您账号绑定的手机号码</string>
+    <string name="haikehao">海客号</string>
+    <string name="know_ad">了解详情</string>
+    <string name="unshield">不感兴趣</string>
+    <string name="unshield_reason">对这条广告不感兴趣</string>
+    <string name="report_reason">广告涉及欺诈造假等</string>
+    <string name="find_circle">发现圈子</string>
+    <string name="topic_select">话题精选</string>
+    <string name="clock_in">打卡</string>
+    <string name="all_cirlce">全部圈子</string>
+    <string name="my_like">我喜欢的</string>
+    <string name="hotcircle">热门圈子</string>
+    <string name="my_circle">我的圈子</string>
+    <string name="look_all">查看全部</string>
+    <string name="living">直播中</string>
+    <string name="listener_audio">听视频</string>
+    <string name="listenin">收听</string>
+    <string name="pause">暂停</string>
+    <string name="changing">换一换</string>
+    <string name="like_up">喜欢</string>
+    <string name="tofindcircle">去发现圈子</string>
+    <string name="chosen">视频</string>
+    <string name="injoin_circle">参与圈子</string>
+    <string name="publishing">正在发布</string>
+    <string name="publish_failed">发布失败</string>
+    <string name="flash">24小时快讯</string>
+    <string name="haicircle">海友圈</string>
+    <string name="dkplayer_error_message">出了点小问题，请稍后重试</string>
+    <string name="dkplayer_wifi_tip">您正在使用移动网络，继续播放将消耗流量</string>
+    <string name="dkplayer_locked">已锁定</string>
+    <string name="dkplayer_unlocked">已解锁</string>
+    <string name="dkplayer_lock_tip">请先解锁屏幕</string>
+    <string name="play_last_video">已经是最后一个视频了</string>
+    <string name="full_screen">全屏观看</string>
+    <string name="swipe_up">向上滑动观看</string>
+</resources>

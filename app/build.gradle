@@ -1,0 +1,476 @@
+apply plugin: 'com.android.application'
+apply plugin: 'walle'
+//添加 com.sensorsdata.analytics.android 插件 --20250617 去掉神策
+//apply plugin: 'com.sensorsdata.analytics.android'
+apply plugin: 'idea'
+//apply plugin: 'com.google.gms.google-services'  // Google Play services Gradle plugin
+apply plugin: 'kotlin-android'
+apply plugin: 'kotlin-kapt'
+apply plugin: 'kotlin-android-extensions'
+apply plugin: 'com.mob.sdk'
+//华为分析
+//apply plugin: 'com.huawei.agconnect'
+
+def API_RELEASE_HOST = "\"http://api.haiwainet.cn/news/\"" // 生产环境Api host
+def API_DEBUG_HOST = "\"http://test-api.haiwainet.cn/news/\"" // 测试环境Api host
+
+
+def API_RELEASE_SENSORS_URL = "\"https://tj.haiwainet.cn/sa?project=haikenews\"" // 生产环境神策
+def API_DEBUG_SENSORS_URL = "\"https://tj.haiwainet.cn/sa?project=haikenews_test\"" // 测试环境神策
+
+def API_RELEASE_AD_URL = "\"https://hc-ssp.sm.cn/nativead\"" // 阿里广告流地址
+def API_DEBUG_AD_URL = "\"https://test.huichuan.sm.cn/auto/nativead\"" // 广告流地址测试环境
+
+def API_RELEASE_ADVERT_URL = "\"https://advert.haiwainet.cn/api\"" // 单独广告流统计的地址
+def API_DEBUG_ADVERT_URL = "\"http://advert-test.haiwainet.com.cn\"" // 单独广告流地址测试环境
+
+def API_RELEASE_ADVERT_STATISTICS_URL = "\"https://statistics.haiwainet.cn\"" // 统计单独广告流统计的地址
+def API_DEBUG_ADVERT_STATISTICS_URL = "\"http://statistics-test.haiwainet.com.cn\"" // 统计单独广告流地址测试环境
+//packer {
+//    archiveNameFormat = '${buildType}-v${versionName}-${channel}' // 定义输出APK名称
+//    archiveOutput = new File(project.rootProject.buildDir, "apks") // 设置APK输出目录
+//    channelFile = new File(project.rootDir, "channel.txt") // 添加渠道配置文件
+//}
+
+MobSDK {
+
+
+    appKey "2393cb507ffdd"
+    appSecret "0982ffb62b2845adf051de50f9767946"
+    //只有在googleplay包的时候才需要使用 GooglePlay专版更新  https://www.mob.com/wiki/detailed?wiki=ShareSDK_Google&id=14
+    ShareSDK {
+
+        loopShare false
+        devInfo {
+            SinaWeibo {
+                appKey "933694717"
+                appSecret "3483f222ea9f1fc02fbac8f3f2138ca4"
+                callbackUri "http://mserver.haiwainet.cn/MServer/social/oauth/receiver"
+            }
+            Wechat {
+                appId "wx6650fbf3d82f9082"
+                appSecret "fed6589cc5505542b1f9e5bf3e445bc9"
+                userName "gh_afb25ac019c9"
+                path "pages/index/index.html?id=4"
+                withShareTicket true
+                miniprogramType 2
+            }
+            QQ {
+                appId "1103440500"
+                appKey "zt6GxDnemLer7JsS"
+            }
+            WechatMoments {
+                appId "wx6650fbf3d82f9082"
+                appSecret "fed6589cc5505542b1f9e5bf3e445bc9"
+            }
+            WechatFavorite {
+                appId "wx6650fbf3d82f9082"
+                appSecret "fed6589cc5505542b1f9e5bf3e445bc9"
+            }
+            QZone {
+                appId "1103440500"
+                appKey "zt6GxDnemLer7JsS"
+            }
+        }
+    }
+    /**
+     * 仅仅针对Mob写入的权限去掉所有文件权限，想要查找其他客户端或者启动其他客户端，则必须在 AndroidManifest.xml 里填写包名
+     */
+    permissions {
+        exclude "android.permission.QUERY_ALL_PACKAGES"
+    }
+}
+
+android {
+    /**
+     * 360渠道包开始收费，只能自己打多渠道
+     * https://www.jianshu.com  /p/0a4ab53fd907
+     */
+    flavorDimensions "UMENG_CHANNEL_VALUE"
+    productFlavors {
+        Hacker_videos_gwfx {
+            manifestPlaceholders = [UMENG_CHANNEL_VALUE: "Hacker_videos_gwfx"]
+        }
+        Hacker_videos_360 {
+            manifestPlaceholders = [UMENG_CHANNEL_VALUE: "Hacker_videos_360"]
+        }
+        Hacker_videos_BaiBu {
+            manifestPlaceholders = [UMENG_CHANNEL_VALUE: "Hacker_videos_BaiBu"]
+        }
+        Hacker_videos_WanDoujia {
+            manifestPlaceholders = [UMENG_CHANNEL_VALUE: "Hacker_videos_WanDoujia"]
+        }
+        Hacker_videos_anzhuo {
+            manifestPlaceholders = [UMENG_CHANNEL_VALUE: "Hacker_videos_anzhuo"]
+        }
+        Hacker_videos_HuaWei {
+            manifestPlaceholders = [UMENG_CHANNEL_VALUE: "Hacker_videos_HuaWei"]
+        }
+        Hacker_videos_XiaoMi {
+            manifestPlaceholders = [UMENG_CHANNEL_VALUE: "Hacker_videos_XiaoMi"]
+        }
+        Hacker_videos_Lenovo {
+            manifestPlaceholders = [UMENG_CHANNEL_VALUE: "Hacker_videos_Lenovo"]
+        }
+//        MeiZu和Flyme是一个
+        Hacker_videos_MeiZu {
+            manifestPlaceholders = [UMENG_CHANNEL_VALUE: "Hacker_videos_Flyme"]
+        }
+        Hacker_videos_oppo {
+            manifestPlaceholders = [UMENG_CHANNEL_VALUE: "Hacker_videos_oppo"]
+        }
+        Hacker_videos_vivo {
+            manifestPlaceholders = [UMENG_CHANNEL_VALUE: "Hacker_videos_vivo"]
+        }
+        Hacker_videos_anzhi {
+            manifestPlaceholders = [UMENG_CHANNEL_VALUE: "Hacker_videos_anzhi"]
+        }
+        Hacker_videos_honor {
+            manifestPlaceholders = [UMENG_CHANNEL_VALUE: "Hacker_videos_honor"]
+        }
+        Hacker_videos_Samsung {
+            manifestPlaceholders = [UMENG_CHANNEL_VALUE: "Hacker_videos_Samsung"]
+        }
+//        腾讯需要32和64兼容
+        Hacker_videos_txyyb {
+            manifestPlaceholders = [UMENG_CHANNEL_VALUE: "Hacker_videos_txyyb"]
+        }
+        Hacker_videos_GooglePlay {
+            manifestPlaceholders = [UMENG_CHANNEL_VALUE: "Hacker_videos_GooglePlay"]
+        }
+        Hacker_videos_Jufeng5 {
+            manifestPlaceholders = [UMENG_CHANNEL_VALUE: "Hacker_videos_Jufeng5"]
+        }
+    }
+
+
+    compileSdk 33
+    dataBinding {
+        enabled = true
+    }
+    defaultConfig {
+        applicationId "com.lcworld.haiwainet"
+
+        minSdkVersion rootProject.ext.minSdkVersion
+        targetSdkVersion rootProject.ext.targetSdkVersion
+        versionCode rootProject.ext.versionCode
+        versionName rootProject.ext.versionName
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        // dex突破65535的限制
+        multiDexEnabled true
+
+        ndk {
+            abiFilters 'arm64-v8a'
+//       'armeabi-v7a', 'x86' <!暂时不用动，打包不放开--google市场渠道包不加固放开，其他注释掉-->
+
+        }
+        javaCompileOptions {
+
+            annotationProcessorOptions {
+                arguments = [moduleName: project.getName()]
+                includeCompileClasspath true
+            }
+        }
+    }
+
+    signingConfigs {
+        release {
+            storeFile file("haiwainet.keystore")
+            storePassword "haiwainet123456"
+            keyAlias "haiwainet"
+            keyPassword "haiwainet123456"
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    android.applicationVariants.configureEach { variant ->
+        variant.outputs.configureEach {
+            outputFileName = "HK_NEWS_" + "${variant.name}_${variant.versionName}_${buildTime()}.apk"
+        }
+    }
+    buildTypes {
+        release {
+            multiDexEnabled true
+            signingConfig signingConfigs.release
+            minifyEnabled false
+            buildConfigField "String", "API_HOST", "${API_RELEASE_HOST}"
+            //神策的正式环境
+            buildConfigField "String", "SA_SERVER_URL", "${API_RELEASE_SENSORS_URL}"
+            buildConfigField "String", "SA_AD_URL", "${API_RELEASE_AD_URL}"
+            buildConfigField "String", "SA_ADVERT_URL", "${API_RELEASE_ADVERT_URL}"
+            buildConfigField "String", "SA_ADVERT_STATISTICS_URL", "${API_RELEASE_ADVERT_STATISTICS_URL}"
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+            // 自定义输出配置-多渠道打包
+            applicationVariants.all { variant ->
+                variant.outputs.all { output ->
+                    //输出apk名称
+                    outputFileName = "android_${defaultConfig.versionName}_${variant.productFlavors[0].name}_${buildTime()}.apk"
+                }
+            }
+        }
+        debug {
+            signingConfig signingConfigs.release
+            buildConfigField "String", "API_HOST", "${API_DEBUG_HOST}"
+            //神策的测试环境
+            buildConfigField "String", "SA_SERVER_URL", "${API_DEBUG_SENSORS_URL}"
+            buildConfigField "String", "SA_AD_URL", "${API_DEBUG_AD_URL}"
+            buildConfigField "String", "SA_ADVERT_URL", "${API_DEBUG_ADVERT_URL}"
+            buildConfigField "String", "SA_ADVERT_STATISTICS_URL", "${API_DEBUG_ADVERT_STATISTICS_URL}"
+        }
+
+
+    }
+
+    packagingOptions {
+        exclude 'META-INF/rxjava.properties'
+    }
+
+    lintOptions {
+        checkReleaseBuilds false
+        // Or, if you prefer, you can continue to check for errors in release builds,
+        // but continue the build even when errors are found:
+        abortOnError false
+    }
+    sourceSets {
+        main {
+            jniLibs.srcDir(['libs'])
+        }
+    }
+//    applicationVariants.all {
+//        variant->variant.outputs.each {
+//            output-> output.outputFile = new File(output.outputFile.parent,"app_v"+defaultConfig.versionName+"_"+new Date().format("yyyy-MM-dd")+"_"+buildType.name+".apk")
+//        }
+//    }
+    /**
+     * 签名打包总是报错，这里做了忽略某些错误的处理
+     */
+//    lintOptions {
+//        checkReleaseBuilds false
+//        abortOnError false
+//    }
+}
+
+def buildTime() {
+    new Date().format('yyyyMMdd')
+}
+
+repositories { flatDir { dirs 'libs' } }
+dependencies {
+    testImplementation 'junit:junit:4.12'
+    androidTestImplementation 'com.android.support.test:runner:1.0.2'
+
+
+    implementation 'com.airbnb.android:lottie:3.4.4'
+    implementation fileTree(include: ['*.jar'], dir: 'libs')
+    //    implementation project(':pulltorefresh')
+    implementation project(':mvp-rx')
+    //视频播放器
+    //    implementation project(':jiaozivideoplayer')
+    //图片选择器
+    implementation project(':picture_library')
+    //轮播图
+    implementation project(':lm_banner_library')
+
+
+    implementation 'com.google.android.material:material:1.1.0'
+
+    implementation 'androidx.palette:palette:1.0.0'
+
+    implementation 'androidx.multidex:multidex:2.0.1'
+    implementation 'androidx.appcompat:appcompat:1.2.0'
+    implementation 'androidx.constraintlayout:constraintlayout:1.1.3'
+    implementation 'androidx.recyclerview:recyclerview:1.1.0'
+    implementation 'androidx.coordinatorlayout:coordinatorlayout:1.1.0'
+
+    //图片加载
+    implementation 'com.nostra13.universalimageloader:universal-image-loader:1.9.4'
+    //动态权限
+    implementation 'com.mylhyl:acp:1.1.7'
+    implementation 'org.greenrobot:eventbus:' + rootProject.ext.eventBus
+    //沉浸式状态栏
+    implementation 'com.gyf.immersionbar:immersionbar:3.0.0'
+    /*implementation 'com.android.support.constraint:constraint-layout:1.0.2'*/
+    implementation 'com.androidkun:XTabLayout:1.1.3'
+    implementation 'org.litepal.android:core:1.6.1'
+
+//    饺子播放器
+    implementation 'cn.jzvd:jiaozivideoplayer:7.7.0'
+//    implementation 'com.google.android.exoplayer:exoplayer:2.12.1'//无法解析
+
+//    implementation 'tv.danmaku.ijk.media:ijkplayer-java:0.8.4'
+//    implementation 'tv.danmaku.ijk.media:ijkplayer-armv7a:0.8.4'
+    implementation 'tv.danmaku.ijk.media:ijkplayer-java:0.8.8'
+    implementation 'tv.danmaku.ijk.media:ijkplayer-armv7a:0.8.8'
+//    implementation 'tv.danmaku.ijk.media:ijkplayer-exo:0.5.1'
+//    implementation 'tv.danmaku.ijk.media:ijkplayer-x86:0.5.1'
+//    implementation 'tv.danmaku.ijk.media:ijkplayer-armv5:0.5.1'
+//    implementation 'tv.danmaku.ijk.media:ijkplayer-java:0.8.8'
+//    implementation 'tv.danmaku.ijk.media:ijkplayer-armv7a:0.8.8'
+
+    implementation 'com.meituan.android.walle:library:1.1.6'
+    implementation 'com.github.hackware1993:MagicIndicator:1.5.0'
+    implementation 'me.grantland:autofittextview:0.2.1'
+    //    implementation 'com.just.agentweb:agentweb:4.0.2'
+    implementation project(':citypicker')
+    //kay lib
+    implementation('com.github.kaycool:StrongSupport:1.1') {
+        exclude group: 'com.android.support', module: 'support-v4'
+        exclude group: 'com.android.support', module: 'design'
+        exclude group: 'com.android.support.constraint', module: 'constraint-layout'
+    }
+    //moreAdapter
+    implementation 'com.werb.moretype:moretype:0.3.1'
+    implementation 'com.davemorrissey.labs:subsampling-scale-image-view:3.10.0'
+
+
+    implementation 'com.scwang.smartrefresh:SmartRefreshLayout:1.0.5.1'
+    //emoj
+    //    implementation 'com.android.support:support-emoji-appcompat:28.0.0'
+    //    implementation 'com.android.support:support-emoji-bundled:28.0.0'
+    implementation('com.github.gzu-liyujiang.AndroidPicker:WheelPicker:1.5.6') {
+        exclude group: 'com.android.support'
+    }
+    implementation 'com.hyman:flowlayout-lib:1.1.2'
+    implementation 'com.parse.bolts:bolts-tasks:1.4.0'
+    implementation project(':flycotablayout_lib')
+    implementation project(path: ':scrolllayout')
+    implementation project(':scrolllayout')
+    implementation project(':xrichtext')
+    implementation 'io.reactivex.rxjava2:rxjava:' + rootProject.ext.rxJava
+    implementation 'io.reactivex.rxjava2:rxandroid:' + rootProject.ext.rxAndroid
+    implementation externalGlide
+    //添加 Sensors Analytics SDK 依赖--20250617 去掉神策
+//    implementation 'com.sensorsdata.analytics.android:SensorsAnalyticsSDK:6.3.5'
+
+    implementation 'androidx.constraintlayout:constraintlayout:1.1.2'
+
+    implementation project(':channel_lib')
+    implementation project(':banner')
+
+    debugImplementation 'com.didichuxing.doraemonkit:doraemonkit:1.1.8'
+    implementation 'com.blankj:utilcode:1.14.0'
+    implementation 'com.jaeger.statusbaruitl:library:1.3.0'
+    implementation project(':AliyunVideoCommon')
+    implementation project(':AlivcLittleVideo')
+    implementation(name: 'captchasdk-release-1.0.2', ext: 'aar')
+    implementation 'com.alibaba:arouter-api:1.2.1.1'
+    kapt 'com.alibaba:arouter-compiler:1.1.2.1'
+
+    implementation 'com.jakewharton:butterknife:10.2.1'
+    kapt 'com.jakewharton:butterknife-compiler:10.2.1'
+    implementation 'androidx.core:core:1.3.1'
+
+    implementation project(path: ':zbarlibary')
+    implementation 'org.ccil.cowan.tagsoup:tagsoup:1.2.1'
+    implementation project(path: ':libzxing')
+
+//    implementation "com.networkbench.newlens.agent.android:nbs.newlens.agent:$tingyun_sdk_version"
+//    implementation "com.networkbench.newlens.agent.android:nbs.newlens.nativecrash:$tingyun_ndk_version"
+
+    /**
+     * firebase 因为 22年 1月份19号的工信部让小米整改合规问题，注释掉
+     * 不光合规的问题，相关sdk代码还存在安全漏洞，所以需要重启的话，能够有谷歌的对接人是最好的
+     * sdk地址   https://firebase.google.cn/docs/android/setup
+     * 20220720重启--师培"UMENG_CHANNE
+     */
+//    implementation platform('com.google.firebase:firebase-bom:30.1.0')
+//    implementation 'com.google.firebase:firebase-analytics'
+//    implementation 'com.google.firebase:firebase-analytics-ktx'//统计kotlin代码--暂时不加，为了保险起见
+
+    implementation 'com.mcxiaoke.packer-ng:helper:2.0.1'
+    implementation 'joda-time:joda-time:2.10.1'
+
+
+    // 下面各SDK根据宿主App是否使用相关业务按需引入。
+    // 友盟统计SDK  谷歌是本地包umeng-common-9.5.0+000
+    implementation 'com.umeng.umsdk:common:9.4.7'
+    implementation 'com.umeng.umsdk:asms:1.4.1'// 必选
+    implementation 'com.umeng.umsdk:apm:1.7.0' // 错误分析升级为独立SDK，看crash数据请一定集成，可选
+    implementation 'com.umeng.umsdk:abtest:1.0.0'//使用U-App中ABTest能力，可
+//    华为分析
+//    implementation 'com.huawei.hms:hianalytics:6.8.0.300'
+//    implementation 'com.huawei.agconnect:agconnect-core:1.6.0.300'
+
+    api 'com.tencent.mm.opensdk:wechat-sdk-android:+'
+
+//    implementation 'com.danikula:videocache:2.7.1'
+
+    implementation "me.leolin:ShortcutBadger:1.1.22@aar"
+    /**
+     * snowball统计文档
+     * 传音开发者平台appid
+     * https://help-center.eagllwin.com/document?t=8950343&id=332
+     */
+//    implementation "com.transsion.api:athena-ga:2.3.6.6"
+
+//    # 必选，内部默认使用系统mediaplayer进行解码
+    implementation 'xyz.doikki.android.dkplayer:dkplayer-java:3.3.7'
+//    # 可选，如需要缓存或者抖音预加载功能请引入此库
+    implementation 'xyz.doikki.android.dkplayer:videocache:3.3.7'
+
+//    # 可选，包含StandardVideoController的实现
+//    implementation 'xyz.doikki.android.dkplayer:dkplayer-ui:3.3.7'
+//
+//    # 可选，使用exoplayer进行解码------需要直播时，尤其是rtmp格式的时候需要
+    implementation 'xyz.doikki.android.dkplayer:player-exo:3.3.7'
+//
+//    # 可选，使用ijkplayer进行解码
+//    implementation 'xyz.doikki.android.dkplayer:player-ijk:3.3.7'
+
+    implementation files('libs/oaid_sdk_2.5.1.aar')
+
+//    implementation 'com.lmxjw3.widget:clearscreen:1.2.1'
+
+    implementation 'com.aliyun.video.android:svideostandard:6.7.0'//标准版短视频SDK必须依赖。
+    implementation 'com.aliyun.video.android:core:1.2.2' //核心库必须依赖。
+    //AlivcFFmpeg必须依赖，且版本需要在4.3.0及以上，在以下两个版本中选择一个版本进行依赖。
+    implementation 'com.aliyun.video.android:AlivcFFmpeg:4.3.6.0-part' // 短视频SDK专用，包size较小。
+    implementation 'com.aliyun.video.android:upload:1.6.6'// 上传库，如不需要上传可不依赖。
+    implementation 'com.google.code.gson:gson:2.8.0'//第三方依赖库。
+    implementation 'com.squareup.okhttp3:okhttp:3.2.0'//第三方依赖库。
+    implementation 'com.aliyun.dpa:oss-android-sdk:2.9.3'//短视频上传需要依赖上传SDK及OSS，如果不需要上传可不依赖。
+}
+walle {
+    // 指定渠道包的输出路径
+    apkOutputFolder = new File("${project.getProjectDir()}/chinnels");
+    // 定制渠道包的APK的文件名称
+    apkFileNameFormat = 'haike' + '-${channel}-${buildType}-v${versionName}-${versionCode}-${buildTime}.apk';
+    // 渠道配置文件
+    channelFile = new File("${project.getProjectDir()}/channel")
+}
+
+
+//在需要渠道等信息时可以通过下面代码进行获取
+//String channel = WalleChannelReader.getChannel(this.getApplicationContext());
+
+configurations.all {
+    resolutionStrategy.eachDependency { DependencyResolveDetails details ->
+        def requested = details.requested
+        if (requested.group == 'com.android.support') {
+            if (!requested.name.startsWith("multidex")) {
+                details.useVersion appcompat7Version
+            }
+        }
+    }
+}
+
+repositories {
+    mavenCentral()
+    flatDir {
+        dirs 'libs' //this way we can find the .aar file in libs folder
+    }
+    jcenter()
+}
+
+idea {
+    module {
+        downloadJavadoc = true
+        downloadSources = true
+    }
+
+
+}

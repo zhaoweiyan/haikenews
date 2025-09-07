@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/lin_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingTop="@dimen/dp16">
+
+
+    <RelativeLayout
+        android:id="@+id/lin_circle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingLeft="@dimen/dp16">
+
+        <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+            android:id="@+id/image_circle_avatar"
+            android:layout_width="@dimen/dp44"
+            android:layout_height="@dimen/dp44"
+            android:layout_centerVertical="true"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/defalut_avatar"
+            app:roundHeight="@dimen/dp4"
+            app:roundWidth="@dimen/dp4" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/dp8"
+            android:layout_marginRight="@dimen/dp8"
+            android:layout_toLeftOf="@+id/iv_like"
+            android:layout_toRightOf="@+id/image_circle_avatar"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_circle_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/content_more"
+                android:textColor="@color/color_202437"
+                android:textSize="@dimen/sp_14"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:id="@+id/lin_user"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp3"
+                android:orientation="horizontal">
+
+
+                <RelativeLayout
+                    android:id="@+id/rl_user_1"
+                    android:layout_width="@dimen/dimen_21"
+                    android:layout_height="@dimen/dimen_21"
+                    android:background="@drawable/shape_ffffff">
+
+                    <com.lcworld.haiwainet.framework.widget.CircleImageView
+                        android:id="@+id/iv_user_1"
+                        android:layout_width="@dimen/dp18"
+                        android:layout_height="@dimen/dp18"
+                        android:layout_centerInParent="true"
+                        android:src="@mipmap/defalut_avatar" />
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/rl_user_2"
+                    android:layout_width="@dimen/dimen_21"
+                    android:layout_height="@dimen/dimen_21"
+                    android:layout_marginLeft="-10dp"
+                    android:background="@drawable/shape_ffffff">
+
+                    <com.lcworld.haiwainet.framework.widget.CircleImageView
+                        android:id="@+id/iv_user_2"
+                        android:layout_width="@dimen/dp18"
+                        android:layout_height="@dimen/dp18"
+                        android:layout_centerInParent="true"
+                        android:src="@mipmap/defalut_avatar" />
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/rl_user_3"
+                    android:layout_width="@dimen/dimen_21"
+                    android:layout_height="@dimen/dimen_21"
+                    android:layout_marginLeft="-10dp"
+                    android:background="@drawable/shape_ffffff">
+
+                    <com.lcworld.haiwainet.framework.widget.CircleImageView
+                        android:id="@+id/iv_user_3"
+                        android:layout_width="@dimen/dp18"
+                        android:layout_height="@dimen/dp18"
+                        android:layout_centerInParent="true"
+                        android:src="@mipmap/defalut_avatar" />
+                </RelativeLayout>
+
+                <TextView
+                    android:id="@+id/tv_like_num"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginLeft="@dimen/dp4"
+                    android:lineHeight="@dimen/dp16"
+                    android:text="等---万人喜欢"
+                    android:textColor="@color/a8B8C8C"
+                    android:textSize="@dimen/sp12" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/iv_like"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="@dimen/dp1"
+            android:layout_marginRight="@dimen/dp10"
+            android:scaleType="center"
+            android:src="@mipmap/icon_circle_unlike" />
+    </RelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/lin_news"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp16"
+            android:orientation="horizontal"
+            android:paddingLeft="@dimen/dp16"
+            android:paddingRight="@dimen/dp16">
+
+            <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+                android:id="@+id/image_1"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dp109"
+                android:scaleType="centerCrop"
+                android:src="@mipmap/ic_video_rectangle"
+                app:roundHeight="@dimen/dp4"
+                app:roundWidth="@dimen/dp4" />
+
+            <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+                android:id="@+id/image_2"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dp109"
+                android:layout_gravity="center"
+                android:scaleType="centerCrop"
+                android:src="@mipmap/ic_video_rectangle"
+                app:roundHeight="@dimen/dp4"
+                app:roundWidth="@dimen/dp4" />
+
+            <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+                android:id="@+id/image_3"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dp109"
+                android:layout_gravity="end"
+                android:scaleType="centerCrop"
+                android:src="@mipmap/ic_video_rectangle"
+                app:roundHeight="@dimen/dp4"
+                app:roundWidth="@dimen/dp4" />
+        </FrameLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp5"
+            android:orientation="horizontal"
+            android:paddingLeft="@dimen/dp16"
+            android:paddingRight="@dimen/dp16">
+
+            <TextView
+                android:id="@+id/text_1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:lineHeight="@dimen/dp18"
+                android:maxLines="2"
+                android:text="111"
+                android:textColor="@color/a19191B"
+                android:textSize="@dimen/sp_14" />
+
+            <TextView
+                android:id="@+id/text_2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="top|center"
+                android:ellipsize="end"
+                android:lineHeight="@dimen/dp18"
+                android:maxLines="2"
+                android:text="1"
+                android:textColor="@color/a19191B"
+                android:textSize="@dimen/sp_14" />
+
+            <TextView
+                android:id="@+id/text_3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="end"
+                android:ellipsize="end"
+                android:lineHeight="@dimen/dp18"
+                android:maxLines="2"
+                android:text="sadsadasdasdasdasdsa"
+                android:textColor="@color/a19191B"
+                android:textSize="@dimen/sp_14" />
+        </FrameLayout>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp4"
+        android:layout_marginTop="@dimen/dp16"
+        android:background="@color/d8d8d8_alpha80" />
+</LinearLayout>

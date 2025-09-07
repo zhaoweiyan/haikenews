@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:orientation="vertical">
+
+    <include
+        layout="@layout/item_mine_dynamic_new"/>
+    <!--20190103付玲慧提出bug，将间隔加上-->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+        android:background="#F6F7FB"/>
+
+    <include layout="@layout/include_comment_head"/>
+
+
+</LinearLayout>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dimen_36"
+        android:layout_marginRight="@dimen/dimen_36"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:id="@+id/rel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:background="@drawable/round_corner_border_white_bg">
+
+            <ImageView
+                android:id="@+id/bg_update"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@mipmap/bg_update"
+                android:scaleType="fitXY" />
+
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="190dp"
+                android:background="@drawable/updata_write_bg"
+                android:gravity="center"
+                android:orientation="vertical">
+
+
+                <com.lcworld.haiwainet.ui.mine.view.HeightLimitRecyclerView
+                    android:id="@+id/rv_content"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginRight="20dp" />
+
+                <TextView
+                    android:id="@+id/tv_update"
+                    android:layout_width="151dp"
+                    android:layout_height="43dp"
+                    android:layout_below="@+id/rv_content"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="@dimen/dp26"
+                    android:layout_marginBottom="27dp"
+                    android:background="@drawable/updata_bg"
+                    android:gravity="center"
+                    android:text="立即更新"
+                    android:textColor="#ffffff"
+                    android:textSize="16dp" />
+
+            </RelativeLayout>
+        </RelativeLayout>
+
+        <ImageView
+            android:id="@+id/iv_cancel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="28dp"
+            android:background="@mipmap/bg_cancel" />
+    </LinearLayout>
+</RelativeLayout>

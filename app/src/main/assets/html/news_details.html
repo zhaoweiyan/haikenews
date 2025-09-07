@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <script type='text/javascript'>
+            !(function(window) { var docWidth = 750; var doc = window.document; var docEl = doc.documentElement;var resizeEvt ="orientationchange" in window ? "orientationchange" : "resize"; var recalc = (function refreshRem() { var clientWidth = docEl.getBoundingClientRect().width; docEl.style.fontSize = Math.max(Math.min(20 * (clientWidth / docWidth), 11.2), 8.55) * 5 + "px"; return refreshRem; })(); docEl.setAttribute( "data-dpr", window.navigator.appVersion.match(/iphone/gi) ? window.devicePixelRatio : 1 ); if (/iP(hone|od|ad)/.test(window.navigator.userAgent)) { doc.documentElement.classList.add("ios"); if (parseInt( window.navigator.appVersion.match(/OS (\d+)_(\d+)_?(\d+)?/)[1], 10 ) >= 8 ) { doc.documentElement.classList.add("hairline"); } } if (!doc.addEventListener) return; window.addEventListener(resizeEvt, recalc, false); doc.addEventListener("DOMContentLoaded", recalc, false); })(window);
+    </script>
+    <style>
+    body,div,dl,dt,dd,ul,ol,li,h1,h2,h3,h4,h5,h6,pre,form,fieldset,input,textarea,p,blockquote,th,td {margin: 0;padding: 0}
+    html,body{font-size:16px;background-color: #ffffff;margin:0;padding:0;font-family: Helvetica, Arial,"Hiragino Sans GB","Heiti SC", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;}
+    .ct {padding: 0.24rem 0.4rem 0.48rem;background-color: #f6f7fb;font-size: 0.36rem;line-height: 0.6rem;color: #202437;text-align: justify; height:auto; overflow:hidden;}
+         .ct p {
+         height:auto; overflow:hidden;
+          margin-bottom:0.24rem;
+          font-size: 0.36rem;
+          line-height: 0.6rem;
+          color: #202437;
+          text-align: justify;
+        }
+
+         .ct img,.ct p img {
+          max-width:100%;
+          height: auto;
+          display: block;
+          vertical-align:top;
+        }
+
+         .ct p span {
+          font-size: 0.28rem;
+          line-height: 0.4rem;
+          color: #a0a3af;
+          margin: 0.16rem auto 0 auto;
+          display: block;
+          text-align: center;
+        }
+
+        .ct p strong {
+          font-weight: 600;
+        }
+
+        .ct embed, .ct video{
+            max-width: 90% !important;
+            margin:0 auto;
+        }
+
+        .ct span.editor {
+          margin: 0.4rem;
+          font-size: 0.28rem;
+          line-height: 0.4rem;
+          color: #a0a3af;
+        }
+    </style>
+    <!--<style>-->
+	<!--article,aside,details,figcaption,figure,footer,header,hgroup,main,nav,section,summary{display:block}audio,canvas,progress,video{display:inline-block;vertical-align:baseline}audio:not([controls]){display:none;height:0}[hidden],template{display:none}a{background:transparent}a:active,a:hover{outline:0}button,input,optgroup,select,textarea{color:inherit;font:inherit;margin:0}button{overflow:visible}button,select{text-transform:none}button,html input[type="button"],input[type="reset"],input[type="submit"]{-webkit-appearance:button;cursor:pointer}button[disabled],html input[disabled]{cursor:default}button::-moz-focus-inner,input::-moz-focus-inner{border:0;padding:0}input{line-height:normal}input[type="checkbox"],input[type="radio"]{box-sizing:border-box;padding:0}input[type="number"]::-webkit-inner-spin-button,input[type="number"]::-webkit-outer-spin-button{height:auto}input[type="search"]{-webkit-appearance:textfield;-moz-box-sizing:content-box;-webkit-box-sizing:content-box;box-sizing:content-box}input[type="search"]::-webkit-search-cancel-button,input[type="search"]::-webkit-search-decoration{-webkit-appearance:none}fieldset{border:1px solid #c0c0c0;margin:0 2px;padding:0.35em 0.625em 0.75em}legend{border:0;padding:0}textarea{overflow:auto}optgroup{font-weight:bold}html,-->
+<!--body,div,dl,dt,dd,ul,ol,li,h1,h2,h3,h4,h5,h6,pre,form,fieldset,input,textarea,p,blockquote,th,td{margin:0;padding:0}table{border-collapse:collapse;border-spacing:0}fieldset,img{border:0}address,caption,cite,code,dfn,em,strong,th,var{font-style:normal;font-weight:normal}ol,ul{list-style:none}caption,th{text-align:left}h1,h2,h3,h4,h5,h6{font-size:100%;font-weight:normal}q:before,q:after{content:""}abbr,acronym{border:0}.clearfix:after{visibility:hidden;display:block;font-size:0;content:"";clear:both;height:0}* html .clearfix{zoom:1}*:first-child+html .clearfix{zoom:1}html,body{font-size:16px;font-family: Helvetica, Arial,"Hiragino Sans GB","Heiti SC", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;}-->
+	<!--html{-->
+		<!--font-size: 16px;-->
+	<!--}-->
+   <!--div.news{-->
+   	<!--height:auto;-->
+   	<!--overflow:hidden;-->
+    <!--text-align:justify;-->
+    <!--text-justify:inter-ideograph;-->
+   <!--}-->
+ <!--/*  */-->
+   <!--div.news h2{color:#999999;font-size:20px}-->
+   <!--div.news img{width:100%;height:auto;margin:-0.5625rem auto;}-->
+   <!--div.news .ct{color:#212121;font-size:1.125rem;line-height:1.875rem;margin:1.875rem 1.125rem;}-->
+   <!--div.news .ct p{color:#212121;font-size:1.125rem;line-height:1.875rem;}-->
+   <!--div.news p.imgs{padding:0; margin:-0.9375rem 0.8125rem;height:auto;overflow: hidden;text-align: center;}-->
+   <!--div.news .ct p strong{font-weight: 500;}-->
+   <!--div.news .editor{-->
+   	<!--text-align:right;-->
+    <!--color:#767676;-->
+    <!--font-size:0.875rem;-->
+    <!--line-height:0.875rem;-->
+    <!--margin:2.125rem 0.9375rem;-->
+   <!--}-->
+   <!--h1{-->
+   <!--text-align:center;-->
+   <!--font-size:1.25rem;-->
+   <!--line-height:1.95rem;-->
+   <!--width:20rem;-->
+   <!--margin:0 auto 0.2rem auto;-->
+   <!--color:#000;}-->
+   <!--h2{-->
+   <!--text-align:center;-->
+   <!--font-size:1rem;-->
+   <!--line-height:1.95rem;-->
+   <!--margin:0.5rem auto 0.2rem auto;-->
+   <!--color:#333;}-->
+   <!--div.news p.other{-->
+   <!--width:100%;-->
+   <!--font-size: 1rem;-->
+   <!--line-height: 1.25rem;-->
+   <!--color: #333;-->
+   <!--margin: 0.8rem auto;-->
+   <!--text-align: center;}-->
+   <!--.other .s.other .time{margin-right: 0.15rem;}.other .time {color: #999;}-->
+    <!--div.news .ct p:first-child{margin-top:0;padding-top:0;}-->
+    <!--</style>-->
+</head>
+<body>
+
+<div class="ct">
+
+    <span class="editor"></span>
+
+</div>
+</body>
+<!--<body style="background-color:#F6F7FB">-->
+<!--<div class="news">-->
+    <!--<div class="ct">-->
+        <!--<h1></h1>-->
+        <!--<h2></h2>-->
+        <!--<p class="other">-->
+            <!--<span class="s"></span>-->
+            <!--<span class="time"></span>-->
+        <!--</p>-->
+        <!--<p class="imgs"><img src="" title="" alt="">-->
+        <!--</p >-->
+        <!--<p><strong></strong></p>-->
+    <!--</div>-->
+    <!--<div class="editor"></div>-->
+<!--</div>-->
+<!--</div>-->
+<!--</body>-->
+<script type='text/javascript'>
+	function clickImg4Ios(){
+	   var objs = document.getElementsByTagName('img');
+	   for(var i=0;i<objs.length;i++){
+	       objs[i].onclick=function(){
+	           window.location.href='iOS==JSToiOS=='+this.src;
+	       };
+	   }
+	}
+
+    clickImg4Ios();
+
+	function getImages(){
+		var objs = document.getElementsByTagName("img");
+		var imgScr = '';
+		for(var i=0;i<objs.length;i++){
+		   imgScr = imgScr + objs[i].src + '+';
+		};
+	    return imgScr;
+	};
+
+</script>
+</html>

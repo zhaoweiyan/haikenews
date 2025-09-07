@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:paddingLeft="@dimen/dp16"
+        android:paddingTop="@dimen/dp12"
+        android:paddingBottom="@dimen/dp6">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp32"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tv_all_circle"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:background="@drawable/shape2_0096e0_90"
+                android:gravity="center"
+                android:paddingLeft="@dimen/dp10"
+                android:paddingTop="@dimen/dp6"
+                android:paddingRight="@dimen/dp10"
+                android:paddingBottom="@dimen/dp6"
+                android:text="@string/all_cirlce"
+                android:textColor="@color/a0096e0"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_like_circle"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="@dimen/dp8"
+                android:background="@drawable/shape2_d8d8d8_80"
+                android:gravity="center"
+                android:paddingLeft="@dimen/dp10"
+                android:paddingTop="@dimen/dp6"
+                android:paddingRight="@dimen/dp10"
+                android:paddingBottom="@dimen/dp6"
+                android:text="@string/my_like"
+                android:textColor="@color/a19191B_50" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <include layout="@layout/include_refresh_recyclerview" />
+
+</LinearLayout>

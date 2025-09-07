@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/ll_received_praise"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingTop="@dimen/dimen_11"
+        android:paddingRight="@dimen/dimen_16"
+        android:paddingBottom="11dp">
+
+        <CheckBox
+            android:id="@+id/chb_select"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginLeft="10dp"
+            android:background="@drawable/circle_checkbox_bg"
+            android:button="@null"
+            android:paddingLeft="@dimen/dimen_16" />
+
+        <FrameLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <com.lcworld.haiwainet.framework.widget.CircleImageView
+                android:id="@+id/civ_header"
+                android:layout_width="46dp"
+                android:layout_height="46dp"
+                android:layout_marginLeft="@dimen/dimen_16"
+                android:src="@mipmap/defalut_avatar" />
+
+            <ImageView
+                android:id="@+id/iv_vip"
+                android:layout_width="@dimen/dp14"
+                android:layout_height="@dimen/dp14"
+                android:layout_gravity="right|bottom"
+                android:src="@mipmap/v_icon" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:gravity="left|center_vertical"
+                android:layout_toRightOf="@+id/ll_header"
+                >
+
+                <com.lcworld.haiwainet.ui.main.view.EllipsizeText
+                    android:id="@+id/tv_nickname"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_toLeftOf="@+id/tv_content"
+                    android:textColor="@color/text_black"
+                    android:textSize="16dp"
+                    tools:text="海外网" />
+
+                <TextView
+                    android:id="@+id/tv_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="4dp"
+                    android:textColor="@color/color_A0A3AF"
+                    android:textSize="16dp"
+                    tools:text="赞了你" />
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/tv_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="6dp"
+                android:textColor="@color/color_A0A3AF"
+                android:textSize="12dp"
+                tools:text="蛋蛋要好好学习" />
+        </LinearLayout>
+
+        <TextView
+            android:visibility="gone"
+            android:id="@+id/tv_attention"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp26"
+            android:background="@drawable/attention_shape"
+            android:drawableLeft="@mipmap/guanzhu_media"
+            android:gravity="center"
+            android:paddingLeft="@dimen/dp8"
+            android:paddingRight="@dimen/dp8"
+            android:text="关注"
+            android:textColor="@color/a2592FC"
+            android:textSize="@dimen/sp_14"
+            />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1px"
+        android:background="@color/divider" />
+</LinearLayout>

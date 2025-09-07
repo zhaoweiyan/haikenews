@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    tools:background="#a94a4a">
+
+    <com.lcworld.haiwainet.framework.widget.CircleImageView
+        android:id="@+id/iv_avatar"
+        android:layout_width="45dp"
+        android:layout_height="39dp"
+        android:layout_gravity="center"
+        android:layout_marginRight="5dp"
+        android:src="@mipmap/defalut_avatar"
+        android:scaleType="centerCrop"
+        app:border_color="#fff"
+        app:border_width="2dp" />
+
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end">
+
+        <com.lcworld.haiwainet.framework.widget.CircleImageView
+            android:layout_width="17dp"
+            android:layout_height="17dp"
+            android:src="#D0021B" />
+
+        <TextView
+            android:id="@+id/tv_num"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:textColor="#fff"
+            android:maxEms="2"
+            android:maxLength="2"
+            android:textSize="12sp"
+            tools:text="692" />
+    </FrameLayout>
+</FrameLayout>

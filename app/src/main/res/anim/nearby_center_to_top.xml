@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--从中间显示到顶部-->
+    <translate
+        android:duration="800"
+        android:fromYDelta="-100%p"
+        android:toYDelta="-200%p"
+        />
+
+<!--    <alpha
+        android:duration="1000"
+        android:fromAlpha="0.0"
+        android:toAlpha="1.0"/>-->
+
+</set>

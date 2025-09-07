@@ -1,0 +1,16 @@
+<com.lcworld.haiwainet.ui.main.view.EllipsizeText xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="32dp"
+    android:background="@drawable/bg_round_corner_light_gray"
+    android:ellipsize="end"
+    android:paddingLeft="16dp"
+    android:paddingRight="16dp"
+    android:layout_marginTop="@dimen/dimen_10"
+    android:layout_marginLeft="@dimen/dimen_10"
+    android:gravity="center"
+    android:textSize="14dp"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:text="测试"
+    android:textColor="#797E8B">
+
+</com.lcworld.haiwainet.ui.main.view.EllipsizeText>

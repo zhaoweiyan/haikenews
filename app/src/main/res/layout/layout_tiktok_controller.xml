@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <ImageView
+        android:id="@+id/iv_thumb"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_centerVertical="true"
+        android:background="@color/black"
+        android:scaleType="fitCenter" />
+
+    <ImageView
+        android:id="@+id/play_btn"
+        android:layout_width="@dimen/dp80"
+        android:layout_height="@dimen/dp80"
+        android:layout_centerHorizontal="true"
+        android:scaleType="fitCenter"
+        android:src="@drawable/tiktok_click_play_selector_card"
+        android:visibility="gone"
+        tools:visibility="visible" />
+
+    <include layout="@layout/layout_title_tiktok" />
+
+    <TextView
+        android:id="@+id/tv_full_screen"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/shape2_979797_80"
+        android:drawableLeft="@mipmap/icon_fullscreen"
+        android:drawablePadding="@dimen/dp4"
+        android:padding="@dimen/dp6"
+        android:text="@string/full_screen"
+        android:textColor="@color/ffffff_alpha30"
+        android:textSize="@dimen/sp12" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/cons_root"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/shape_gradient_19191b"
+        android:paddingBottom="@dimen/dp4">
+
+        <include layout="@layout/layout_comment_like" />
+
+        <SeekBar
+            android:id="@+id/seekBar2"
+            android:layout_width="match_parent"
+            android:layout_height="6dp"
+            android:layout_marginLeft="@dimen/dp16"
+            android:layout_marginRight="@dimen/dp16"
+            android:layout_marginBottom="@dimen/dp48"
+            android:background="@null"
+            android:max="1000"
+            android:maxHeight="1dp"
+            android:minHeight="1dp"
+            android:paddingStart="0dp"
+            android:paddingEnd="0dp"
+            android:progressDrawable="@drawable/bottom_seek_progress_tiktok"
+            android:thumb="@drawable/tiktok_bottom_seek_poster"
+            android:thumbOffset="0dp"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp16"
+            android:layout_marginRight="@dimen/dp16"
+            android:layout_marginBottom="@dimen/dp92"
+            android:lineHeight="@dimen/dp22"
+            android:text="标题标题标题标题标题标题标题标标题标题标题标题标题标题标题标题"
+            android:textColor="@android:color/white"
+            android:textSize="@dimen/sp_16"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_gravity="bottom"
+            android:layout_marginLeft="@dimen/dimen_16"
+            android:layout_marginRight="@dimen/dimen_16"
+            android:layout_marginBottom="@dimen/dp67"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <TextView
+                android:id="@+id/tv_yuanchuang"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="8dp"
+                android:background="@drawable/bg_tv_round_yuanchuang"
+                android:paddingLeft="3dp"
+                android:paddingRight="3dp"
+                android:text="原创"
+                android:textColor="@color/white_alpha_50"
+                android:textSize="@dimen/sp12" />
+
+            <TextView
+                android:id="@+id/tv_create_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:textColor="@color/white_alpha_50"
+                android:textSize="@dimen/sp12"
+                tools:text="2024/09/26 10:45:30  ·  200人观看" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/dp16"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toTopOf="@+id/tiktok_mediainfo_bottom"
+            app:layout_constraintLeft_toLeftOf="parent">
+
+            <include layout="@layout/layout_vote_circle" />
+        </LinearLayout>
+
+        <com.lcworld.haiwainet.framework.widget.mediainfoview.TikTokMediaInfoView
+            android:id="@+id/tiktok_mediainfo_bottom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/dp9"
+            app:layout_constraintBottom_toTopOf="@+id/tv_title" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</RelativeLayout>

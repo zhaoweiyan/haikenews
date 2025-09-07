@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="none">
+
+        <TextView
+            android:id="@+id/tv_intro"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="16dp"
+            android:shadowColor="#99111010"
+            android:shadowDy="1.0"
+            android:shadowRadius="3.0"
+            android:textColor="#b3ffffff"
+            android:textSize="16sp"
+            tools:text="一、注意事项\n几拾改变对传统茶文化的印象，创造出具有设计感与实用的茶用作品，融入年轻一代的日常生活。\n二、直播内容\n以制造更优良的生活产品为目标，器重藏着中国人对茶的情感与态度。" />
+    </ScrollView>
+</RelativeLayout>

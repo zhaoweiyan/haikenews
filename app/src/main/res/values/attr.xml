@@ -1,0 +1,515 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 夜间模式属性 -->
+    <!--    <attr name="page_base" format="color|reference"></attr>      &lt;!&ndash;页面的基本颜色&ndash;&gt;
+        <attr name="font_norm_black" format="color|reference"></attr>   &lt;!&ndash;标准黑色字体颜色&ndash;&gt;
+        <attr name="font_assist_black" format="color|reference"></attr>   &lt;!&ndash;辅助黑色字体颜色&ndash;&gt;
+        <attr name="color_A0A3AF" format="color|reference"></attr>   &lt;!&ndash;标准灰色字体颜色&ndash;&gt;
+        <attr name="font_assist_gray" format="color|reference"></attr>   &lt;!&ndash;辅助灰色字体颜色&ndash;&gt;
+
+        <attr name="bg_content" format="color|reference"></attr>   &lt;!&ndash;显示内容的布局的背景颜色，日间是白色，夜间是黑色&ndash;&gt;
+
+        <attr name="bg_tab" format="color|reference"></attr>   &lt;!&ndash;tab标背景色&ndash;&gt;
+        <attr name="tab_selected_color" format="color|reference"></attr>   &lt;!&ndash;tab标题栏当前页的颜色&ndash;&gt;
+        <attr name="tab_normal_color" format="color|reference"></attr>   &lt;!&ndash;tab标题栏未选中的颜色&ndash;&gt;-->
+
+
+    <declare-styleable name="CircleImageView">
+        <attr name="border_width" format="dimension" />
+        <attr name="border_color" format="color" />
+        <attr name="border_overlay" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="JustTextView">
+        <attr format="boolean" name="justify"/>
+    </declare-styleable>
+
+    <declare-styleable name="Behavior"></declare-styleable>
+
+    <declare-styleable name="TitleBarView">
+        <attr name="bgcolor" format="color" />
+        <attr name="name" format="string" />
+        <attr name="myTextColor" format="color" />
+        <attr name="leftImage" format="reference" />
+        <attr name="leftCircleImage" format="reference" />
+        <attr name="rightImage" format="reference" />
+        <attr name="rightText" format="string" />
+        <attr name="rightTextColor" format="color" />
+        <attr name="rightTextSize" format="float" />
+    </declare-styleable>
+
+    <!-- PagerSlidingTab -->
+    <declare-styleable name="PagerSlidingTab">
+        <attr name="indicatorColor" format="color" />
+        <attr name="underlineColor" format="color" />
+        <attr name="dividerColor" format="color" />
+        <attr name="indicatorHeight" format="dimension" />
+        <attr name="underlineHeight" format="dimension" />
+        <attr name="pst_dividerPadding" format="dimension" />
+        <attr name="tabPaddingLeftRight" format="dimension" />
+        <attr name="scrollOffset" format="dimension" />
+        <attr name="tab_Background" format="reference" />
+        <attr name="shouldExpand" format="boolean" />
+        <attr name="pst_textAllCaps" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="swipelistviewstyle">
+        <attr name="right_width" format="dimension"></attr>
+    </declare-styleable>
+
+    <declare-styleable name="NumberProgressBar">
+        <attr name="progress" format="integer" />
+        <attr name="max" format="integer" />
+        <attr name="progress_unreached_color" format="color" />
+        <attr name="progress_reached_color" format="color" />
+        <attr name="progress_reached_bar_height" format="dimension" />
+        <attr name="progress_unreached_bar_height" format="dimension" />
+        <attr name="progress_text_size" format="dimension" />
+        <attr name="progress_text_color" format="color" />
+        <attr name="progress_text_offset" format="dimension" />
+        <attr name="progress_text_visibility" format="enum">
+            <enum name="visible" value="0" />
+            <enum name="invisible" value="1" />
+        </attr>
+    </declare-styleable>
+
+    <declare-styleable name="Themes">
+        <attr name="numberProgressBarStyle" format="reference" />
+    </declare-styleable>
+
+
+    <declare-styleable name="XTabLayout">
+        <attr name="xTabIndicatorHeight" format="dimension" />
+        <attr name="xTabIndicatorWidth" format="dimension" />
+        <attr name="xTabIndicatorColor" format="color" />
+        <attr name="xTabPadding" format="dimension" />
+        <attr name="xTabPaddingStart" format="dimension" />
+        <attr name="xTabPaddingTop" format="dimension" />
+        <attr name="xTabPaddingEnd" format="dimension" />
+        <attr name="xTabPaddingBottom" format="dimension" />
+        <attr name="xTabTextAppearance" format="reference" />
+        <attr name="xTabTextColor" format="color" />
+        <attr name="xTabSelectedTextColor" format="color" />
+        <attr name="xTabMinWidth" format="dimension" />
+        <attr name="xTabMaxWidth" format="dimension" />
+        <attr name="xTabBackgroundColor" format="reference|color" />
+        <attr name="xTabSelectedBackgroundColor" format="reference|color" />
+        <attr name="xTabContentStart" format="dimension" />
+        <attr name="xTabMode">
+            <enum name="scrollable" value="0x00000000" />
+            <enum name="fixed" value="0x00000001" />
+        </attr>
+        <attr name="xTabGravity" format="integer" />
+
+        <attr name="xTabTextSize" format="dimension" />
+        <attr name="xTabTextBold" format="boolean" />
+        <attr name="xTabSelectedTextSize" format="dimension" />
+        <attr name="xTabTextSelectedBold" format="boolean" />
+        <attr name="xTabDisplayNum" format="integer" />
+        <attr name="xTabTextAllCaps" format="boolean" />
+
+
+        <attr name="xTabDividerHeight" format="dimension" />
+        <attr name="xTabDividerWidth" format="dimension" />
+        <attr name="xTabDividerWidthWidthText" format="boolean" />
+        <attr name="xTabDividerColor" format="color" />
+        <attr name="xTabDividerGravity">
+            <enum name="top" value="0x00000000" />
+            <enum name="center" value="0x00000001" />
+            <enum name="bottom" value="0x00000002" />
+        </attr>
+    </declare-styleable>
+
+    <declare-styleable name="RoundAngleImageView">
+        <attr name="roundWidth" format="dimension" />
+        <attr name="roundHeight" format="dimension" />
+        <attr name="banLeftTop" format="boolean" />
+        <attr name="banLeftBottom" format="boolean" />
+        <attr name="banRightTop" format="boolean" />
+        <attr name="banRightBottom" format="boolean" />
+        <attr name="stroke" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="BoldTextView">
+        <!-- 粗细 -->
+        <attr name="tl_textboldwidth" format="float" />
+    </declare-styleable>
+
+    <declare-styleable name="SwitchView">
+        <attr name="hasShadow" format="boolean" />
+        <attr name="primaryColor" format="color" />
+        <attr name="primaryColorDark" format="color" />
+        <attr name="offColor" format="color" />
+        <attr name="offColorDark" format="color" />
+        <attr name="shadowColor" format="color" />
+        <attr name="ratioAspect" format="float" />
+        <attr name="isOpened" format="boolean" />
+    </declare-styleable>
+    <declare-styleable name="QRCodeView">
+        <!-- 扫描框距离toolbar底部的距离，默认值为90dp -->
+        <attr name="qrcv_topOffset" format="dimension|reference" />
+        <!-- 扫描框边角线的宽度，默认值为3dp -->
+        <attr name="qrcv_cornerSize" format="dimension|reference" />
+        <!-- 扫描框边角线的长度，默认值为20dp -->
+        <attr name="qrcv_cornerLength" format="dimension|reference" />
+        <!-- 扫描框边角线的颜色，默认值为@android:color/white -->
+        <attr name="qrcv_cornerColor" format="color|reference" />
+        <!-- 扫描框边角线显示位置(相对于边框)，默认值为中间 -->
+        <attr name="qrcv_cornerDisplayType">
+            <enum name="center" value="1" />
+            <enum name="inside" value="2" />
+        </attr>
+        <!-- 扫描框的宽度，默认值为200dp -->
+        <attr name="qrcv_rectWidth" format="dimension|reference" />
+        <!-- 条码扫样式描框的高度，默认值为140dp -->
+        <attr name="qrcv_barcodeRectHeight" format="dimension|reference" />
+        <!-- 除去扫描框，其余部分阴影颜色，默认值为#33FFFFFF -->
+        <attr name="qrcv_maskColor" format="color|reference" />
+        <!-- 扫描线的宽度，默认值为1dp -->
+        <attr name="qrcv_scanLineSize" format="dimension|reference" />
+        <!-- 扫描线的颜色，默认值为@android:color/white -->
+        <attr name="qrcv_scanLineColor" format="color|reference" />
+        <!-- 扫描线距离上下或者左右边框的间距，默认值为0dp -->
+        <attr name="qrcv_scanLineMargin" format="dimension|reference" />
+        <!-- 是否显示默认的图片扫描线，默认值为false -->
+        <attr name="qrcv_isShowDefaultScanLineDrawable" format="boolean" />
+        <!-- 扫描线的图片资源，默认值为null -->
+        <attr name="qrcv_customScanLineDrawable" format="reference" />
+        <!-- 扫描边框的宽度，默认值为1dp -->
+        <attr name="qrcv_borderSize" format="dimension|reference" />
+        <!-- 扫描边框的颜色，默认值为@android:color/white -->
+        <attr name="qrcv_borderColor" format="color|reference" />
+        <!-- 扫描线从顶部移动到底部的动画时间，默认值为1000 -->
+        <attr name="qrcv_animTime" format="integer" />
+        <!-- 扫描框中心点在屏幕垂直方向的比例，当设置此值时，会忽略 qrcv_topOffset -->
+        <attr name="qrcv_verticalBias" format="float" />
+        <!-- Toolbar的高度，当有设置qrcv_isCenterVertical属性时，通过该属性来修正有Toolbar时导致扫描框垂直居中的偏差，默认值为0dp -->
+        <attr name="qrcv_toolbarHeight" format="dimension|reference" />
+        <!-- 扫描框的样式是否为扫条形码样式，默认值为false -->
+        <attr name="qrcv_isBarcode" format="boolean" />
+        <!-- 扫描二维码时的提示文案，默认值为null -->
+        <attr name="qrcv_qrCodeTipText" format="string|reference" />
+        <!-- 扫描条码时的提示文案，默认值为null -->
+        <attr name="qrcv_barCodeTipText" format="string|reference" />
+        <!-- 提示文案字体大小，默认值为14sp -->
+        <attr name="qrcv_tipTextSize" format="dimension|reference" />
+        <!-- 提示文案颜色，默认值为@android:color/white -->
+        <attr name="qrcv_tipTextColor" format="color|reference" />
+        <!-- 提示文案是否在扫描框的底部，默认值为false -->
+        <attr name="qrcv_isTipTextBelowRect" format="boolean" />
+        <!-- 提示文案与扫描框之间的间距，默认值为20dp -->
+        <attr name="qrcv_tipTextMargin" format="dimension|reference" />
+        <!-- 是否把提示文案作为单行显示，默认值为false -->
+        <attr name="qrcv_isShowTipTextAsSingleLine" format="boolean" />
+        <!-- 是否显示提示文案的背景，默认值为false -->
+        <attr name="qrcv_isShowTipBackground" format="boolean" />
+        <!-- 提示文案的背景色，默认值为#22000000 -->
+        <attr name="qrcv_tipBackgroundColor" format="color|reference" />
+        <!-- 扫描线是否来回移动，默认值为true -->
+        <attr name="qrcv_isScanLineReverse" format="boolean" />
+        <!-- 是否显示默认的网格图片扫描线，默认值为false -->
+        <attr name="qrcv_isShowDefaultGridScanLineDrawable" format="boolean" />
+        <!-- 扫描线的网格图片资源，默认值为null -->
+        <attr name="qrcv_customGridScanLineDrawable" format="reference" />
+        <!-- 是否只识别扫描框中的码，默认值为false -->
+        <attr name="qrcv_isOnlyDecodeScanBoxArea" format="boolean" />
+        <!-- 是否显示定位点，默认值为false -->
+        <attr name="qrcv_isShowLocationPoint" format="boolean" />
+        <!-- 码太小时是否自动缩放，默认值为false -->
+        <attr name="qrcv_isAutoZoom" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="Indicator">
+        <attr name="indicator_width" format="dimension" />
+        <attr name="indicator_height" format="dimension" />
+        <attr name="indicator_margin" format="dimension" />
+        <attr name="indicator_drawable_selected" format="reference" />
+        <attr name="indicator_drawable_unselected" format="reference" />
+    </declare-styleable>
+    <declare-styleable name="LoadingView">
+        <!--进度条初始颜色-->
+        <attr name="progressColorr" format="string"></attr>
+        <!--进度条最小宽度即初始宽度-->
+        <attr name="minProgressWidth" format="dimension"></attr>
+        <!--view最小宽度-->
+        <attr name="minWidth" format="dimension"></attr>
+        <!--view最小高度-->
+        <attr name="minHeight" format="dimension"></attr>
+    </declare-styleable>
+    <declare-styleable name="HtmlTextView">
+        <attr name="etv_MaxLinesOnShrink" format="reference|integer" />
+        <attr name="etv_EllipsisHint" format="reference|string" /><!--default is ..-->
+        <attr name="etv_ToExpandHint" format="reference|string" /><!--"to expand" hint string, default is "Expand"-->
+        <attr name="etv_ToShrinkHint" format="reference|string" /><!--"to shrink" hint string, default is "Shrink"-->
+        <attr name="etv_GapToExpandHint" format="reference|string" /><!--gap between "toExpandHint" and "trimmed text"-->
+        <attr name="etv_GapToShrinkHint" format="reference|string" /><!--gap between "toShrinkHint" and "trimmed text"-->
+        <attr name="etv_EnableToggle" format="reference|boolean" /><!--if toggle the state when click ExpandTextView-->
+        <attr name="etv_ToExpandHintShow" format="reference|boolean" /><!--if show "toExpandHint"-->
+        <attr name="etv_ToShrinkHintShow" format="reference|boolean" /><!--if show "toShrinkHint"-->
+        <attr name="etv_ToExpandHintColor" format="reference|color" /><!--text color of "toExpandHint"-->
+        <attr name="etv_ToShrinkHintColor" format="reference|color" /><!--text color of "toShrinkHint"-->
+        <attr name="etv_ToExpandHintColorBgPressed" format="reference|color" /><!--background color if "toExpandHint" pressed-->
+        <attr name="etv_ToShrinkHintColorBgPressed" format="reference|color" /><!--background color if "toShrinkHint" pressed-->
+        <attr name="etv_InitState" format="enum"><!--init state, default is shrink-->
+            <enum name="shrink" value="0" />
+            <enum name="expand" value="1" />
+        </attr>
+    </declare-styleable>
+    <declare-styleable name="IconCountView">
+        <attr name="count" format="integer" />
+        <attr name="state" format="boolean" />
+        <attr name="normalRes" format="reference" />
+        <attr name="selectedRes" format="reference" />
+        <attr name="zeroText" format="string" />
+        <attr name="textNormalColor" format="color" />
+        <attr name="textSelectedColor" format="color" />
+        <attr name="textSize" format="dimension" />
+    </declare-styleable>
+    <declare-styleable name="BadgeView">
+        <attr name="iconSrc" format="reference" />
+        <attr name="iconWidth" format="dimension" />
+        <attr name="iconHeight" format="dimension" />
+        <!--若是icon是正方形的,可直接设置这个参数-->
+        <attr name="iconSize" format="dimension" />
+        <attr name="badgeText" format="string" />
+        <attr name="badgeTextSize" format="dimension" />
+        <attr name="badgeTextColor" format="color" />
+        <attr name="badgeNum" format="integer" />
+        <attr name="showNum" format="boolean" />
+        <attr name="badgeBackgroundColor" format="color" />
+        <attr name="badgeRedSize" format="dimension" />
+        <attr name="badgeNumSize" format="dimension" />
+        <attr name="badgeNumColor" format="color" />
+        <attr name="badgeBorderColor" format="color" />
+        <attr name="badgeBorderWidth" format="dimension" />
+        <attr name="badgeBottom" format="dimension" />
+        <attr name="badgeLeft" format="dimension" />
+        <attr name="badgeNumPre" format="string" />
+    </declare-styleable>
+    <declare-styleable name="FabWithLabelView">
+        <attr name="android:src" />
+        <attr name="srcCompat" />
+        <attr name="fabLabel" format="string" />
+        <attr name="fabBackgroundColor" format="color" />
+        <attr name="fabLabelColor" format="color" />
+        <attr name="fabLabelBackgroundColor" format="color" />
+        <attr name="fabLabelClickable" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="SpeedDialView">
+        <attr name="sdExpansionMode" format="enum">
+            <enum name="top" value="0" />
+            <enum name="bottom" value="1" />
+            <enum name="left" value="2" />
+            <enum name="right" value="3" />
+        </attr>
+        <attr name="sdMainFabAnimationRotateAngle" format="float" />
+        <attr name="sdMainFabClosedSrc" format="reference" />
+        <attr name="sdMainFabClosedBackgroundColor" format="color" />
+        <attr name="sdMainFabOpenedSrc" format="reference" />
+        <attr name="sdMainFabOpenedBackgroundColor" format="color" />
+        <attr name="sdOverlayLayout" format="reference" />
+        <attr name="sdUseReverseAnimationOnClose" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="SpeedDialOverlayLayout">
+        <attr name="clickable_overlay" format="boolean" />
+        <attr name="android:background" />
+    </declare-styleable>
+    <declare-styleable name="PlayPauseView">
+        <attr name="bg_color" format="color" />
+        <attr name="btn_color" format="color" />
+        <attr name="gap_width" format="dimension|reference" />
+        <attr name="space_padding" format="dimension|reference" />
+        <attr name="anim_duration" format="integer" />
+        <attr name="anim_direction">
+            <enum name="positive" value="1" />
+            <enum name="negative" value="2" />
+        </attr>
+    </declare-styleable>
+    <declare-styleable name="pickerview">
+        <attr name="pickerview_gravity">
+            <enum name="center" value="17" />
+            <enum name="left" value="3" />
+            <enum name="right" value="5" />
+        </attr>
+        <attr name="pickerview_textSize" format="dimension" />
+        <attr name="pickerview_textColorOut" format="color" />
+        <attr name="pickerview_textColorCenter" format="color" />
+        <attr name="pickerview_dividerColor" format="color" />
+        <attr name="pickerview_lineSpacingMultiplier" format="float" />
+    </declare-styleable>
+    <declare-styleable name="NCalendar">
+
+        <attr name="solarTextSize" format="dimension" />
+        <attr name="solarTextBold" format="boolean" />
+        <attr name="todayCheckedSolarTextColor" format="color" />
+        <attr name="todayUnCheckedSolarTextColor" format="color" />
+        <attr name="defaultCheckedSolarTextColor" format="color" />
+        <attr name="defaultUnCheckedSolarTextColor" format="color" />
+
+        <attr name="showLunar" format="boolean" />
+        <attr name="todayCheckedLunarTextColor" format="color" />
+        <attr name="todayUnCheckedLunarTextColor" format="color" />
+        <attr name="defaultCheckedLunarTextColor" format="color" />
+        <attr name="defaultUnCheckedLunarTextColor" format="color" />
+        <attr name="lunarTextSize" format="dimension" />
+        <attr name="lunarTextBold" format="boolean" />
+        <attr name="lunarDistance" format="dimension" />
+
+
+        <attr name="pointSize" format="dimension" />
+        <attr name="pointDistance" format="dimension" />
+        <attr name="todayCheckedPoint" format="reference" />
+        <attr name="todayUnCheckedPoint" format="reference" />
+        <attr name="defaultCheckedPoint" format="reference" />
+        <attr name="defaultUnCheckedPoint" format="reference" />
+
+        <attr name="todayCheckedHoliday" format="reference" />
+        <attr name="todayUnCheckedHoliday" format="reference" />
+        <attr name="defaultCheckedHoliday" format="reference" />
+        <attr name="defaultUnCheckedHoliday" format="reference" />
+
+        <attr name="todayCheckedWorkday" format="reference" />
+        <attr name="todayUnCheckedWorkday" format="reference" />
+        <attr name="defaultCheckedWorkday" format="reference" />
+        <attr name="defaultUnCheckedWorkday" format="reference" />
+
+        <attr name="calendarBackground" format="reference" />
+
+
+        <attr name="holidayText" format="string" />
+        <attr name="workdayText" format="string" />
+        <attr name="holidayWorkdayTextBold" format="boolean" />
+        <attr name="holidayWorkdayTextSize" format="dimension" />
+        <attr name="holidayWorkdayDistance" format="dimension" />
+        <attr name="todayCheckedHolidayTextColor" format="color" />
+        <attr name="todayUnCheckedHolidayTextColor" format="color" />
+        <attr name="defaultCheckedHolidayTextColor" format="color" />
+        <attr name="defaultUnCheckedHolidayTextColor" format="color" />
+        <attr name="todayCheckedWorkdayTextColor" format="color" />
+        <attr name="todayUnCheckedWorkdayTextColor" format="color" />
+        <attr name="defaultCheckedWorkdayTextColor" format="color" />
+        <attr name="defaultUnCheckedWorkdayTextColor" format="color" />
+
+
+        <attr name="disabledString" format="string" />
+
+        <attr name="calendarHeight" format="dimension" />
+        <attr name="stretchCalendarHeight" format="dimension" />
+        <attr name="stretchCalendarEnable" format="boolean" />
+        <attr name="animationDuration" format="integer" />
+
+        <attr name="lastNextMothAlphaColor" format="integer" />
+        <attr name="disabledAlphaColor" format="integer" />
+
+
+        <attr name="showHoliday" format="boolean" />
+        <attr name="allMonthSixLine" format="boolean" />
+        <attr name="lastNextMonthClickEnable" format="boolean" />
+        <attr name="disabledColor" format="color" />
+
+        <attr name="defaultCalendar" format="enum">
+            <enum name="week" value="100" />
+            <enum name="month" value="101" />
+        </attr>
+
+        <attr name="pointLocation" format="enum">
+            <enum name="up" value="200" />
+            <enum name="down" value="201" />
+        </attr>
+
+        <attr name="firstDayOfWeek" format="enum">
+            <enum name="sunday" value="300" />
+            <enum name="monday" value="301" />
+        </attr>
+
+        <attr name="holidayWorkdayLocation" format="enum">
+            <enum name="top_right" value="400" />
+            <enum name="top_left" value="401" />
+            <enum name="bottom_right" value="402" />
+            <enum name="bottom_left" value="403" />
+        </attr>
+
+        <attr name="stretchTextSize" format="dimension" />
+        <attr name="stretchTextBold" format="boolean" />
+        <attr name="stretchTextDistance" format="dimension" />
+        <attr name="stretchTextColor" format="color" />
+
+
+        <attr name="showNumberBackground" format="boolean" />
+        <attr name="numberBackgroundTextSize" format="dimension" />
+        <attr name="numberBackgroundTextColor" format="color" />
+        <attr name="numberBackgroundAlphaColor" format="integer" />
+
+
+        <attr name="defaultCheckedBackground" format="reference" />
+        <attr name="todayCheckedBackground" format="reference" />
+
+    </declare-styleable>
+    <declare-styleable name="RealtimeBlurView">
+        <attr name="realtimeBlurRadius" format="dimension"/>
+        <attr name="realtimeDownsampleFactor" format="float"/>
+        <attr name="realtimeOverlayColor" format="color"/>
+    </declare-styleable>
+
+    <declare-styleable name="BGAProgressBar">
+        <!-- 进度条样式，默认值为 system -->
+        <attr name="bga_pb_mode" format="enum">
+            <!-- 系统自带样式 -->
+            <enum name="system" value="0" />
+            <!-- 水平进度条 -->
+            <enum name="horizontal" value="1" />
+            <!-- 圆形进度条 -->
+            <enum name="circle" value="2" />
+            <!-- 彗星进度条 -->
+            <enum name="comet" value="3" />
+            <!-- 水波纹进度条 -->
+            <enum name="wave" value="4" />
+        </attr>
+        <!-- 文字颜色，默认值为 #70A800 -->
+        <attr name="bga_pb_textColor" format="reference|color" />
+        <!-- 文字大小，默认值为 10sp -->
+        <attr name="bga_pb_textSize" format="dimension" />
+        <!-- 文字和进度条之间的间距，默认值为 4dp -->
+        <attr name="bga_pb_textMargin" format="dimension" />
+        <!-- 已完成进度的颜色，默认值为 #70A800 -->
+        <attr name="bga_pb_reachedColor" format="reference|color" />
+        <!-- 已完成进度的高度，默认值为 2dp -->
+        <attr name="bga_pb_reachedHeight" format="dimension" />
+        <!-- 未完成进度的颜色，默认值为 #CCCCCC -->
+        <attr name="bga_pb_unReachedColor" format="reference|color" />
+        <!-- 未完成进度的高度，默认值为 1dp -->
+        <attr name="bga_pb_unReachedHeight" format="dimension" />
+        <!-- 是否为圆角，默认值为 false -->
+        <attr name="bga_pb_isCapRounded" format="boolean" />
+        <!-- 是否隐藏文字，默认值为 false -->
+        <attr name="bga_pb_isHiddenText" format="boolean" />
+        <!-- 圆形进度条半径，默认值为 16dp -->
+        <attr name="bga_pb_radius" format="dimension" />
+    </declare-styleable>
+    <declare-styleable name="RoundProgressBar">
+        <attr name="roundColor" format="color" />
+        <attr name="roundProgressColor" format="color" />
+        <attr name="rounwidth" format="dimension"></attr>
+        <attr name="texColor" format="color" />
+        <attr name="texSize" format="dimension" />
+        <attr name="max_" format="integer"></attr>
+        <attr name="textIsDisplayable" format="boolean"></attr>
+        <attr name="style">
+            <enum name="STROKE" value="0"></enum>
+            <enum name="FILL" value="1"></enum>
+        </attr>
+    </declare-styleable>
+
+    <!-- JzvdStdRound -->
+    <declare-styleable name="JzvdStdRound">
+        <attr name="radius" format="dimension" />
+        <attr name="left_top_radius" format="dimension" />
+        <attr name="right_top_radius" format="dimension" />
+        <attr name="right_bottom_radius" format="dimension" />
+        <attr name="left_bottom_radius" format="dimension" />
+    </declare-styleable>
+
+</resources>

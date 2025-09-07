@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.lcworld.haiwainet.framework.widget.TitleBarView
+            android:id="@+id/titlebar_view"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/titlebar_height"
+            app:leftImage="@mipmap/titlebar_back"
+            app:name="@string/feedback" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp11"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp50"
+                    android:gravity="top"
+                    android:orientation="horizontal"
+                    android:paddingLeft="@dimen/dp16"
+                    android:paddingRight="@dimen/dp16">
+
+                    <TextView
+                        android:id="@+id/tv_email"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:gravity="center_vertical"
+                        android:text="登录邮箱"
+                        android:textColor="@color/a19191B"
+                        android:textSize="@dimen/sp_16" />
+
+                    <RelativeLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent">
+
+                        <TextView
+                            android:layout_width="@dimen/dp8"
+                            android:layout_height="@dimen/dp14"
+                            android:layout_marginLeft="@dimen/dp2"
+                            android:layout_marginTop="@dimen/dp15"
+                            android:text="*"
+                            android:textColor="@color/color_FF3E35"
+                            android:textSize="14sp" />
+                    </RelativeLayout>
+
+                    <EditText
+                        android:id="@+id/et_email"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginLeft="@dimen/dp10"
+                        android:background="@null"
+                        android:gravity="right|center_vertical"
+                        android:hint="请输入"
+                        android:lineHeight="@dimen/dp16"
+                        android:singleLine="true"
+                        android:textColor="@color/a434448"
+                        android:textColorHint="@color/color_A0A3AF"
+                        android:textSize="@dimen/sp_14" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="0.5dp"
+                    android:layout_marginLeft="@dimen/dp16"
+                    android:layout_marginRight="@dimen/dp16"
+                    android:background="@color/divider" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp50"
+                    android:gravity="top"
+                    android:orientation="horizontal"
+                    android:paddingLeft="@dimen/dp16"
+                    android:paddingRight="@dimen/dp16">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:gravity="center_vertical"
+                        android:text="昵称"
+                        android:textColor="@color/a19191B"
+                        android:textSize="@dimen/sp_16" />
+
+                    <RelativeLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent">
+
+                        <TextView
+                            android:layout_width="@dimen/dp8"
+                            android:layout_height="@dimen/dp14"
+                            android:layout_marginLeft="@dimen/dp2"
+                            android:layout_marginTop="@dimen/dp15"
+                            android:text="*"
+                            android:textColor="@color/color_FF3E35"
+                            android:textSize="14sp" />
+                    </RelativeLayout>
+
+                    <EditText
+                        android:id="@+id/et_nickname"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginLeft="@dimen/dp10"
+                        android:background="@null"
+                        android:gravity="right|center_vertical"
+                        android:hint="输入要申诉的账号昵称"
+                        android:lineHeight="@dimen/dp16"
+                        android:singleLine="true"
+                        android:textColor="@color/a434448"
+                        android:textColorHint="@color/color_A0A3AF"
+                        android:textSize="@dimen/sp_14" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="0.5dp"
+                    android:layout_marginLeft="@dimen/dp16"
+                    android:layout_marginRight="@dimen/dp16"
+                    android:background="@color/divider" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp50"
+                    android:gravity="top"
+                    android:orientation="horizontal"
+                    android:paddingLeft="@dimen/dp16"
+                    android:paddingRight="@dimen/dp16">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:gravity="center_vertical"
+                        android:text="申诉说明"
+                        android:textColor="@color/a19191B"
+                        android:textSize="@dimen/sp_16" />
+
+                    <RelativeLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent">
+
+                        <TextView
+                            android:layout_width="@dimen/dp8"
+                            android:layout_height="@dimen/dp14"
+                            android:layout_marginLeft="@dimen/dp2"
+                            android:layout_marginTop="@dimen/dp15"
+                            android:text="*"
+                            android:textColor="@color/color_FF3E35"
+                            android:textSize="14sp" />
+                    </RelativeLayout>
+                </LinearLayout>
+
+                <EditText
+                    android:id="@+id/et_content"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/dp16"
+                    android:layout_marginRight="@dimen/dp16"
+                    android:background="@drawable/shape2_99999a"
+                    android:gravity="top"
+                    android:hint="请写下您申诉的内容.."
+                    android:lineHeight="@dimen/dp20"
+                    android:minHeight="@dimen/dp168"
+                    android:padding="@dimen/dp12"
+                    android:textColor="@color/a434448"
+                    android:textColorHint="@color/color_A1A3AF"
+                    android:textSize="@dimen/sp_14" />
+
+                <LinearLayout
+                    android:id="@+id/lin_un_ugc"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp50"
+                        android:layout_marginTop="@dimen/dp8"
+                        android:gravity="top"
+                        android:orientation="horizontal"
+                        android:paddingLeft="@dimen/dp16"
+                        android:paddingRight="@dimen/dp16">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:gravity="center_vertical"
+                            android:text="联系人真实姓名"
+                            android:textColor="@color/a19191B"
+                            android:textSize="@dimen/sp_16" />
+
+                        <RelativeLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent">
+
+                            <TextView
+                                android:layout_width="@dimen/dp8"
+                                android:layout_height="@dimen/dp14"
+                                android:layout_marginLeft="@dimen/dp2"
+                                android:layout_marginTop="@dimen/dp15"
+                                android:text="*"
+                                android:textColor="@color/color_FF3E35"
+                                android:textSize="14sp" />
+                        </RelativeLayout>
+
+                        <EditText
+                            android:id="@+id/et_true_name"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginLeft="@dimen/dp10"
+                            android:background="@null"
+                            android:gravity="right|center_vertical"
+                            android:hint="请输入"
+                            android:lineHeight="@dimen/dp16"
+                            android:singleLine="true"
+                            android:textColor="@color/a434448"
+                            android:textColorHint="@color/color_A0A3AF"
+                            android:textSize="@dimen/sp_14" />
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="0.5dp"
+                        android:layout_marginLeft="@dimen/dp16"
+                        android:layout_marginRight="@dimen/dp16"
+                        android:background="@color/divider" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp50"
+                        android:layout_marginTop="@dimen/dp8"
+                        android:gravity="top"
+                        android:orientation="horizontal"
+                        android:paddingLeft="@dimen/dp16"
+                        android:paddingRight="@dimen/dp16">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:gravity="center_vertical"
+                            android:text="联系人手机号"
+                            android:textColor="@color/a19191B"
+                            android:textSize="@dimen/sp_16" />
+
+                        <RelativeLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent">
+
+                            <TextView
+                                android:layout_width="@dimen/dp8"
+                                android:layout_height="@dimen/dp14"
+                                android:layout_marginLeft="@dimen/dp2"
+                                android:layout_marginTop="@dimen/dp15"
+                                android:text="*"
+                                android:textColor="@color/color_FF3E35"
+                                android:textSize="14sp" />
+                        </RelativeLayout>
+
+                        <EditText
+                            android:id="@+id/et_iphone"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginLeft="@dimen/dp10"
+                            android:background="@null"
+                            android:gravity="right|center_vertical"
+                            android:hint="请输入"
+                            android:lineHeight="@dimen/dp16"
+                            android:singleLine="true"
+                            android:textColor="@color/a434448"
+                            android:textColorHint="@color/color_A0A3AF"
+                            android:textSize="@dimen/sp_14" />
+                    </LinearLayout>
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="0.5dp"
+                        android:layout_marginLeft="@dimen/dp16"
+                        android:layout_marginRight="@dimen/dp16"
+                        android:background="@color/divider" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tv_submit"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp50"
+                    android:layout_marginLeft="@dimen/dp16"
+                    android:layout_marginTop="@dimen/dp24"
+                    android:layout_marginRight="@dimen/dp16"
+                    android:background="@drawable/shape_8060bdff"
+                    android:gravity="center"
+                    android:lineHeight="@dimen/dp22"
+                    android:text="确认"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/sp_18" />
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/bottom_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="68dp"
+        android:layout_marginBottom="16dp"
+        android:background="@color/transparent" />
+</RelativeLayout>

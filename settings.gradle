@@ -1,0 +1,13 @@
+include ':app', ':mvp-common', ':mvp-rx', ':picture_library', ':ucrop', ':lm_banner_library', ':banner', ':citypicker', ':flycotablayout_lib', ':scrolllayout',
+        ':channel_lib', ':zbarlibary', ':libzxing'
+include ':xrichtext'
+
+include ':AliyunVideoCommon'
+include ':AlivcMedia'
+include ':AliyunSVideoBase'
+include ':AliyunFileDownLoader'
+include ':AliyunSvideoMusic'
+include ':AliyunRecorder:record'
+include ':AliyunCrop:crop'
+include ':AliyunEditor'
+include ':AlivcLittleVideo'

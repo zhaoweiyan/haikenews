@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="148dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_item_haike_recommend_media"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <com.lcworld.haiwainet.framework.widget.CircleImageView
+        android:id="@+id/civ_avatar"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="@dimen/dimen_15"
+        android:src="@mipmap/defalut_avatar" />
+
+    <TextView
+        android:id="@+id/tv_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_15"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:text="人民网"
+        android:paddingLeft="@dimen/dimen_8"
+        android:paddingRight="@dimen/dimen_8"
+        android:gravity="center_horizontal"
+        android:textColor="@color/font_norm_black"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/tv_des"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_6"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:lines="2"
+        android:paddingLeft="8dp"
+        android:paddingRight="8dp"
+        android:text=""
+        android:textColor="@color/color_A0A3AF"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/tv_attention"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/dimen_16"
+        android:layout_marginTop="@dimen/dimen_12"
+        android:text="+ 关注"
+        android:textSize="14sp" />
+</LinearLayout>

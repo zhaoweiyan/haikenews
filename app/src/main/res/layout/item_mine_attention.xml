@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <View
+        android:id="@+id/line"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dimen_1px"
+        android:layout_marginLeft="@dimen/dimen_15"
+        android:layout_marginRight="@dimen/dimen_15"
+        android:background="@color/divider" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingBottom="@dimen/dimen_14"
+        android:paddingLeft="@dimen/space_screen"
+        android:paddingRight="@dimen/space_screen"
+        android:paddingTop="@dimen/dimen_14">
+
+        <RelativeLayout
+            android:layout_width="@dimen/avatar_46"
+            android:layout_height="@dimen/avatar_46">
+
+            <com.lcworld.haiwainet.framework.widget.CircleImageView
+                android:id="@+id/civ"
+                android:layout_width="46dp"
+                android:layout_height="46dp"
+                android:src="@mipmap/defalut_avatar" />
+
+            <ImageView
+                android:layout_width="@dimen/avatar_46"
+                android:layout_height="@dimen/avatar_46"
+                android:src="@drawable/shape_attion_circle" />
+        </RelativeLayout>
+        <!--android:layout_marginRight="@dimen/dimen_10"-->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginLeft="@dimen/dimen_10"
+            android:layout_marginRight="@dimen/dimen_10"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tv_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginRight="@dimen/dimen_5"
+                    android:text=""
+                    android:textColor="#202437"
+                    android:textSize="@dimen/font_l" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_weight="1" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tv_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dimen_4"
+                android:ellipsize="end"
+                android:maxLines="2"
+                android:text=""
+                android:textColor="@color/color_A0A3AF"
+                android:textSize="14sp" />
+
+            <LinearLayout
+                android:id="@+id/ll_address"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tv_address"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:scrollHorizontally="true"
+                    android:singleLine="true"
+                    android:text=""
+                    android:textColor="@color/color_A0A3AF"
+                    android:textSize="@dimen/font_s" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_state"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:background="@drawable/bg_attention"
+            android:gravity="center_vertical"
+            android:text="@string/attention"
+            android:textAlignment="center"
+            android:textColor="@color/color_A0A3AF"
+            android:textSize="@dimen/font_norm" />
+
+
+    </LinearLayout>
+
+</LinearLayout>

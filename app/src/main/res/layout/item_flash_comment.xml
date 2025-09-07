@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/lin_root"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginRight="@dimen/dp8"
+    android:background="@drawable/bg_979797_raduis20"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:paddingLeft="@dimen/dp6"
+    android:paddingTop="@dimen/dp3"
+    android:paddingRight="@dimen/dp6"
+    android:paddingBottom="@dimen/dp3">
+
+    <com.lcworld.haiwainet.framework.widget.BoldTextView
+        android:id="@+id/tv_splash"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:text="aaaaaaaaaaaaa"
+        android:textColor="@color/a19191B"
+        android:textSize="@dimen/sp_13" />
+</LinearLayout>

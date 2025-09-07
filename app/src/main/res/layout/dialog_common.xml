@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/dp52"
+    android:layout_marginRight="@dimen/dp52"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/dialogRoot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvDialogTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp22"
+                android:layout_marginRight="@dimen/dp22"
+                android:gravity="center"
+                android:lineHeight="@dimen/dp22"
+                android:paddingTop="@dimen/dp10"
+                android:paddingBottom="@dimen/dp10"
+                android:text="附件为"
+                android:textColor="@color/a111010"
+                android:textSize="@dimen/sp_16" />
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvDialogSubTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp22"
+                android:layout_marginTop="@dimen/dp4"
+                android:layout_marginRight="@dimen/dp22"
+                android:layout_marginBottom="@dimen/dp4"
+                android:lineHeight="@dimen/dp16"
+                android:text="欧acdscds维"
+                android:textColor="@color/color_8D8E91"
+                android:textSize="@dimen/sp_14"
+                android:visibility="visible" />
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvDialogDesc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp22"
+                android:layout_marginTop="@dimen/dp4"
+                android:layout_marginRight="@dimen/dp22"
+                android:gravity="center"
+                android:lineHeight="@dimen/dp16"
+                android:text=""
+                android:textColor="@color/color_8D8E91"
+                android:textSize="@dimen/sp_14" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/px_1"
+            android:background="@color/divider" />
+
+        <LinearLayout
+            android:id="@+id/llBottomBtn"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp49"
+            android:orientation="horizontal">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvDialogLeftBtn"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:lineHeight="@dimen/dp21"
+                android:text="取消"
+                android:textColor="@color/color_A0A3AF"
+                android:textSize="@dimen/sp_17" />
+
+            <View
+                android:id="@+id/viewDivider"
+                android:layout_width="@dimen/px_1"
+                android:layout_height="match_parent"
+                android:background="@color/divider" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvDialogRightBtn"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:lineHeight="@dimen/dp21"
+                android:text="确定"
+                android:textColor="@color/a44A8FE"
+                android:textSize="@dimen/sp_17" />
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <View
+        android:id="@+id/view_day_night"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/dialogRoot"
+        android:layout_alignBottom="@+id/dialogRoot"
+        android:background="@color/day_night" />
+</RelativeLayout>

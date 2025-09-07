@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--
+        android:enabled  shortcut是否可用
+        android:icon  快捷图标
+        android:shortcutId  快捷方式唯一的id
+        android:shortcutShortLabel  短名称
+        android:shortcutLongLabel  这里是配置的长名称, launcher会优先选择长名称显示，显示不下会选择短名称
+
+        android:action    android.intent.action.VIEW
+        android:targetClass  要跳转到哪个目标类
+        android:targetPackage  指定一个目标应用的包名
+        categories  android.shortcut.conversation
+
+        手机会自动屏蔽图标周边的纯色，所以设计的是周边纯色值，当深色模式时，纯色会出现
+    -->
+
+
+    <!--    20240910-vivo开发人员告知，vivo快捷方式失效的原因：长按应用-应用信息-权限-单项权限设置-后台弹出界面-->
+
+    <shortcut
+        android:enabled="true"
+        android:icon="@mipmap/shortcut_haike"
+        android:shortcutId="HaikeHao"
+        android:shortcutShortLabel="@string/haikehao">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.lcworld.haiwainet.ui.main.MainActivity"
+            android:targetPackage="com.lcworld.haiwainet">
+            <extra
+                android:name="shortcutId"
+                android:value="HaikeHao" />
+        </intent>
+        <categories android:name="android.shortcut.conversation" />
+        <capability-binding android:key="actions.intent.CREATE_MESSAGE" />
+    </shortcut>
+
+    <shortcut
+        android:enabled="true"
+        android:icon="@mipmap/shortcut_flash"
+        android:shortcutId="Flash"
+        android:shortcutShortLabel="@string/flash">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.lcworld.haiwainet.ui.main.MainActivity"
+            android:targetPackage="com.lcworld.haiwainet">
+            <extra
+                android:name="shortcutId"
+                android:value="Flash" />
+        </intent>
+        <categories android:name="android.shortcut.conversation" />
+        <capability-binding android:key="actions.intent.CREATE_MESSAGE" />
+    </shortcut>
+    <!--
+        APP快捷图标发送数据、获取数据的两种方式，
+        一个是 <extra
+        android:name="shortcutId"
+        android:value="HaiCircle" />
+        使用 intent.getStringExtra("shortcutId");接收
+        一个是  android:data="myapp://example.com/path?key1=value1"
+        使用data.getQueryParameter("key1");接收
+        -->
+    <shortcut
+        android:enabled="true"
+        android:icon="@mipmap/shortcut_haicircle"
+        android:shortcutId="HaiCircle"
+        android:shortcutShortLabel="@string/haicircle">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="myapp://example.com/path?key1=value1"
+            android:targetClass="com.lcworld.haiwainet.ui.main.MainActivity"
+            android:targetPackage="com.lcworld.haiwainet">
+            <extra
+                android:name="shortcutId"
+                android:value="HaiCircle" />
+        </intent>
+        <categories android:name="android.shortcut.conversation" />
+        <capability-binding android:key="actions.intent.CREATE_MESSAGE" />
+    </shortcut>
+</shortcuts>

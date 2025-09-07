@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:zhy="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ll_comment_title"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="vertical">
+
+
+        <com.zhy.view.flowlayout.TagFlowLayout
+            android:id="@+id/id_flowlayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp4"
+            android:layout_marginTop="@dimen/dp14"
+            android:layout_marginRight="@dimen/dp16"
+            zhy:max_select="1" />
+
+    <LinearLayout
+        android:id="@+id/ll_statement"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="@dimen/dp24"
+        android:layout_marginRight="20dp"
+        android:background="@drawable/shadow_2"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dimen_21"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <View
+                android:layout_width="50dp"
+                android:layout_height="0.5dp"
+                android:background="#A1A3AF" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dimen_8"
+                android:layout_marginRight="@dimen/dimen_8"
+                android:text="特别声明"
+                android:textColor="@color/color_797E8B"
+                android:textSize="@dimen/sp_12" />
+
+            <View
+                android:layout_width="50dp"
+                android:layout_height="0.5dp"
+                android:background="#A1A3AF" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_statement"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dimen_32"
+            android:layout_marginTop="@dimen/dimen_8"
+            android:layout_marginRight="@dimen/dimen_32"
+            android:layout_marginBottom="@dimen/dp20"
+            android:text="本文为海客新闻客户端“海客号”"
+            android:textColor="@color/color_797E8B"
+            android:textSize="@dimen/sp_12" />
+    </LinearLayout>
+
+    <include layout="@layout/layout_share_praise" />
+</LinearLayout>

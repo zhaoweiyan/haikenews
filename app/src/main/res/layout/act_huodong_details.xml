@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:background="#f6f7fb"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+<com.lcworld.haiwainet.framework.widget.TitleBarView
+    app:leftImage="@mipmap/return_back"
+    app:name="活动通知"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+</com.lcworld.haiwainet.framework.widget.TitleBarView>
+    <LinearLayout
+        android:layout_marginTop="20dp"
+        android:orientation="vertical"
+        android:paddingLeft="20dp"
+        android:paddingRight="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <TextView
+            android:id="@+id/tv_content"
+            android:textColor="#515666"
+            android:textSize="16sp"
+            tools:text="本次活动雨撒娇，方式咖哩鸡饭咖哩鸡饭饭撒进来了。两位撒点点滴滴儿打死我的点点滴滴青蛙啊！啊呃绥芬河市放假啊上飞机啊是繁花似锦开发刷卡机反抗撒娇 呃就会拜拜了风…"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+
+        <LinearLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#F6F7FB"
+            android:orientation="horizontal"
+            android:layout_marginTop="20dp"
+            android:padding="4dp"
+            android:visibility="visible">
+
+            <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+                android:id="@+id/iv_news_imag"
+                android:layout_width="68dp"
+                android:layout_height="68dp"
+                app:roundHeight="@dimen/dimen_2"
+                app:roundWidth="@dimen/dimen_2"
+                android:scaleType="centerCrop" />
+
+            <TextView
+                android:id="@+id/tv_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginLeft="12dp"
+                android:layout_marginRight="12dp"
+                tools:text="发生的范德萨范德快把斑斑驳驳萨范德萨光。"
+                android:textColor="#202437"
+                android:textSize="14sp" />
+
+
+
+        </LinearLayout>
+        <TextView
+            android:id="@+id/tv_time"
+            tools:text="14:22"
+            android:textColor="#A0A3AF"
+            android:textSize="12sp"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+    </LinearLayout>
+
+
+
+</LinearLayout>

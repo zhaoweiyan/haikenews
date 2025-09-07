@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "964992484864",
+    "firebase_url": "https://haikenews-6d71d.firebaseio.com",
+    "project_id": "haikenews-6d71d",
+    "storage_bucket": "haikenews-6d71d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:964992484864:android:006afcb1ee418d53ba3ae5",
+        "android_client_info": {
+          "package_name": "com.lcworld.haiwainet"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "964992484864-noptjh62s9at1aea8uo136750hhb4sb7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSVII_Pcy9c_fRzOsgnzDdSM6BUNBngA0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "964992484864-noptjh62s9at1aea8uo136750hhb4sb7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/lins_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_item_news"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <include layout="@layout/include_divider_spacing" />
+
+    <include layout="@layout/include_divider_line" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <CheckBox
+            android:id="@+id/cb_edit"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/checkbox_favorite_selector"
+            android:button="@null"
+            android:visibility="gone"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <LinearLayout
+            android:id="@+id/ll_common"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_item_news"
+            android:orientation="vertical"
+            android:paddingLeft="@dimen/dimen_16"
+            android:paddingRight="@dimen/dimen_16"
+            android:paddingBottom="12dp"
+            app:layout_constraintStart_toEndOf="@id/cb_edit"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:id="@+id/tv_specialname"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:ellipsize="end"
+                android:maxLines="2"
+                android:textStyle="bold"
+                android:text="专题专题"
+                android:textColor="#19191B"
+                android:textSize="18sp"
+                android:visibility="visible" />
+
+            <include layout="@layout/include_top_function" />
+
+            <LinearLayout
+                android:id="@+id/lins_news"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal">
+
+                <RelativeLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginRight="12dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tv_title"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:ellipsize="end"
+                        android:lineSpacingMultiplier="1.1"
+                        android:maxLines="3"
+                        android:text="fwegwefwe"
+                        android:textColor="#19191B"
+                        android:textSize="@dimen/font_xl" />
+
+                    <LinearLayout
+                        android:id="@+id/rl_label"
+                        android:layout_width="match_parent"
+                        android:layout_height="16dp"
+                        android:layout_alignParentBottom="true"
+                        android:gravity="center_vertical">
+
+                        <RelativeLayout
+                            android:id="@+id/rl_video_lable"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/tv_origin_shade"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="海外网海外网海外网海外网海外网海外网海外网海外网海外网"
+                                android:textColor="@color/color_A0A3AF"
+                                android:textSize="@dimen/sp_12"
+                                android:visibility="visible" />
+
+                            <RelativeLayout
+                                android:id="@+id/rl_width"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:gravity="left|center_vertical"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:id="@+id/tv_date"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_alignParentRight="true"
+                                    android:layout_centerVertical="true"
+                                    android:background="@color/white"
+                                    android:gravity="center_vertical"
+                                    android:letterSpacing="0"
+                                    android:text="·2012-03-04"
+                                    android:textColor="@color/color_A0A3AF"
+                                    android:textSize="@dimen/sp_12"
+                                    android:visibility="visible" />
+
+                                <TextView
+                                    android:id="@+id/tv_video_origin"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_toLeftOf="@+id/tv_date"
+                                    android:text="海外网海外网海外网海外网海外网海外网海外网海外网海外网"
+                                    android:textColor="@color/color_A0A3AF"
+                                    android:textSize="@dimen/font_s"
+                                    android:visibility="invisible" />
+
+                                <ImageView
+                                    android:id="@+id/image_shade"
+                                    android:layout_width="@dimen/dp12"
+                                    android:layout_height="@dimen/dp16"
+                                    android:layout_toLeftOf="@+id/tv_date"
+                                    android:background="@drawable/shape_gradient_write"
+                                    android:visibility="visible" />
+                            </RelativeLayout>
+                        </RelativeLayout>
+
+                        <LinearLayout
+                            android:id="@+id/lin_unvideo_lable"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:visibility="gone">
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center_vertical"
+                                android:orientation="horizontal">
+
+                                <ImageView
+                                    android:id="@+id/iv_Message"
+                                    android:layout_width="@dimen/dimen_30"
+                                    android:layout_height="@dimen/dimen_16"
+                                    android:layout_marginRight="@dimen/dimen_8"
+                                    android:src="@mipmap/label_newsflash"
+                                    android:visibility="gone" />
+
+                                <TextView
+                                    android:id="@+id/tv_near"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="附近"
+                                    android:textColor="@color/color_A0A3AF"
+                                    android:textSize="@dimen/font_s"
+                                    android:visibility="gone" />
+
+                                <TextView
+                                    android:id="@+id/tv_origin"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="center_vertical"
+                                    android:layout_weight="1"
+                                    android:ellipsize="marquee"
+                                    android:marqueeRepeatLimit="marquee_forever"
+                                    android:scrollHorizontally="true"
+                                    android:singleLine="true"
+                                    android:textColor="@color/color_A0A3AF"
+                                    android:textSize="@dimen/font_s"
+                                    android:visibility="gone" />
+
+                                <TextView
+                                    android:id="@+id/tv_just"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="刚刚"
+                                    android:textColor="@color/color_A0A3AF"
+                                    android:textSize="@dimen/font_s"
+                                    android:visibility="gone" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <ImageView
+                            android:id="@+id/iv_more"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_alignParentRight="true"
+                            android:layout_marginLeft="@dimen/dp8"
+                            android:layout_marginRight="-2dp"
+                            android:src="@mipmap/icon_more_gray" />
+                    </LinearLayout>
+                </RelativeLayout>
+
+                <FrameLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+
+                    <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+                        android:id="@+id/iv_icon"
+                        android:layout_width="111dp"
+                        android:layout_height="83dp"
+                        android:scaleType="centerCrop"
+                        android:src="@color/red"
+                        app:roundHeight="@dimen/dimen_2"
+                        app:roundWidth="@dimen/dimen_2" />
+
+                    <TextView
+                        android:id="@+id/tv_img_count"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="bottom|right"
+                        android:layout_marginRight="8dp"
+                        android:layout_marginBottom="8dp"
+                        android:background="@drawable/longpic_shape"
+                        android:gravity="center"
+                        android:includeFontPadding="false"
+                        android:paddingLeft="5dp"
+                        android:paddingTop="4dp"
+                        android:paddingRight="5dp"
+                        android:paddingBottom="4dp"
+                        android:text="共9张"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/font_xs_12"
+                        android:visibility="gone" />
+
+                    <LinearLayout
+                        android:id="@+id/lins_play_lenght"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="bottom|right"
+                        android:layout_marginRight="8dp"
+                        android:layout_marginBottom="8dp"
+                        android:background="@drawable/longpic_shape"
+                        android:gravity="center"
+                        android:includeFontPadding="false"
+                        android:orientation="horizontal"
+                        android:paddingLeft="1dp"
+                        android:paddingTop="2dp"
+                        android:paddingRight="4dp"
+                        android:paddingBottom="2dp"
+                        android:visibility="gone">
+
+                        <ImageView
+                            android:layout_width="@dimen/dp12"
+                            android:layout_height="@dimen/dp12"
+                            android:src="@mipmap/video_bofang" />
+
+                        <TextView
+                            android:id="@+id/tv_play_lenght"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="01:02"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/sp_12" />
+
+                    </LinearLayout>
+                </FrameLayout>
+            </LinearLayout>
+
+            <include layout="@layout/include_news_bottom_tips" />
+
+            <include layout="@layout/include_relation_refresh" />
+
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <include layout="@layout/include_dynamic_bottom" />
+</LinearLayout>

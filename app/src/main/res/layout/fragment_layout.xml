@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--阴影占10dp，所以内部padding间距需要加大，外部间距需要缩小
+这里的padding值不作数，在代码里动态设置padding
+-->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/ll_linear"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/shadow_d8d8d8_radus39"
+    android:orientation="vertical"
+    android:paddingLeft="@dimen/dp12"
+    android:paddingTop="@dimen/dp24"
+    android:paddingRight="@dimen/dp12"
+    android:paddingBottom="@dimen/dp4">
+
+    <ImageView
+        android:id="@+id/iv_img"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_centerInParent="true"
+        android:background="@color/white"
+        android:scaleType="fitCenter" />
+
+
+</RelativeLayout>

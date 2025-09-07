@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/white">
+
+    <com.lcworld.haiwainet.framework.widget.smartrefreash.CustomSmartRefreshLayout
+        android:id="@+id/smart_refresh_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        >
+
+        <com.lcworld.haiwainet.framework.widget.smartrefreash.CustomRefreshHeader
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_marginTop="-5dp"
+            android:id="@+id/rv_discover"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:overScrollMode="never" />
+        <com.lcworld.haiwainet.framework.widget.smartrefreash.CustomLoadMoreFooter
+            android:layout_width="match_parent"
+            app:srlDrawableProgress="@drawable/anim_pull_loading"
+            android:layout_height="wrap_content" />
+    </com.lcworld.haiwainet.framework.widget.smartrefreash.CustomSmartRefreshLayout>
+</RelativeLayout>
+
+
+
+
+

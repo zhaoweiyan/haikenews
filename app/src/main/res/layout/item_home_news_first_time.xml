@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/white"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:id="@+id/rel_first_time"
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        android:background="@drawable/shape_3393d9ff_33d8d8d8">
+
+        <ImageView
+            android:id="@+id/img_seven_twenty_four"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentBottom="true"
+            android:src="@mipmap/icon_seven_twenty_four" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/lins_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:paddingLeft="@dimen/dimen_16">
+
+                <ImageView
+                    android:id="@+id/iv_first_time"
+                    android:layout_width="@dimen/dp38"
+                    android:layout_height="@dimen/dimen_34"
+                    android:src="@mipmap/dysj" />
+            </LinearLayout>
+
+
+            <RelativeLayout
+                android:gravity="center_vertical"
+                android:layout_gravity="center_vertical"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="@dimen/dimen_10"
+                >
+                <com.lcworld.haiwainet.ui.main.view.EllipsizeText
+                    android:id="@+id/tv_title"
+                    android:gravity="center_vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="@dimen/dp1"
+                    android:layout_marginRight="@dimen/dimen_14"
+                    android:lineHeight="@dimen/dimen_18"
+                    android:lineSpacingExtra="@dimen/dimen_2"
+                    tools:text="            韩正出席北韩正出席北京检查好看冬奥韩正出席北京检查好看刻录机撒娇菜市场买"
+                    android:textColor="@color/a19191B"
+                    android:textSize="14sp" />
+
+<!--                <TextView-->
+<!--                    android:id="@+id/tv_time"-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:layout_alignTop="@+id/tv_title"-->
+<!--                    android:text="09:16"-->
+<!--                    android:includeFontPadding="false"-->
+<!--                    android:textColor="@color/color_98989C"-->
+<!--                    android:textSize="@dimen/sp_16" />-->
+            </RelativeLayout>
+
+        </LinearLayout>
+    </RelativeLayout>
+
+</LinearLayout>

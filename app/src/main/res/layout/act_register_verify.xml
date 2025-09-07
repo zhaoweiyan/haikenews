@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/ll_main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/page_base"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+    <FrameLayout
+        android:id="@+id/verify_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/iv_back"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingLeft="@dimen/dimen_15"
+            android:paddingTop="@dimen/dimen_10"
+            android:paddingRight="@dimen/dimen_15"
+            android:paddingBottom="@dimen/dimen_10"
+            android:src="@mipmap/titlebar_back" />
+
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="@dimen/dimen_30"
+            android:textColor="@color/font_norm_black"
+            android:textSize="@dimen/font_xxl" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/titlebar_view"
+            android:layout_marginTop="@dimen/dimen_10"
+            android:orientation="vertical"
+            android:paddingLeft="@dimen/dimen_30"
+            android:paddingRight="@dimen/dimen_30">
+
+
+            <LinearLayout
+                android:id="@+id/ll_country"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dimen_45"
+                android:layout_marginTop="@dimen/dp20"
+                android:background="@drawable/bg_login_gray_frame"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="65dp"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginLeft="@dimen/dp20"
+                    android:gravity="left|center"
+                    android:text="@string/login_country"
+                    android:textColor="@color/font_norm_black"
+                    android:textSize="@dimen/font_norm" />
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/dimen_15"
+                    android:layout_marginTop="@dimen/dimen_10"
+                    android:layout_marginBottom="@dimen/dimen_10"
+                    android:background="@color/divider" />
+
+                <TextView
+                    android:id="@+id/login_country"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dimen_45"
+                    android:background="@null"
+                    android:drawablePadding="5dp"
+                    android:gravity="center_vertical"
+                    android:paddingLeft="@dimen/dimen_15"
+                    android:paddingTop="@dimen/dimen_10"
+                    android:paddingRight="@dimen/dimen_15"
+                    android:paddingBottom="@dimen/dimen_10"
+                    android:text="@string/login_china"
+                    android:singleLine="true"
+                    android:ellipsize="end"
+                    android:textColor="@color/color_A0A3AF"
+                    android:textCursorDrawable="@drawable/shape_cursor"
+                    android:textSize="@dimen/font_norm" />
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:id="@+id/ll_name"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dimen_45"
+                android:layout_marginTop="@dimen/dp20"
+                android:layout_marginBottom="@dimen/dimen_10"
+                android:background="@drawable/bg_login_gray_frame"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginLeft="@dimen/dp20"
+                    android:gravity="left|center"
+                    android:text="+"
+                    android:textColor="@color/font_norm_black"
+                    android:textSize="@dimen/font_norm" />
+
+                <TextView
+                    android:id="@+id/login_countrycode"
+                    android:layout_width="65dp"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:gravity="left|center"
+                    android:text="@string/login_chinacode"
+                    android:textColor="@color/font_norm_black"
+                    android:textSize="@dimen/font_norm" />
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/dimen_15"
+                    android:layout_marginTop="@dimen/dimen_10"
+                    android:layout_marginBottom="@dimen/dimen_10"
+                    android:background="@color/divider" />
+
+                <EditText
+                    android:id="@+id/et_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dimen_45"
+                    android:background="@null"
+                    android:drawablePadding="5dp"
+                    android:hint="@string/login_name"
+                    android:inputType="number"
+                    android:paddingLeft="@dimen/dimen_15"
+                    android:paddingTop="@dimen/dimen_10"
+                    android:paddingRight="@dimen/dimen_15"
+                    android:paddingBottom="@dimen/dimen_10"
+                    android:textColor="@color/color_A0A3AF"
+                    android:textColorHint="@color/login_hint_color"
+                    android:textCursorDrawable="@drawable/shape_cursor"
+                    android:textSize="@dimen/font_norm" />
+
+            </LinearLayout>
+
+
+            <TextView
+                android:id="@+id/tv_error"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp20"
+                android:layout_marginTop="@dimen/dimen_10"
+                android:text="@string/login_phone_error"
+                android:textColor="#ff0000"
+                android:textSize="@dimen/font_s"
+                android:visibility="invisible" />
+
+            <Button
+                android:id="@+id/bt_next"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dimen_45"
+                android:layout_marginTop="@dimen/dimen_10"
+                android:background="@drawable/shape_blue_btn"
+                android:gravity="center"
+                android:text="@string/next"
+                android:textColor="@color/white"
+                android:textSize="@dimen/font_xl" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/dimen_15"
+                android:gravity="center">
+
+                <ImageView
+                    android:id="@+id/iv_agreement"
+                    android:layout_width="@dimen/dimen_12"
+                    android:layout_height="@dimen/dimen_12"
+                    android:src="@drawable/bg_agreement" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/dimen_5"
+                    android:layout_marginLeft="@dimen/dimen_5"
+                    android:text="@string/read_agreement"
+                    android:textSize="@dimen/font_s" />
+
+                <TextView
+                    android:id="@+id/tv_protocol"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="“海客新闻客户端用户协议”"
+                    android:textColor="@color/blue"
+                    android:textSize="@dimen/font_s" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tv_existing"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="@dimen/dp20"
+                android:layout_marginBottom="20dp"
+                android:text="@string/login_existing_account"
+                android:textColor="@color/font_norm_black"
+                android:textSize="@dimen/font_norm" />
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/bottom_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="68dp"
+        android:layout_marginBottom="16dp"
+        android:background="@color/transparent" />
+</LinearLayout>

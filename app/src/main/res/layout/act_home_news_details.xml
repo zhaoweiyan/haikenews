@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/act_home_news_details"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/page_base"
+    android:fitsSystemWindows="true">
+
+    <include layout="@layout/layout_news_comment_title" />
+    <!--    android:transitionGroup="true"  Unable to create layer for MyWebView-->
+    <com.lcworld.haiwainet.ui.home.view.ObservableScrollView
+        android:id="@+id/sv_news_details"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/ll_bottom_comment_newsdetail"
+        android:layout_below="@+id/rel_title"
+        android:transitionGroup="true"
+        android:visibility="visible">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <com.lcworld.haiwainet.ui.comment.CExpandableListView
+                android:id="@+id/cel_comment"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:divider="@null"
+                android:listSelector="@android:color/transparent"
+                android:overScrollMode="never"
+                android:scrollbars="none"
+                android:transitionGroup="true" />
+
+            <LinearLayout
+                android:id="@+id/ll_no_comment"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_above="@+id/ll_bottom_comment_newsdetail"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:paddingTop="64dp"
+                android:paddingBottom="51dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:text="暂无评论，快抢沙发吧~"
+                    android:textColor="@color/color_C5C8D1"
+                    android:textSize="@dimen/dimen_16" />
+
+                <TextView
+                    android:id="@+id/tv_publish_comment"
+                    android:layout_width="92dp"
+                    android:layout_height="36dp"
+                    android:layout_marginTop="20dp"
+                    android:background="@drawable/bg_round_corner_light_gray"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:text="抢沙发"
+                    android:textColor="@color/color_4A7EB0"
+                    android:textSize="14dp" />
+            </LinearLayout>
+        </LinearLayout>
+
+    </com.lcworld.haiwainet.ui.home.view.ObservableScrollView>
+    <!--底部信息-->
+    <include layout="@layout/news_bottom_comment" />
+
+    <LinearLayout
+        android:id="@+id/lin_loading"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white"
+        android:gravity="center">
+
+        <ImageView
+            android:id="@+id/img_loading"
+            android:layout_width="216dp"
+            android:layout_height="54dp"
+            android:layout_marginBottom="@dimen/dp56"
+            android:scaleType="centerCrop" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/img_broke"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/ll_bottom_comment_newsdetail"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="@dimen/dimen_6"
+        android:padding="10dp"
+        android:src="@drawable/icon_broke"
+        android:visibility="gone" />
+
+    <FrameLayout
+        android:id="@+id/bottom_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="68dp"
+        android:layout_marginBottom="16dp"
+        android:background="@color/transparent" />
+</RelativeLayout>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#ffffff"
+        android:orientation="vertical">
+
+        <include layout="@layout/include_message_item" />
+
+        <TextView
+            android:id="@+id/tv_content"
+
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="68dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginRight="26dp"
+            android:text="本次活动雨撒娇方式咖哩鸡饭咖哩鸡饭饭撒进来了两位撒点点滴滴儿打死我的点点滴滴青蛙啊啊呃呃就会拜拜了风…"
+            android:textColor="#515666"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tv_more"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="68dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:text="全文 >"
+            android:textColor="#3B7FC1"
+            android:textSize="16sp" />
+
+        <View
+            android:id="@+id/spacing"
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:background="#f6f7fb" />
+
+    </LinearLayout>
+
+</RelativeLayout>

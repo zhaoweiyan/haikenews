@@ -1,0 +1,31 @@
+<resources>
+    <!-- Default screen margins, per the Android Design guidelines. -->
+    <dimen name="statusbar_view_height">18dp</dimen>
+    <dimen name="dimen_400">400dp</dimen>
+    <dimen name="dp78">78dp</dimen>
+    <dimen name="dp104">104dp</dimen>
+    <dimen name="dp23">23dp</dimen>
+    <dimen name="sp_24">24sp</dimen>
+    <dimen name="dp68">68dp</dimen>
+    <dimen name="dp188">188dp</dimen>
+    <dimen name="sp_15">15sp</dimen>
+    <dimen name="dp120">120dp</dimen>
+    <dimen name="dp250">250dp</dimen>
+    <dimen name="dp70">70dp</dimen>
+    <dimen name="dp155">155dp</dimen>
+    <dimen name="dp87">87dp</dimen>
+    <dimen name="dp128">128dp</dimen>
+    <dimen name="dimen_143">143dp</dimen>
+    <dimen name="dp156">156dp</dimen>
+    <dimen name="dp64">64dp</dimen>
+    <dimen name="dp94">94dp</dimen>
+    <dimen name="dp42">42dp</dimen>
+    <dimen name="sp13">13sp</dimen>
+    <dimen name="dp212">212dp</dimen>
+    <dimen name="dp109">109dp</dimen>
+    <dimen name="sp_14">14sp</dimen>
+    <dimen name="dp41">41dp</dimen>
+    <dimen name="dp260">260dp</dimen>
+    <dimen name="dp146">146dp</dimen>
+    <dimen name="dp221">221dp</dimen>
+</resources>

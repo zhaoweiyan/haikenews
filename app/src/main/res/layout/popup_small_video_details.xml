@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:zhy="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/lins_root"
+    android:background="@drawable/bg_detail_pop"
+    android:baselineAligned="false"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="@dimen/dimen_12"
+        android:paddingRight="@dimen/dp16"
+        android:paddingBottom="@dimen/dimen_12">
+
+        <TextView
+            android:id="@+id/tv_detail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="详情"
+            android:textColor="@color/a111010"
+            android:textSize="16sp" />
+
+        <ImageView
+            android:id="@+id/iv_small_video_details_close"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:src="@mipmap/guanbi_fabu" />
+    </RelativeLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"
+        android:background="@color/divider" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.lcworld.haiwainet.framework.widget.BottomCommentView
+            android:id="@+id/rl_bottom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true" />
+
+        <View
+            android:id="@+id/rl_line"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp30"
+            android:layout_above="@+id/rl_bottom"
+            android:background="@drawable/bg_shadow_bottom_comment"
+            android:visibility="visible" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_above="@+id/rl_bottom"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tv_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:lineHeight="@dimen/dp26"
+                    android:paddingLeft="@dimen/dp16"
+                    android:paddingTop="@dimen/dimen_14"
+                    android:paddingRight="@dimen/dp16"
+                    android:text="看看生活在极寒之地的猫头鹰，是如何猎捕食物的"
+                    android:textColor="@color/a19191B"
+                    android:textSize="@dimen/sp_20"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/dp16"
+                    android:layout_marginTop="@dimen/dp12"
+                    android:layout_marginRight="@dimen/dp16"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:id="@+id/tv_yuanchuang"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="@dimen/dp8"
+                        android:background="@drawable/bg_tv_round_yuanchuang"
+                        android:paddingLeft="@dimen/dp3"
+                        android:paddingTop="@dimen/dp2"
+                        android:paddingRight="@dimen/dp3"
+                        android:paddingBottom="@dimen/dp2"
+                        android:text="原创"
+                        android:textColor="@color/a8B8C8C"
+                        android:textSize="@dimen/sp12" />
+
+                    <TextView
+                        android:id="@+id/tv_source"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:singleLine="true"
+                        android:textColor="@color/a19191B_50"
+                        android:textSize="12sp"
+                        tools:text="海外网或时间" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tv_create_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/dp16"
+                    android:layout_marginTop="@dimen/dimen_5"
+                    android:layout_marginRight="@dimen/dp16"
+                    android:text="2023·5.5万次播放"
+                    android:textColor="@color/a19191B_50"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/tv_des"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/dp16"
+                    android:layout_marginTop="@dimen/dimen_10"
+                    android:layout_marginRight="@dimen/dp16"
+                    android:lineHeight="@dimen/dp22"
+                    android:text="当天干部们集中观看了，警示教育专题片主人公包括陶军锋、金晋哲、马光明、雷志强等严重违纪违法典型。观看结束，刘昌林现场宣布：火荣贵涉嫌严重违纪违法，接受纪律审查和监察调查。 "
+                    android:textColor="@color/a434448"
+                    android:textSize="@dimen/sp_16" />
+
+                <TextView
+                    android:id="@+id/tv_author"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/dimen_16"
+                    android:layout_marginTop="@dimen/dp16"
+                    android:layout_marginRight="@dimen/dimen_16"
+                    android:lineHeight="@dimen/dp17"
+                    android:text="责编"
+                    android:textColor="@color/color_A0A3AF"
+                    android:textSize="@dimen/dimen_13" />
+
+                <com.zhy.view.flowlayout.TagFlowLayout
+                    android:id="@+id/id_flowlayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/dp10"
+                    android:layout_marginTop="@dimen/dimen_12"
+                    android:layout_marginRight="@dimen/dp20"
+                    android:visibility="gone"
+                    zhy:max_select="1" />
+
+                <LinearLayout
+                    android:id="@+id/lins_circle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/dp16"
+                    android:layout_marginTop="@dimen/dp16"
+                    android:layout_marginRight="@dimen/dp16"
+                    android:background="@drawable/shape2_40_d8d8d8"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+                        android:id="@+id/circle_cover"
+                        android:layout_width="@dimen/dp20"
+                        android:layout_height="@dimen/dp20"
+                        android:layout_margin="@dimen/dp2"
+                        android:scaleType="centerCrop"
+                        android:src="@mipmap/ic_video_rectangle"
+                        zhy:roundHeight="@dimen/dp2"
+                        zhy:roundWidth="@dimen/dp2" />
+
+                    <TextView
+                        android:id="@+id/circle_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/dp8"
+                        android:layout_marginRight="@dimen/dp8"
+                        android:lineHeight="@dimen/dp17"
+                        android:text="加利福尼亚"
+                        android:textColor="@color/a797E8B"
+                        android:textSize="@dimen/sp_12" />
+
+                </LinearLayout>
+
+
+                <com.lcworld.haiwainet.framework.widget.mediainfoview.DialogMediaInfoView
+                    android:id="@+id/media_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/dp16"
+                    android:layout_marginTop="@dimen/dp20"
+                    android:layout_marginRight="@dimen/dp16"
+                    android:gravity="center_vertical" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dimen_60" />
+            </LinearLayout>
+        </ScrollView>
+    </RelativeLayout>
+</LinearLayout>

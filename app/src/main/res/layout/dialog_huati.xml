@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/shape_8_white_half">
+
+    <LinearLayout
+        android:id="@+id/lins_root"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <include layout="@layout/dialog_title" />
+
+        <include layout="@layout/dialog_search" />
+
+        <com.lcworld.haiwainet.framework.widget.smartrefreash.CustomSmartRefreshLayout
+            android:id="@+id/samrt_refresh"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white">
+
+            <com.lcworld.haiwainet.framework.widget.smartrefreash.CustomRefreshHeader
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/white" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/lv_huati"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/white"
+                    android:divider="@null"
+                    android:scrollbars="none" />
+
+                <TextView
+                    android:id="@+id/tv_no"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:text="没有关注用户"
+                    android:textColor="@color/color_A0A3AF"
+                    android:textSize="@dimen/sp_16"
+                    android:visibility="gone" />
+            </RelativeLayout>
+
+           <com.lcworld.haiwainet.framework.widget.smartrefreash.CustomLoadMoreFooter
+        android:layout_width="match_parent"
+        app:srlDrawableProgress="@drawable/anim_pull_loading"
+        android:layout_height="wrap_content" />
+
+        </com.lcworld.haiwainet.framework.widget.smartrefreash.CustomSmartRefreshLayout>
+    </LinearLayout>
+    <View
+        android:id="@+id/view_day_night"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/day_night"
+        />
+</RelativeLayout>

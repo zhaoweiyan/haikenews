@@ -1,0 +1,90 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/lin_fast"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_12_half_white"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:visibility="visible">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp52">
+
+        <ImageView
+            android:id="@+id/iv_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/dp19"
+            android:src="@mipmap/nav_button_close" />
+
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:lineHeight="@dimen/dp20"
+            android:text="@string/login_hint"
+            android:textColor="@color/a19191B"
+            android:textSize="@dimen/sp_16" />
+    </RelativeLayout>
+
+    <com.lcworld.haiwainet.framework.widget.CircleImageView
+        android:id="@+id/iv_avatar"
+        android:layout_width="@dimen/dp68"
+        android:layout_height="@dimen/dp68"
+        android:layout_marginTop="@dimen/dp8"
+        android:background="@mipmap/defalut_avatar" />
+
+    <TextView
+        android:id="@+id/tv_nickname"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp8"
+        android:lineHeight="@dimen/dp16"
+        android:text="驴得水的猪"
+        android:textColor="@color/a19191B"
+        android:textSize="@dimen/sp_18" />
+
+
+    <TextView
+        android:id="@+id/login_btn_fast"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp44"
+        android:layout_marginLeft="@dimen/dp26"
+        android:layout_marginTop="@dimen/dp24"
+        android:layout_marginRight="@dimen/dp26"
+        android:background="@drawable/shape_2_44a8fe"
+        android:gravity="center"
+        android:text="用此账号一键登录"
+        android:textColor="@color/white"
+        android:textSize="@dimen/sp_16" />
+
+    <TextView
+        android:id="@+id/tv_other_login"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp44"
+        android:layout_marginLeft="@dimen/dp26"
+        android:layout_marginTop="@dimen/dp8"
+        android:layout_marginRight="@dimen/dp26"
+        android:background="@drawable/shape_2_434448"
+        android:gravity="center"
+        android:text="其他账号登录"
+        android:textColor="@color/a434448"
+        android:textSize="@dimen/sp_16" />
+
+    <LinearLayout
+        android:id="@+id/lin_protocol"
+        android:layout_width="match_parent"
+        android:layout_marginTop="@dimen/dp26"
+        android:paddingTop="@dimen/dp4"
+        android:layout_marginBottom="@dimen/dp30"
+        android:gravity="center_horizontal"
+        android:layout_height="wrap_content">
+
+        <include layout="@layout/include_confirm_protocol" />
+    </LinearLayout>
+
+
+</LinearLayout>

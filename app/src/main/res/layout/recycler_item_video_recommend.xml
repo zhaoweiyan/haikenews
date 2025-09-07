@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent"
+    android:layout_marginLeft="16dp">
+
+    <com.lcworld.haiwainet.framework.widget.RoundAngleImageView
+        android:id="@+id/iv_content"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/abroad_back_country_c"
+        app:layout_constraintDimensionRatio="117:66"
+        app:roundHeight="2dp"
+        app:roundWidth="2dp" />
+
+    <com.lcworld.haiwainet.framework.widget.AutoProgress
+        android:id="@+id/progress"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_gravity="center"
+        app:layout_constraintBottom_toBottomOf="@+id/iv_content"
+        app:layout_constraintEnd_toEndOf="@+id/iv_content"
+        app:layout_constraintStart_toStartOf="@+id/iv_content"
+        app:layout_constraintTop_toTopOf="@+id/iv_content" />
+
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="176dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:text="韩"
+        android:textColor="@color/sd_overlay_color"
+        android:textSize="14sp"
+        app:layout_constraintStart_toEndOf="@+id/iv_content" />
+
+    <TextView
+        android:id="@+id/tv_time_length"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:text="28:30"
+        android:textColor="#A0A3AF"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/iv_content"
+        app:layout_constraintTop_toTopOf="@+id/tv_play" />
+
+    <TextView
+        android:id="@+id/tv_play"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_btn_now_play"
+        android:paddingLeft="6dp"
+        android:paddingTop="4dp"
+        android:paddingRight="6dp"
+        android:paddingBottom="4dp"
+        android:text="立即播放"
+        android:textColor="@color/white"
+        android:textSize="14sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

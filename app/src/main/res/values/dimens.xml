@@ -1,0 +1,255 @@
+<resources>
+    <!-- Default screen margins, per the Android Design guidelines. -->
+
+
+    <dimen name="font_xxxxl">24sp</dimen>
+    <dimen name="font_xxxl">22sp</dimen>
+    <dimen name="font_xxl">20sp</dimen>
+    <dimen name="font_xl">18sp</dimen>
+    <dimen name="font_l">16sp</dimen>
+
+    <dimen name="font_norm">14sp</dimen>
+    <dimen name="font_s">12sp</dimen>
+    <dimen name="font_xs">10sp</dimen>
+    <dimen name="font_xxs">8sp</dimen>
+    <dimen name="font_xxxs">6sp</dimen>
+    <dimen name="sp_16">16sp</dimen>
+    <!--10号字-->
+    <dimen name="font_xxs_10">10sp</dimen>
+
+    <!--12号字-->
+    <dimen name="font_xs_12">12sp</dimen>
+    <!--13号字-->
+    <dimen name="font_s_13">13sp</dimen>
+    <!--14号字-->
+    <dimen name="font_norm_14">14sp</dimen>
+    <!--16号字-->
+    <dimen name="font_l_16">16sp</dimen>
+    <!--18号字-->
+    <dimen name="font_xl_18">18sp</dimen>
+    <!--标题栏高度-->
+    <!--<dimen name="titlebar_height">45dp</dimen>-->
+    <dimen name="titlebar_height">44dp</dimen>
+    <!--标题栏高度-->
+    <dimen name="tab_height">44dp</dimen>
+    <!--主页底部高度-->
+    <dimen name="home_bottom_height">55dp</dimen>
+    <!--距离屏幕左右两边的间距-->
+    <dimen name="space_screen">16dp</dimen>
+    <!--类似提交完成确定登陆按钮的高度-->
+    <dimen name="btn_confirm">40dp</dimen>
+    <!--类似水平展示信息的高度-->
+    <dimen name="ll_content">45dp</dimen>
+    <!--标题下面的分割线-->
+    <dimen name="title_line">1dp</dimen>
+    <!--首页填充的状态栏布局-->
+    <dimen name="statusbar_view_height">0dp</dimen>
+
+    <dimen name="px_1">1px</dimen>
+    <dimen name="dimen_1px">1px</dimen>
+    <dimen name="dimen_1">1dp</dimen>
+    <dimen name="dimen_2">2dp</dimen>
+    <dimen name="dimen_3">3dp</dimen>
+    <dimen name="dimen_4">4dp</dimen>
+    <dimen name="dimen_5">5dp</dimen>
+    <dimen name="dimen_7">7dp</dimen>
+    <dimen name="dimen_8">8dp</dimen>
+    <dimen name="dimen_10">10dp</dimen>
+    <dimen name="dimen_11">11dp</dimen>
+    <dimen name="dimen_12">12dp</dimen>
+    <dimen name="dimen_13">13dp</dimen>
+    <dimen name="dimen_14">14dp</dimen>
+    <dimen name="dimen_15">15dp</dimen>
+    <dimen name="dimen_16">16dp</dimen>
+    <dimen name="dimen_17">17dp</dimen>
+    <dimen name="dimen_18">18dp</dimen>
+    <dimen name="dimen_19">19dp</dimen>
+    <dimen name="dimen_21">21dp</dimen>
+    <dimen name="dimen_25">25dp</dimen>
+    <dimen name="dimen_26">26dp</dimen>
+    <dimen name="dimen_27">27dp</dimen>
+    <dimen name="dimen_30">30dp</dimen>
+    <dimen name="dimen_32">32dp</dimen>
+    <dimen name="dimen_33">33dp</dimen>
+    <dimen name="dimen_35">35dp</dimen>
+    <dimen name="dimen_36">36dp</dimen>
+    <dimen name="dimen_39">39dp</dimen>
+    <dimen name="dimen_40">40dp</dimen>
+    <dimen name="dimen_45">45dp</dimen>
+    <dimen name="dimen_47">47dp</dimen>
+    <dimen name="dimen_56">56dp</dimen>
+    <dimen name="dimen_76">76dp</dimen>
+    <dimen name="dimen_50">50dp</dimen>
+    <dimen name="dimen_51">51dp</dimen>
+    <dimen name="dimen_55">55dp</dimen>
+    <dimen name="dimen_60">60dp</dimen>
+    <dimen name="dimen_70">70dp</dimen>
+    <dimen name="dimen_80">80dp</dimen>
+    <dimen name="dimen_84">84dp</dimen>
+    <dimen name="dimen_90">90dp</dimen>
+    <dimen name="dimen_91">91dp</dimen>
+    <dimen name="dimen_100">100dp</dimen>
+    <dimen name="dimen_110">110dp</dimen>
+    <dimen name="dimen_120">120dp</dimen>
+    <dimen name="dimen_130">130dp</dimen>
+    <dimen name="dimen_150">150dp</dimen>
+    <dimen name="dimen_160">160dp</dimen>
+    <dimen name="dimen_170">170dp</dimen>
+    <dimen name="dp200">200dp</dimen>
+    <dimen name="dimen_250">250dp</dimen>
+    <dimen name="dimen_300">300dp</dimen>
+    <!-- Default screen margins, per the Android Design guidelines. -->
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="activity_vertical_margin">16dp</dimen>
+    <dimen name="app_bar_height">250dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="text_margin">16dp</dimen>
+    <dimen name="special_banner_height">160dp</dimen>
+
+    <dimen name="bg_radius">3dp</dimen>
+    <!--头像宽高-->
+    <dimen name="avatar_46">46dp</dimen>
+    <dimen name="dimen_166">166dp</dimen>
+    <dimen name="dimen_34">34dp</dimen>
+    <dimen name="dimen_6">6dp</dimen>
+    <dimen name="dimen_44">44dp</dimen>
+    <dimen name="dimen_9">9dp</dimen>
+    <dimen name="dimen_28">28dp</dimen>
+    <dimen name="dimen_210">210dp</dimen>
+    <dimen name="dimen_22">22dp</dimen>
+    <dimen name="dimen_43">43dp</dimen>
+    <dimen name="dimen_66">66dp</dimen>
+    <dimen name="dimen_54">54dp</dimen>
+    <dimen name="dimen_93">93dp</dimen>
+    <dimen name="dimen_57">57dp</dimen>
+    <dimen name="dimen_52">52dp</dimen>
+    <dimen name="dimen_49">49dp</dimen>
+    <dimen name="dimen_24">24dp</dimen>
+    <dimen name="dimen_77">77dp</dimen>
+    <dimen name="dimen_42">42dp</dimen>
+    <dimen name="dimen_58">58dp</dimen>
+    <dimen name="dimen_181">181dp</dimen>
+    <dimen name="dimen_162">162dp</dimen>
+    <dimen name="dimen_69">69dp</dimen>
+    <dimen name="dimen_104">104dp</dimen>
+    <dimen name="dimen_140">140dp</dimen>
+    <dimen name="dimen_196">196dp</dimen>
+    <dimen name="dimen_230">230dp</dimen>
+    <dimen name="dimen_351">351dp</dimen>
+    <dimen name="dimen_83">83dp</dimen>
+    <dimen name="dimen_23">23dp</dimen>
+    <dimen name="dimen_48">48dp</dimen>
+    <dimen name="dimen_400">400dp</dimen>
+    <dimen name="sp_20">20sp</dimen>
+    <dimen name="sp_12">12sp</dimen>
+    <dimen name="dp168">168dp</dimen>
+    <dimen name="dp24">24dp</dimen>
+    <dimen name="dp8">8dp</dimen>
+    <dimen name="dp10">10dp</dimen>
+    <dimen name="dp16">16dp</dimen>
+    <dimen name="dp12">12dp</dimen>
+    <dimen name="dp30">30dp</dimen>
+    <dimen name="dp44">44dp</dimen>
+    <dimen name="dp6">6dp</dimen>
+    <dimen name="sp_18">18sp</dimen>
+    <dimen name="dp20">20dp</dimen>
+    <dimen name="sp_11">11sp</dimen>
+    <dimen name="dp4">4dp</dimen>
+    <dimen name="sp_13">13sp</dimen>
+    <dimen name="dp11">11dp</dimen>
+    <dimen name="dp2">2dp</dimen>
+    <dimen name="dp14">14dp</dimen>
+    <dimen name="dp23">23dp</dimen>
+    <dimen name="dp36">36dp</dimen>
+    <dimen name="dp26">26dp</dimen>
+    <dimen name="dp3">3dp</dimen>
+    <dimen name="dp32">32dp</dimen>
+    <dimen name="dp56">56dp</dimen>
+    <dimen name="dp40">40dp</dimen>
+    <dimen name="dp34">34dp</dimen>
+    <dimen name="dp29">29dp</dimen>
+    <dimen name="dp9">9dp</dimen>
+    <dimen name="dp28">28dp</dimen>
+    <dimen name="dp48">48dp</dimen>
+    <dimen name="dp35">35dp</dimen>
+    <dimen name="dp88">88dp</dimen>
+    <dimen name="dp60">60dp</dimen>
+    <dimen name="dp5">5dp</dimen>
+    <dimen name="dp46">46dp</dimen>
+    <dimen name="sp_22">22sp</dimen>
+    <dimen name="dp22">22dp</dimen>
+    <dimen name="dp72">72dp</dimen>
+    <dimen name="dp90">90dp</dimen>
+    <dimen name="dp50">50dp</dimen>
+    <dimen name="dp18">18dp</dimen>
+    <dimen name="dp131">131dp</dimen>
+    <dimen name="dp1">1dp</dimen>
+    <dimen name="dp62">62dp</dimen>
+    <dimen name="dp54">54dp</dimen>
+    <dimen name="sp_17">17sp</dimen>
+    <dimen name="dp39">39dp</dimen>
+    <dimen name="dp27">27dp</dimen>
+    <dimen name="dp17">17dp</dimen>
+    <dimen name="dp92">92dp</dimen>
+    <dimen name="dp49">49dp</dimen>
+    <dimen name="dp67">67dp</dimen>
+    <dimen name="dp210">200dp</dimen>
+    <dimen name="dp430">430dp</dimen>
+    <dimen name="dp7">7dp</dimen>
+    <dimen name="dp19">19dp</dimen>
+    <dimen name="dp100">100dp</dimen>
+    /************************悬浮按钮设置***************************/
+    <dimen name="sd_close_elevation">5dp</dimen>
+    <dimen name="sd_overlay_elevation">@dimen/sd_close_elevation</dimen>
+    <dimen name="dp38">38dp</dimen>
+    <dimen name="sp10">10sp</dimen>
+    <dimen name="dp82">82dp</dimen>
+    <dimen name="dp21">21dp</dimen>
+    <dimen name="dp15">15dp</dimen>
+    <dimen name="dp600">600dp</dimen>
+    <dimen name="dp163">163dp</dimen>
+    <dimen name="dp110">110dp</dimen>
+    <dimen name="dp80">80dp</dimen>
+    <dimen name="dp102">102dp</dimen>
+    <dimen name="dp52">52dp</dimen>
+    <dimen name="dp125">125dp</dimen>
+    <dimen name="dp75">75dp</dimen>
+    <dimen name="dp108">108dp</dimen>
+    <dimen name="dp85">85dp</dimen>
+    <dimen name="sp12">12sp</dimen>
+    <dimen name="dp78">78dp</dimen>
+    <dimen name="dp104">104dp</dimen>
+    <dimen name="dp98">98dp</dimen>
+    <dimen name="dp13">13dp</dimen>
+    <dimen name="sp9">9sp</dimen>
+    <dimen name="sp_24">24sp</dimen>
+    <dimen name="dp68">68dp</dimen>
+    <dimen name="dp188">188dp</dimen>
+    <dimen name="sp_15">15sp</dimen>
+    <dimen name="dp120">120dp</dimen>
+    <dimen name="dp250">250dp</dimen>
+    <dimen name="dp70">70dp</dimen>
+    <dimen name="dp155">155dp</dimen>
+    <dimen name="dp87">87dp</dimen>
+    <dimen name="dp128">128dp</dimen>
+    <dimen name="dimen_143">143dp</dimen>
+    <dimen name="dp156">156dp</dimen>
+    <dimen name="dp64">64dp</dimen>
+    <dimen name="dp172">172dp</dimen>
+    <dimen name="dp25">25dp</dimen>
+    <dimen name="dp94">94dp</dimen>
+    <dimen name="dp42">42dp</dimen>
+    <dimen name="dp86">86dp</dimen>
+    <dimen name="sp13">13sp</dimen>
+    <dimen name="dp212">212dp</dimen>
+    <dimen name="dp109">109dp</dimen>
+    <dimen name="sp_14">14sp</dimen>
+    <dimen name="dp41">41dp</dimen>
+    <dimen name="dp58">58dp</dimen>
+    <dimen name="dp45">45dp</dimen>
+    <dimen name="dp260">260dp</dimen>
+    <dimen name="dp146">146dp</dimen>
+    <dimen name="sp_8">8sp</dimen>
+    <dimen name="dp135">135dp</dimen>
+    <dimen name="dp221">221dp</dimen>
+</resources>
